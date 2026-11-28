@@ -1,85 +1,55 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "10:10:40 28-11-2026",
+    "last update time": "18:56:11 28-11-2026",
     "matches": [
         {
-            "event_category": "Cricket",
+            "event_category": "Football",
             "isLive": true,
-            "contentId": "1090556990_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
+            "contentId": "1090557001_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030150/1795772821080275_ISL26_ChennaiyinFC_vs_MumbaiCityFC_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
-            "event_name": "India Tour of New Zealand 2026",
-            "match_name": "2nd Test - Day 2 - 28 Nov 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2711/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795884035~acl=/*~id=48447427914756402716166808118689~hmac=d47822f99e8ba5bd8301a436b0f992ecba5094bf4c9b7990d8e2ac9c3e5883da",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2711/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795884035~acl=/*~id=48447427914756402716166808118689~hmac=d47822f99e8ba5bd8301a436b0f992ecba5094bf4c9b7990d8e2ac9c3e5883da",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2711/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795884035~acl=/*~id=48447427914756402716166808118689~hmac=d47822f99e8ba5bd8301a436b0f992ecba5094bf4c9b7990d8e2ac9c3e5883da"
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "Chennaiyin FC vs Mumbai City FC - 28 Nov 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795915570~acl=/*~id=35596535898858626277026865146495~hmac=8fe82a3da75f0a90d749051322bb01a88dceb3d43d4fa5ed89bddbe78a8515b3",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795915570~acl=/*~id=35596535898858626277026865146495~hmac=8fe82a3da75f0a90d749051322bb01a88dceb3d43d4fa5ed89bddbe78a8515b3",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795915570~acl=/*~id=35596535898858626277026865146495~hmac=8fe82a3da75f0a90d749051322bb01a88dceb3d43d4fa5ed89bddbe78a8515b3"
         },
         {
-            "event_category": "Cricket",
+            "event_category": "Football",
             "isLive": true,
-            "contentId": "1090556990_HIN",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
+            "contentId": "1090557001_HIN",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030150/1795772821080275_ISL26_ChennaiyinFC_vs_MumbaiCityFC_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "HIN",
-            "event_name": "India Tour of New Zealand 2026",
-            "match_name": "2nd Test - Day 2 - 28 Nov 2026 [HIN]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2711/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795884035~acl=/*~id=48447427914756402716166808118689~hmac=d47822f99e8ba5bd8301a436b0f992ecba5094bf4c9b7990d8e2ac9c3e5883da",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2711/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795884035~acl=/*~id=48447427914756402716166808118689~hmac=d47822f99e8ba5bd8301a436b0f992ecba5094bf4c9b7990d8e2ac9c3e5883da",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2711/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795884035~acl=/*~id=48447427914756402716166808118689~hmac=d47822f99e8ba5bd8301a436b0f992ecba5094bf4c9b7990d8e2ac9c3e5883da"
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "Chennaiyin FC vs Mumbai City FC - 28 Nov 2026 [HIN]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795915570~acl=/*~id=35596535898858626277026865146495~hmac=8fe82a3da75f0a90d749051322bb01a88dceb3d43d4fa5ed89bddbe78a8515b3",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795915570~acl=/*~id=35596535898858626277026865146495~hmac=8fe82a3da75f0a90d749051322bb01a88dceb3d43d4fa5ed89bddbe78a8515b3",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795915570~acl=/*~id=35596535898858626277026865146495~hmac=8fe82a3da75f0a90d749051322bb01a88dceb3d43d4fa5ed89bddbe78a8515b3"
         },
         {
-            "event_category": "Cricket",
+            "event_category": "Football",
             "isLive": true,
-            "contentId": "1090556990_TAM",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
+            "contentId": "1090557001_TAM",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030150/1795772821080275_ISL26_ChennaiyinFC_vs_MumbaiCityFC_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "TAM",
-            "event_name": "India Tour of New Zealand 2026",
-            "match_name": "2nd Test - Day 2 - 28 Nov 2026 [TAM]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2711/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795884035~acl=/*~id=48447427914756402716166808118689~hmac=d47822f99e8ba5bd8301a436b0f992ecba5094bf4c9b7990d8e2ac9c3e5883da",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2711/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795884035~acl=/*~id=48447427914756402716166808118689~hmac=d47822f99e8ba5bd8301a436b0f992ecba5094bf4c9b7990d8e2ac9c3e5883da",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2711/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795884035~acl=/*~id=48447427914756402716166808118689~hmac=d47822f99e8ba5bd8301a436b0f992ecba5094bf4c9b7990d8e2ac9c3e5883da"
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "Chennaiyin FC vs Mumbai City FC - 28 Nov 2026 [TAM]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795915570~acl=/*~id=35596535898858626277026865146495~hmac=8fe82a3da75f0a90d749051322bb01a88dceb3d43d4fa5ed89bddbe78a8515b3",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795915570~acl=/*~id=35596535898858626277026865146495~hmac=8fe82a3da75f0a90d749051322bb01a88dceb3d43d4fa5ed89bddbe78a8515b3",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795915570~acl=/*~id=35596535898858626277026865146495~hmac=8fe82a3da75f0a90d749051322bb01a88dceb3d43d4fa5ed89bddbe78a8515b3"
         },
         {
             "event_category": "Cricket",
-            "isLive": true,
-            "contentId": "1090556990_TEL",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "TEL",
-            "event_name": "India Tour of New Zealand 2026",
-            "match_name": "2nd Test - Day 2 - 28 Nov 2026 [TEL]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2711/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795884035~acl=/*~id=48447427914756402716166808118689~hmac=d47822f99e8ba5bd8301a436b0f992ecba5094bf4c9b7990d8e2ac9c3e5883da",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2711/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795884035~acl=/*~id=48447427914756402716166808118689~hmac=d47822f99e8ba5bd8301a436b0f992ecba5094bf4c9b7990d8e2ac9c3e5883da",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2711/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795884035~acl=/*~id=48447427914756402716166808118689~hmac=d47822f99e8ba5bd8301a436b0f992ecba5094bf4c9b7990d8e2ac9c3e5883da"
-        },
-        {
-            "event_category": "Cricket",
-            "isLive": true,
-            "contentId": "1090556990_KAN",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "KAN",
-            "event_name": "India Tour of New Zealand 2026",
-            "match_name": "2nd Test - Day 2 - 28 Nov 2026 [KAN]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2711/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795884035~acl=/*~id=48447427914756402716166808118689~hmac=d47822f99e8ba5bd8301a436b0f992ecba5094bf4c9b7990d8e2ac9c3e5883da",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2711/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795884035~acl=/*~id=48447427914756402716166808118689~hmac=d47822f99e8ba5bd8301a436b0f992ecba5094bf4c9b7990d8e2ac9c3e5883da",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2711/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795884035~acl=/*~id=48447427914756402716166808118689~hmac=d47822f99e8ba5bd8301a436b0f992ecba5094bf4c9b7990d8e2ac9c3e5883da"
-        },
-        {
-            "event_category": "Tennis",
-            "isLive": true,
-            "contentId": "1090556998_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030044/1795694818521427_AO_wildcard_playoffs_2027_Womens_and_Mens_Singles_Final_landscape_thumb.jpg",
+            "isLive": false,
+            "contentId": 1090557192,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030207/1795843933243579_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_Promo_DDT_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "ENG",
-            "event_name": "AO Asia Pacific Wildcard Playoffs 2027",
-            "match_name": "Men's & Women's Singles - Final - 28 Nov 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_A2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795884035~acl=/*~id=48447427914756402716166808118689~hmac=d47822f99e8ba5bd8301a436b0f992ecba5094bf4c9b7990d8e2ac9c3e5883da",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_A2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795884035~acl=/*~id=48447427914756402716166808118689~hmac=d47822f99e8ba5bd8301a436b0f992ecba5094bf4c9b7990d8e2ac9c3e5883da",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_A2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795884035~acl=/*~id=48447427914756402716166808118689~hmac=d47822f99e8ba5bd8301a436b0f992ecba5094bf4c9b7990d8e2ac9c3e5883da"
+            "event_name": "Upcoming - Sri Lanka A vs Pakistan A - Final - DP World Asia Cup Rising Stars Men's 2026"
         },
         {
             "event_category": "Football",
@@ -87,7 +57,7 @@
             "contentId": 1090547508,
             "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030151/1795770436416187_ISL_East_Bngal_vs_Mohun_Bagan_DDT_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "HIN",
+            "audioLanguageName": "ENG",
             "event_name": "Upcoming - MG Indian Super League 2026-27"
         },
         {
@@ -98,15 +68,6 @@
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "HIN",
             "event_name": "Upcoming - 2nd Test - India Tour Of New Zealand 2026"
-        },
-        {
-            "event_category": "Cricket",
-            "isLive": false,
-            "contentId": 1090552650,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000028671/1794223107190234_Asia_Cup_Rising_Star_Promo_DTT_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "HIN",
-            "event_name": "Upcoming - DP World Asia Cup Rising Stars Men's 2026"
         }
     ]
 }
