@@ -1,80 +1,8 @@
 {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "03:49:42 PM 29-11-2026",
+    "last update time": "11:45:38 PM 29-11-2026",
     "matches": [
-        {
-            "event_category": "Cricket",
-            "match_id": 4251060,
-            "title": "Desert Vipers vs Gulf Giants (DP World ILT20 2026)",
-            "match_name": "Desert Vipers vs Gulf Giants",
-            "event_name": "DP World ILT20 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251060_53162_DV_GG_FC-WEB.jpg",
-            "team_1": "Desert Vipers",
-            "team_2": "Gulf Giants",
-            "status": "UPCOMING",
-            "startTime": "08:00:00 PM 29-11-2026"
-        },
-        {
-            "event_category": "Cricket",
-            "match_id": 4250915,
-            "title": "Muscat Shaheens  Women vs Danube Titans  Women (Oman Women's D20, 2026)",
-            "match_name": "Muscat Shaheens  Women vs Danube Titans  Women",
-            "event_name": "Oman Women's D20, 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg",
-            "team_1": "Muscat Shaheens  Women",
-            "team_2": "Danube Titans  Women",
-            "status": "UPCOMING",
-            "startTime": "08:30:00 PM 29-11-2026"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4250019,
-            "title": "Swansea City A.F.C. vs Cardiff City (EFL Championship 2026-27)",
-            "match_name": "Swansea City A.F.C. vs Cardiff City",
-            "event_name": "EFL Championship 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250019_52993_SWA_CAR_fc-web.jpg",
-            "team_1": "Swansea City A.F.C.",
-            "team_2": "Cardiff City",
-            "status": "UPCOMING",
-            "startTime": "05:30:00 PM 29-11-2026"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4247699,
-            "title": "Valencia CF vs CA Osasuna (LALIGA 2026-27)",
-            "match_name": "Valencia CF vs CA Osasuna",
-            "event_name": "LALIGA 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4247699_53004_VAL_OSN_FC-Web.png",
-            "team_1": "Valencia CF",
-            "team_2": "CA Osasuna",
-            "status": "UPCOMING",
-            "startTime": "06:30:00 PM 29-11-2026"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4247702,
-            "title": "Deportivo de La Coruna vs FC Barcelona (LALIGA 2026-27)",
-            "match_name": "Deportivo de La Coruna vs FC Barcelona",
-            "event_name": "LALIGA 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4247702_53004_COR_BAR_FC-Web.png",
-            "team_1": "Deportivo de La Coruna",
-            "team_2": "FC Barcelona",
-            "status": "UPCOMING",
-            "startTime": "08:45:00 PM 29-11-2026"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4247706,
-            "title": "RC Celta vs Villarreal CF (LALIGA 2026-27)",
-            "match_name": "RC Celta vs Villarreal CF",
-            "event_name": "LALIGA 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4247706_53004_CEV_VIL_FC-Web_1792660540636.png",
-            "team_1": "RC Celta",
-            "team_2": "Villarreal CF",
-            "status": "UPCOMING",
-            "startTime": "11:00:00 PM 29-11-2026"
-        },
         {
             "event_category": "Football",
             "match_id": 4247701,
@@ -89,18 +17,6 @@
         },
         {
             "event_category": "Football",
-            "match_id": 4251119,
-            "title": "RCD Mallorca vs Castell\u00f3n (LALIGA Hypermotion 2026-27)",
-            "match_name": "RCD Mallorca vs Castell\u00f3n",
-            "event_name": "LALIGA Hypermotion 2026-27",
-            "src": "https://images.fancode.com/aig/match/v1795678540543/4251119_CASACARDS_APP.png",
-            "team_1": "RCD Mallorca",
-            "team_2": "Castell\u00f3n",
-            "status": "UPCOMING",
-            "startTime": "08:45:00 PM 29-11-2026"
-        },
-        {
-            "event_category": "Football",
             "match_id": 4251120,
             "title": "Almer\u00eda vs Sporting de Gij\u00f3n (LALIGA Hypermotion 2026-27)",
             "match_name": "Almer\u00eda vs Sporting de Gij\u00f3n",
@@ -110,66 +26,6 @@
             "team_2": "Sporting de Gij\u00f3n",
             "status": "UPCOMING",
             "startTime": "01:30:00 AM 30-11-2026"
-        },
-        {
-            "event_category": "Motorsports",
-            "match_id": 139661,
-            "title": "Feature Race vs Lusail International Circuit (F2 QATAR 2026)",
-            "match_name": "Feature Race",
-            "event_name": "F2 QATAR 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/F2-QATAR_fc-web.jpg",
-            "team_1": "Feature Race",
-            "team_2": "Lusail International Circuit",
-            "status": "UPCOMING",
-            "startTime": "05:30:00 PM 29-11-2026"
-        },
-        {
-            "event_category": "Golf",
-            "match_id": 4250889,
-            "title": "Day 4 vs M\u00e1laga, Spain (Andalucia Costa Del Sol Open De Espana 2026)",
-            "match_name": "Day 4",
-            "event_name": "Andalucia Costa Del Sol Open De Espana 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/Andalucia-Costa-Del-Sol-Open-De-Espana_1080_x_810.jpg",
-            "team_1": "Day 4",
-            "team_2": "M\u00e1laga, Spain",
-            "status": "UPCOMING",
-            "startTime": "06:30:00 PM 29-11-2026"
-        },
-        {
-            "event_category": "Formula 1",
-            "match_id": 139526,
-            "title": "Race vs Lusail International Circuit (F1 QATAR AIRWAYS QATAR GRAND PRIX 2026)",
-            "match_name": "Race",
-            "event_name": "F1 QATAR AIRWAYS QATAR GRAND PRIX 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/F1-QATAR_fc-web_1795503370459.jpg",
-            "team_1": "Race",
-            "team_2": "Lusail International Circuit",
-            "status": "UPCOMING",
-            "startTime": "09:30:00 PM 29-11-2026"
-        },
-        {
-            "event_category": "Golf",
-            "match_id": 4250616,
-            "title": "BOS vs NY vs Palm Beach Gardens, FL (WTGL 2026)",
-            "match_name": "BOS vs NY",
-            "event_name": "WTGL 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/5_web.png",
-            "team_1": "BOS vs NY",
-            "team_2": "Palm Beach Gardens, FL",
-            "status": "UPCOMING",
-            "startTime": "11:30:00 PM 29-11-2026"
-        },
-        {
-            "event_category": "Golf",
-            "match_id": 4250617,
-            "title": "DET vs ATL vs Palm Beach Gardens, FL (WTGL 2026)",
-            "match_name": "DET vs ATL",
-            "event_name": "WTGL 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/6_web.png",
-            "team_1": "DET vs ATL",
-            "team_2": "Palm Beach Gardens, FL",
-            "status": "UPCOMING",
-            "startTime": "02:00:00 AM 30-11-2026"
         },
         {
             "event_category": "Cricket",
@@ -184,18 +40,6 @@
             "startTime": "08:00:00 PM 30-11-2026"
         },
         {
-            "event_category": "Motorsports",
-            "match_id": 4251202,
-            "title": "F1 Kids 2026 vs Qatar (F1 Kids 2026)",
-            "match_name": "F1 Kids 2026",
-            "event_name": "F1 Kids 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/F1_Kids_China_GP_web_1777734590623.jpg",
-            "team_1": "F1 Kids 2026",
-            "team_2": "Qatar",
-            "status": "UPCOMING",
-            "startTime": "09:30:00 PM 29-11-2026"
-        },
-        {
             "event_category": "Football",
             "match_id": 4247700,
             "title": "RCD Espanyol vs Getafe CF (LALIGA 2026-27)",
@@ -206,6 +50,18 @@
             "team_2": "Getafe CF",
             "status": "UPCOMING",
             "startTime": "01:30:00 AM 01-12-2026"
+        },
+        {
+            "event_category": "Golf",
+            "match_id": 4250617,
+            "title": "DET vs ATL vs Palm Beach Gardens, FL (WTGL 2026)",
+            "match_name": "DET vs ATL",
+            "event_name": "WTGL 2026",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/6_web.png",
+            "team_1": "DET vs ATL",
+            "team_2": "Palm Beach Gardens, FL",
+            "status": "UPCOMING",
+            "startTime": "02:00:00 AM 30-11-2026"
         },
         {
             "event_category": "Cricket",
@@ -422,6 +278,162 @@
             "team_2": "Kashima Antlers",
             "status": "UPCOMING",
             "startTime": "05:45:00 PM 02-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251064,
+            "title": "Dubai Capitals vs MI Emirates (DP World ILT20 2026)",
+            "match_name": "Dubai Capitals vs MI Emirates",
+            "event_name": "DP World ILT20 2026",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251064_53162_DC_MIE_FC-WEB.jpg",
+            "team_1": "Dubai Capitals",
+            "team_2": "MI Emirates",
+            "status": "UPCOMING",
+            "startTime": "08:00:00 PM 02-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4250917,
+            "title": "Sohar Smashers Women vs Danube Titans  Women (Oman Women's D20, 2026)",
+            "match_name": "Sohar Smashers Women vs Danube Titans  Women",
+            "event_name": "Oman Women's D20, 2026",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg",
+            "team_1": "Sohar Smashers Women",
+            "team_2": "Danube Titans  Women",
+            "status": "UPCOMING",
+            "startTime": "08:30:00 PM 02-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4247791,
+            "title": "Real Sociedad vs Real Madrid (LALIGA 2026-27)",
+            "match_name": "Real Sociedad vs Real Madrid",
+            "event_name": "LALIGA 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4247791_53004_RS_RM_FC-Web.png",
+            "team_1": "Real Sociedad",
+            "team_2": "Real Madrid",
+            "status": "UPCOMING",
+            "startTime": "11:30:00 PM 02-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4250742,
+            "title": "Bayer 04 Leverkusen vs RB Leipzig (DFB Pokal 2026-27)",
+            "match_name": "Bayer 04 Leverkusen vs RB Leipzig",
+            "event_name": "DFB Pokal 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
+            "team_1": "Bayer 04 Leverkusen",
+            "team_2": "RB Leipzig",
+            "status": "UPCOMING",
+            "startTime": "10:30:00 PM 02-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4247788,
+            "title": "FC Barcelona vs Atletico de Madrid (LALIGA 2026-27)",
+            "match_name": "FC Barcelona vs Atletico de Madrid",
+            "event_name": "LALIGA 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4247788_53004_BAR_ATM_FC-Web.png",
+            "team_1": "FC Barcelona",
+            "team_2": "Atletico de Madrid",
+            "status": "UPCOMING",
+            "startTime": "02:00:00 AM 03-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4250743,
+            "title": "Eintracht Frankfurt vs Borussia Dortmund (DFB Pokal 2026-27)",
+            "match_name": "Eintracht Frankfurt vs Borussia Dortmund",
+            "event_name": "DFB Pokal 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
+            "team_1": "Eintracht Frankfurt",
+            "team_2": "Borussia Dortmund",
+            "status": "UPCOMING",
+            "startTime": "01:15:00 AM 03-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4249677,
+            "title": "New South Wales vs Western Australia (Sheffield Shield, 2026/27)",
+            "match_name": "New South Wales vs Western Australia",
+            "event_name": "Sheffield Shield, 2026/27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg",
+            "team_1": "New South Wales",
+            "team_2": "Western Australia",
+            "status": "UPCOMING",
+            "startTime": "05:00:00 AM 03-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4249678,
+            "title": "Victoria vs Queensland (Sheffield Shield, 2026/27)",
+            "match_name": "Victoria vs Queensland",
+            "event_name": "Sheffield Shield, 2026/27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249678_53087_VCT_QUN_FC-WEB.jpg",
+            "team_1": "Victoria",
+            "team_2": "Queensland",
+            "status": "UPCOMING",
+            "startTime": "05:00:00 AM 03-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4249679,
+            "title": "South Australia vs Tasmania (Sheffield Shield, 2026/27)",
+            "match_name": "South Australia vs Tasmania",
+            "event_name": "Sheffield Shield, 2026/27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249679_53087_SAU_TAS_FC-WEB.jpg",
+            "team_1": "South Australia",
+            "team_2": "Tasmania",
+            "status": "UPCOMING",
+            "startTime": "05:30:00 AM 03-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4250428,
+            "title": "Perth Scorchers Women vs TBC (Women's Big Bash League, 2026)",
+            "match_name": "Perth Scorchers Women vs TBC",
+            "event_name": "Women's Big Bash League, 2026",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
+            "team_1": "Perth Scorchers Women",
+            "team_2": "TBC",
+            "status": "UPCOMING",
+            "startTime": "01:40:00 PM 03-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249043,
+            "title": "Lion City Sailors vs Tai Po FC (AFC Champions League Two 2026-27)",
+            "match_name": "Lion City Sailors vs Tai Po FC",
+            "event_name": "AFC Champions League Two 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249043_53057_LIO_WTP_fc-web_1789025066745.jpg",
+            "team_1": "Lion City Sailors",
+            "team_2": "Tai Po FC",
+            "status": "UPCOMING",
+            "startTime": "03:30:00 PM 03-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249044,
+            "title": "Adelaide United vs BG Pathum United (AFC Champions League Two 2026-27)",
+            "match_name": "Adelaide United vs BG Pathum United",
+            "event_name": "AFC Champions League Two 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249044_53057_ADL_PNU_fc-web_1789025065771.jpg",
+            "team_1": "Adelaide United",
+            "team_2": "BG Pathum United",
+            "status": "UPCOMING",
+            "startTime": "03:30:00 PM 03-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249045,
+            "title": "Machida Zelvia vs Tampines Rovers FC (AFC Champions League Two 2026-27)",
+            "match_name": "Machida Zelvia vs Tampines Rovers FC",
+            "event_name": "AFC Champions League Two 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249045_53057_MZ_TAM_fc-web_1789025065549.jpg",
+            "team_1": "Machida Zelvia",
+            "team_2": "Tampines Rovers FC",
+            "status": "UPCOMING",
+            "startTime": "03:30:00 PM 03-12-2026"
         }
     ]
 }
