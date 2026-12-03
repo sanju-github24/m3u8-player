@@ -2125,6 +2125,7 @@
         <button class="ls-tab" id="tabFc" onclick="switchTab('fc')">⚽ FanCode</button>
         <button class="ls-tab" id="tabWillow" onclick="switchTab('willow')">🗓 Willow</button>
         <button class="ls-tab" id="tabPrime" onclick="switchTab('prime')">📦 Prime</button>
+        <button class="ls-tab" id="tabCricket" onclick="switchTab('cricket')">🏏 Cricket</button>
         <button class="ls-tab" id="tabIptv" onclick="switchTab('iptv')">🌍 IPTV</button>
       </div>
 
@@ -2272,6 +2273,19 @@
         </div>
         <div id="primeGrid" class="ch-grid" style="display:none"></div>
         <div id="primeNote" style="font-size:.7rem;color:rgba(255,255,255,.35);text-align:center;padding:12px 6px">
+        </div>
+      </div>
+
+      <!-- AllrounderLive Cricket fixtures (?feed=cricket) -->
+      <div id="cricketTab" style="display:none">
+        <div id="cricketLoading" class="ch-loading">
+          <div class="mini-spin"></div>Loading Cricket live…
+        </div>
+        <div id="cricketErr" class="ch-err" style="display:none">
+          ⚠ Could not load the Cricket feed. <a onclick="loadCricket(true);return false">Retry</a>
+        </div>
+        <div id="cricketGrid" class="ch-grid" style="display:none"></div>
+        <div id="cricketNote" style="font-size:.7rem;color:rgba(255,255,255,.35);text-align:center;padding:12px 6px">
         </div>
       </div>
 
@@ -2903,7 +2917,7 @@
     // TABS
     // ══════════════════════════════════════════════════════════
     async function switchTab(t) {
-      const allTabs = ['custom', 'tmdb', 'live', 'bb', 'sony', 'fc', 'willow', 'prime', 'iptv'];
+      const allTabs = ['custom', 'tmdb', 'live', 'bb', 'sony', 'fc', 'willow', 'prime', 'cricket', 'iptv'];
       allTabs.forEach(k => {
         const btn = $('tab' + k.charAt(0).toUpperCase() + k.slice(1));
         if (btn) btn.classList.toggle('on', t === k);
@@ -2920,6 +2934,7 @@
       $('fcTab').style.display = t === 'fc' ? 'flex' : 'none';
       $('willowTab').style.display = t === 'willow' ? 'flex' : 'none';
       $('primeTab').style.display = t === 'prime' ? 'flex' : 'none';
+      $('cricketTab').style.display = t === 'cricket' ? 'flex' : 'none';
       $('iptvTab').style.display = t === 'iptv' ? 'flex' : 'none';
 
       if (t === 'live' && !channelsLoaded) fetchChannels();
@@ -2928,6 +2943,7 @@
       if (t === 'fc') loadFc();
       if (t === 'willow') loadWillow();
       if (t === 'prime') loadPrime();
+      if (t === 'cricket') loadCricket();
       if (t === 'iptv') loadIptv();
     }
 
@@ -3606,7 +3622,7 @@
        one fixture from it. Unlike a bundle URL this holds no stream details,
        so it does not rot when the tokens behind it are rotated — it names
        what to show and the feed is read fresh on arrival. */
-    const TAB_KEYS = { custom: 'custom', tmdb: 'tmdb', live: 'live', sony: 'sony', fc: 'fc', bb: 'bb', willow: 'willow', prime: 'prime', iptv: 'iptv' };
+    const TAB_KEYS = { custom: 'custom', tmdb: 'tmdb', live: 'live', sony: 'sony', fc: 'fc', bb: 'bb', willow: 'willow', prime: 'prime', cricket: 'cricket', iptv: 'iptv' };
 
     /* Solo: this window exists to play one thing.
      *
@@ -3749,6 +3765,11 @@
       } else if (tabKey === 'prime') {
         await loadPrime();
         return;   // a schedule has nothing to start
+      } else if (tabKey === 'cricket') {
+        await loadCricket();
+        const m = (_cricketList || []).find(x => String(x.id) === String(id));
+        const srv = new URLSearchParams(location.search).get('srv');
+        if (m) return playCricket(m.id, srv != null ? Number(srv) : null);
       } else if (tabKey === 'live') {
         const map = await getChMap();
         const ch = map[id];
@@ -3942,6 +3963,83 @@
       /* No ref or ua on the proxy here, deliberately. The worker sends the
          target its own origin back when it is given no referer to derive one
          from, and that is the only Origin these CDNs accept. */
+      const base = LOCAL_PROXY || IN_PROXY || NEW_JSON_URL;
+      return loadVideo(streamUrl, m.name, false, { ...drm, proxy: { base } });
+    }
+
+    // ══════════════════════════════════════════════════════════
+    // CRICKET LIVE (AllrounderLive multi-server feed)
+    // ══════════════════════════════════════════════════════════
+    let _cricketLoaded = false, _cricketList = null;
+
+    async function loadCricket(force) {
+      if (_cricketLoaded && !force) return;
+      $('cricketLoading').style.display = 'flex';
+      $('cricketErr').style.display = 'none';
+      $('cricketGrid').style.display = 'none';
+      try {
+        const r = await fetch(NEW_JSON_URL + '?feed=cricket&_=' + Date.now());
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        const body = await r.json();
+        const live = body.live || [];
+        const soon = body.upcoming || [];
+        if (!live.length && !soon.length) throw new Error('nothing scheduled');
+        renderCricket(live, soon, r.headers.get('X-Feed-Updated'));
+        _cricketLoaded = true;
+      } catch (e) {
+        $('cricketLoading').style.display = 'none';
+        $('cricketErr').style.display = 'block';
+        console.error('loadCricket:', e);
+      }
+    }
+
+    function renderCricket(live, soon, updated) {
+      _cricketList = [...live, ...soon];
+      const grid = $('cricketGrid');
+      grid.innerHTML = '';
+      _cricketList.forEach((m) => {
+        const playable = !!m.url;
+        const card = document.createElement('div');
+        card.className = 'ch-card';
+        card.innerHTML = `
+      <img class="ch-logo" src="${m.poster || ''}" alt="${m.name}"
+        style="width:100%;height:74px;object-fit:cover;border-radius:6px"
+        onerror="this.style.display='none'">
+      <span class="ch-name">${m.name}</span>
+      <span class="ch-tag">${playable ? '🔴 ' + (m.event || 'Live now') : '🗓 ' + (m.start || 'Scheduled')}</span>`;
+        if (playable) {
+          card.onclick = () => playCricket(m.id);
+        } else {
+          card.style.opacity = '.55';
+          card.style.cursor = 'default';
+        }
+        grid.appendChild(card);
+      });
+      $('cricketLoading').style.display = 'none';
+      $('cricketGrid').style.display = 'grid';
+      $('cricketNote').textContent = fixtureNote(live.length, soon.length, updated);
+      linkBar('cricketTab', 'cricket', 'Cricket');
+    }
+
+    async function playCricket(id, srvIdx) {
+      const m = (_cricketList || []).find(x => String(x.id) === String(id));
+      if (!m || !m.url) {
+        spin.classList.remove('on');
+        showToast('No stream is available for this fixture yet.', 4000);
+        announceError();
+        return;
+      }
+      _playingChannelId = null;
+      _playingChannelLogo = m.poster || null;
+      const picked = (srvIdx != null && Number.isFinite(srvIdx) && m.servers?.[srvIdx])
+        ? m.servers[srvIdx]
+        : (m.servers?.find(s => primeDirect(s.url)) || m.servers?.[0] || m);
+      const streamUrl = picked.url || m.url;
+      const kid = picked.keyId ?? m.keyId;
+      const key = picked.key ?? m.key;
+      const drm = (kid && key) ? { keyId: kid, key } : {};
+
+      if (primeDirect(streamUrl)) return loadVideo(streamUrl, m.name, false, drm);
       const base = LOCAL_PROXY || IN_PROXY || NEW_JSON_URL;
       return loadVideo(streamUrl, m.name, false, { ...drm, proxy: { base } });
     }

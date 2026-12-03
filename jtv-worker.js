@@ -65,6 +65,9 @@ const HOTSTAR_M3U =
 const PRIME_JSON =
   'https://raw.githubusercontent.com/sportlive18/Willow-Cricbuzz-Prime-Video-Sport-Live-Event-Auto-Updated-Playlist/refs/heads/main/primesport.json';
 
+const CRICKET_JSON =
+  'https://raw.githubusercontent.com/dilzyking/allrounderlive/refs/heads/main/api/cricket.json';
+
 const PV_SERVER_ORDER = [
   'Cloudfront Server 1',
   'Amazon Server',
@@ -96,6 +99,7 @@ export default {
     if (feed === 'willow') return handleWillowFeed();
     if (feed === 'hotstar') return handleHotstarFeed();
     if (feed === 'prime') return handlePrimeFeed();
+    if (feed === 'cricket') return handleCricketFeed();
     if (feed === 'tmdb') return handleTmdbFeed(reqUrl);
 
     return handleFeed(env, ctx);
@@ -456,6 +460,115 @@ function cors() {
     'Access-Control-Expose-Headers':
       'X-Feed-Source, X-Snapshot-Age-Seconds, X-Feed-Updated, X-Channel-Count, X-Proxy-Upstream',
   };
+}
+
+// ALLROUNDER CRICKET FEED
+
+function cricketServer(s) {
+  if (!s || typeof s !== 'object') return null;
+  const url = cleanValue(s.url);
+  if (!/^https?:\/\//i.test(url)) return null;
+
+  const rawKey = cleanValue(s.key);
+  const [kid = '', key = ''] = rawKey.includes(':') ? rawKey.split(':') : ['', ''];
+  const rawType = cleanValue(s.type).toLowerCase();
+  const type = rawType === 'dash' || /\.mpd(\?|$)/i.test(url) ? 'dash' : 'hls';
+
+  return {
+    name: cleanValue(s.title) || (type === 'dash' ? 'DASH' : 'HLS'),
+    url,
+    type,
+    keyId: kid.trim(),
+    key: key.trim(),
+  };
+}
+
+function cricketShape(m) {
+  const ev = (m && typeof m.event === 'object' && m.event) || {};
+  const servers = (Array.isArray(m?.dashStreams) ? m.dashStreams : [])
+    .map(cricketServer)
+    .filter(Boolean);
+  const primary = servers[0] || null;
+
+  return {
+    id: cleanValue(m?.id ?? m?.slug ?? m?.title),
+    name: cleanValue(m?.title || ev.name),
+    event: cleanValue(ev.name),
+    category: cleanValue(m?.cat || ev.category || 'Cricket'),
+    lang: '',
+    start: cleanValue(ev.startTimeIST || ev.startTimeUTC || ''),
+    poster: cleanValue(ev.logo || ev.teamAFlag || ev.teamBFlag || ''),
+    logo: cleanValue(ev.logo || ''),
+    url: primary ? primary.url : '',
+    type: primary ? primary.type : '',
+    keyId: primary ? primary.keyId : '',
+    key: primary ? primary.key : '',
+    servers,
+  };
+}
+
+async function handleCricketFeed() {
+  try {
+    const res = await fetchMirrored('cricket.json', CRICKET_JSON, {
+      accept: 'application/json',
+      'user-agent': 'player.html/1.0',
+    });
+
+    if (!res.ok) {
+      return json(
+        {
+          error: 'cricket_feed',
+          status: res.status,
+        },
+        502
+      );
+    }
+
+    const parsed = JSON.parse(await res.text());
+    const rows = Array.isArray(parsed)
+      ? parsed
+      : Array.isArray(parsed?.matches)
+        ? parsed.matches
+        : [];
+
+    const isLive = m => String(m?.status || '').trim().toLowerCase() === 'live';
+    const isEnded = m => /^(ended|completed|finished|closed)$/i.test(String(m?.status || '').trim());
+
+    const live = rows
+      .filter(isLive)
+      .map(cricketShape)
+      .filter(m => m.id && m.url);
+
+    const upcoming = rows
+      .filter(m => !isLive(m) && !isEnded(m))
+      .map(cricketShape)
+      .filter(m => m.id)
+      .map(m => ({
+        ...m,
+        url: '',
+        type: '',
+        keyId: '',
+        key: '',
+        servers: [],
+      }));
+
+    return json(
+      { live, upcoming },
+      200,
+      {
+        'X-Feed-Source': 'cricket.json',
+        'X-Feed-Updated': new Date().toISOString(),
+      }
+    );
+  } catch (e) {
+    return json(
+      {
+        error: 'cricket_feed',
+        message: e.message,
+      },
+      502
+    );
+  }
 }
 
 // HLS PROXY

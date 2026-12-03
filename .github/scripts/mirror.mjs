@@ -38,6 +38,11 @@ const FEEDS = [
     url: "https://raw.githubusercontent.com/sportlive18/Willow-Cricbuzz-Prime-Video-Sport-Live-Event-Auto-Updated-Playlist/refs/heads/main/primesport.json",
     ok: (t) => Array.isArray(JSON.parse(t).Matches),
   },
+  {
+    file: "cricket.json",
+    url: "https://raw.githubusercontent.com/dilzyking/allrounderlive/refs/heads/main/api/cricket.json",
+    ok: (t) => Array.isArray(JSON.parse(t)),
+  },
 ];
 
 let failures = 0;
