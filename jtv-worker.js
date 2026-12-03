@@ -50,6 +50,12 @@ const SNAPSHOT_KEY = 'feed-snapshot';
 const SONY_JSON =
   'https://raw.githubusercontent.com/sportlive18/Sonyliv-Playlist-Autoupdate/refs/heads/main/sonyliv.json';
 
+const SONY_SOURCES = [
+  SONY_JSON,
+  'https://raw.githubusercontent.com/drmlive/sliv-live-events/refs/heads/main/sonyliv.json',
+  MIRROR + 'sonyliv.json',
+];
+
 const FANCODE_SOURCES = [
   'https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/refs/heads/main/fancode.json',
   'https://raw.githubusercontent.com/doctor-8trange/zyphx8/refs/heads/main/data/fancode.json',
@@ -978,22 +984,28 @@ function rewritePlaylist(
 
 async function handleSonyFeed() {
   try {
-    const res = await fetchMirrored(
-      'sonyliv.json',
-      SONY_JSON,
-      {
-        accept: 'application/json',
-        'user-agent': 'player.html/1.0',
+    let res = null;
+    let text = '';
+    for (const url of SONY_SOURCES) {
+      try {
+        const r = await fetchFresh(url, {
+          accept: 'application/json',
+          'user-agent': 'player.html/1.0',
+        });
+        const t = await r.text();
+        res = r;
+        text = t;
+        if (r.ok && t && !t.trim().startsWith('<')) break;
+      } catch {
+        // Try next source.
       }
-    );
+    }
 
-    const text = await res.text();
-
-    if (!res.ok || text.trim().startsWith('<')) {
+    if (!res || !res.ok || text.trim().startsWith('<')) {
       return json(
         {
           error: 'sony_feed',
-          detail: `HTTP ${res.status}`,
+          detail: res ? `HTTP ${res.status}` : 'no_source',
         },
         502
       );
