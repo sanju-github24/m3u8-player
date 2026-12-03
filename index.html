@@ -4331,13 +4331,16 @@
           const resolvedUrl = info.url || ch.url;
           const ua = info.ua || ch.user_agent || '';
           const cookie = info.cookie || ch.cookie || '';
+          const jioVercelProxy = 'https://m3u8-player-orcin.vercel.app/api/live-proxy';
+          const needsProxy = /jiotvmblive\.cdn\.jio\.com/i.test(resolvedUrl);
           if (/\.mpd(\?|$)/i.test(resolvedUrl)) {
             return loadVideo(resolvedUrl, ch.name, false, {
               clearKeys: info.clearKeys, keyId: info.keyId || ch.keyId, key: info.key || ch.key,
-              cookie, proxy: { base: NEW_JSON_URL, ua, noref: 1 }
+              cookie, ...(needsProxy ? { proxy: { base: jioVercelProxy, ua, noref: 1 } } : {})
             });
           }
-          const via = NEW_JSON_URL + '?url=' + encodeURIComponent(resolvedUrl)
+          if (!needsProxy) return loadVideo(resolvedUrl, ch.name, false, null);
+          const via = jioVercelProxy + '?url=' + encodeURIComponent(resolvedUrl)
             + (ua ? '&ua=' + encodeURIComponent(ua) : '')
             + (cookie ? '&cookie=' + encodeURIComponent(cookie) : '')
             + '&noref=1';

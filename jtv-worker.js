@@ -730,11 +730,18 @@ async function handleJtvResolve(reqUrl) {
 
   try {
     const streamTask = fetch(streamUrl, {
+      redirect: 'manual',
       headers: { 'User-Agent': ua, Accept: '*/*' },
     }).then(async res => {
-      const finalUrl = res.url || streamUrl;
+      const loc = res.headers.get('location');
+      let finalUrl = res.url || streamUrl;
+      let ok = res.ok;
+      if (res.status >= 300 && res.status < 400 && loc) {
+        finalUrl = new URL(loc, streamUrl).toString();
+        ok = true;
+      }
       await res.body?.cancel().catch(() => {});
-      return { ok: res.ok, status: res.status, finalUrl };
+      return { ok, status: res.status, finalUrl };
     });
 
     const licenseTask = /^https?:\/\//i.test(licenseUrl)

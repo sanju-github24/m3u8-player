@@ -578,6 +578,7 @@ http.createServer(async (req, res) => {
   const cookie = q.searchParams.get("cookie") || "";
   const ref = q.searchParams.get("ref") || "";
   const ua = q.searchParams.get("ua") || "";
+  const noref = q.searchParams.get("noref") === "1";
   if (!target) { res.writeHead(400).end("Missing ?url="); return; }
   const real_ = resolveToken(target);
   if (!real_) { res.setHeader("Cache-Control", "no-store"); res.writeHead(410).end("token not seen yet — reload the playlist"); return; }
@@ -587,7 +588,8 @@ http.createServer(async (req, res) => {
 
   let refOrigin = t.origin;
   if (ref) { try { refOrigin = new URL(ref).origin; } catch { /* keep the target's */ } }
-  const headers = { "User-Agent": ua || DEFAULT_UA, Referer: ref || t.origin + "/", Origin: refOrigin,
+  const headers = { "User-Agent": ua || DEFAULT_UA,
+    ...(noref ? {} : { Referer: ref || t.origin + "/", Origin: refOrigin }),
     Accept: "*/*", ...(cookie ? { Cookie: cookie } : {}) };
 
   let up;
@@ -613,7 +615,14 @@ http.createServer(async (req, res) => {
   if (isDash) {
     let xml = up.body.toString("utf8");
     const dir = t.href.slice(0, t.href.lastIndexOf("/") + 1);
-    if (!/<BaseURL>\s*https?:/i.test(xml)) xml = xml.replace(/(<MPD\b[^>]*>)/i, `$1<BaseURL>${dir}</BaseURL>`);
+    if (/<BaseURL>/i.test(xml)) {
+      xml = xml.replace(/<BaseURL>([^<]+)<\/BaseURL>/gi, (_m, rel) => {
+        try { return `<BaseURL>${new URL(rel.trim(), t).href}</BaseURL>`; }
+        catch { return `<BaseURL>${rel}</BaseURL>`; }
+      });
+    } else {
+      xml = xml.replace(/(<MPD\b[^>]*>)/i, `$1<BaseURL>${dir}</BaseURL>`);
+    }
     meter(0, Buffer.byteLength(xml));
     res.writeHead(200, { "Content-Type": "application/dash+xml", "Cache-Control": "no-cache" }).end(xml);
     return;
@@ -622,7 +631,9 @@ http.createServer(async (req, res) => {
   if (isPlaylist) {
     const base = PUBLIC_URL || `https://${req.headers["x-forwarded-host"] || req.headers.host}`;
     const extras = (cookie ? "&cookie=" + encodeURIComponent(cookie) : "")
-      + (ref ? "&ref=" + encodeURIComponent(ref) : "") + (ua ? "&ua=" + encodeURIComponent(ua) : "");
+      + (ref ? "&ref=" + encodeURIComponent(ref) : "")
+      + (ua ? "&ua=" + encodeURIComponent(ua) : "")
+      + (noref ? "&noref=1" : "");
     /* A child with no query inherits the parent's: FanCode and SonyLiv sign
        the folder in the query, and a relative reference drops it. */
     const from = up.aliasOf ? new URL(up.aliasOf) : t;

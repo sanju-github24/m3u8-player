@@ -109,7 +109,7 @@ export default async function handler(req, res) {
   cors(res);
   if (req.method === 'OPTIONS') return res.status(204).end();
 
-  const { url: target, cookie = '', ref = '', ua = '', via = '' } = req.query;
+  const { url: target, cookie = '', ref = '', ua = '', via = '', noref = '' } = req.query;
   if (!target) return res.status(400).send('Missing ?url=');
 
   let targetUrl;
@@ -121,8 +121,7 @@ export default async function handler(req, res) {
 
   const headers = {
     'User-Agent': ua || DEFAULT_UA,
-    'Referer': ref || targetUrl.origin + '/',
-    'Origin': refOrigin,
+    ...(noref === '1' ? {} : { 'Referer': ref || targetUrl.origin + '/', 'Origin': refOrigin }),
     'Accept': '*/*',
     ...(cookie ? { Cookie: cookie } : {}),
     // A player seeking in a file asks for a byte range; pass it on.
@@ -177,11 +176,9 @@ export default async function handler(req, res) {
       }
     } else {
       upstream = await get(targetUrl.toString(), headers, null, 15000);
-      /* 451, 452 and 475 are never about the link: they are an Akamai or
-         Fastly edge refusing this network after the token already passed. A
-         host that says so is sent to the pool like the listed ones, and
-         remembered, so the next request goes there without asking twice. */
-      if ([451, 452, 475].includes(upstream.status)) {
+      /* 403/450/451/452/475 from a datacenter address sends the host to the
+         residential pool and remembers it for the next request. */
+      if ([403, 450, 451, 452, 475].includes(upstream.status)) {
         directOk.set(targetUrl.hostname, false);
         const hit = await findProxy(targetUrl.toString(), headers, targetUrl.hostname);
         if (hit) { upstream = hit.res; usedProxy = hit.proxy; }
@@ -220,7 +217,12 @@ export default async function handler(req, res) {
   if (isDash) {
     let xml = await upstream.text();
     const dir = targetUrl.href.slice(0, targetUrl.href.lastIndexOf('/') + 1);
-    if (!/<BaseURL>\s*https?:/i.test(xml)) {
+    if (/<BaseURL>/i.test(xml)) {
+      xml = xml.replace(/<BaseURL>([^<]+)<\/BaseURL>/gi, (_m, rel) => {
+        try { return `<BaseURL>${new URL(rel.trim(), targetUrl).href}</BaseURL>`; }
+        catch { return `<BaseURL>${rel}</BaseURL>`; }
+      });
+    } else {
       xml = xml.replace(/(<MPD\b[^>]*>)/i, `$1<BaseURL>${dir}</BaseURL>`);
     }
     res.setHeader('Content-Type', 'application/dash+xml');
@@ -235,6 +237,7 @@ export default async function handler(req, res) {
       (cookie ? '&cookie=' + encodeURIComponent(cookie) : '') +
       (ref ? '&ref=' + encodeURIComponent(ref) : '') +
       (ua ? '&ua=' + encodeURIComponent(ua) : '') +
+      (noref === '1' ? '&noref=1' : '') +
       (usedProxy ? '&via=' + encodeURIComponent(usedProxy) : '');
 
     /* A child with no query of its own inherits the parent's. FanCode and
