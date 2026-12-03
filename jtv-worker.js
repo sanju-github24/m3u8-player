@@ -1,5 +1,5 @@
 const JTV_M3U =
-  'https://raw.githubusercontent.com/sportlive18/sportlink-update/refs/heads/main/zio.m3u';
+  'https://raw.githubusercontent.com/maybetv/jojo/refs/heads/main/jin.m3u';
 
 const JTV_PLUS =
   'https://jtv-plus.jijenoh451.workers.dev/stream/data.json';
@@ -27,7 +27,7 @@ const BROWSERISH = {
 
 const SOURCES = [
   [
-    'zio.m3u',
+    'jin.m3u',
     JTV_M3U,
     {
       accept: 'text/plain',
@@ -36,7 +36,7 @@ const SOURCES = [
   ],
   [
     'mirror',
-    MIRROR + 'zio.m3u',
+    MIRROR + 'jin.m3u',
     {
       accept: 'text/plain',
       'user-agent': 'player.html/1.0',
@@ -90,11 +90,6 @@ export default {
     }
 
     const reqUrl = new URL(request.url);
-
-    if (reqUrl.searchParams.has('url')) {
-      return handleProxy(reqUrl);
-    }
-
     const feed = reqUrl.searchParams.get('feed');
 
     if (feed === 'sonyliv') return handleSonyFeed();
@@ -104,7 +99,12 @@ export default {
     if (feed === 'prime') return handlePrimeFeed();
     if (feed === 'cricket') return handleCricketFeed();
     if (feed === 'sports') return handleSportsFeed();
+    if (feed === 'jtv-resolve') return handleJtvResolve(reqUrl);
     if (feed === 'tmdb') return handleTmdbFeed(reqUrl);
+
+    if (reqUrl.searchParams.has('url')) {
+      return handleProxy(reqUrl);
+    }
 
     return handleFeed(env, ctx);
   },
@@ -166,7 +166,7 @@ async function loadSource(name, url, headers) {
     );
   }
 
-  if (text.trimStart().startsWith('#EXTM3U')) {
+  if (text.trimStart().startsWith('#EXTM3U') || /^#EXTM3U\b/m.test(text.slice(0, 512))) {
     return finishRows(parseJtvM3u(text));
   }
 
@@ -226,6 +226,8 @@ function parseJtvM3u(text) {
         group: attr('group-title').replace(/^Sportlink\s*I\s*/i, ''),
         keyId: '',
         key: '',
+        licenseUrl: '',
+        ua: '',
         cookie: '',
       };
 
@@ -235,13 +237,20 @@ function parseJtvM3u(text) {
     if (!cur) continue;
 
     if (line.includes('license_key=')) {
-      // Some entries repeat the pair, comma-separated; the first is enough.
-      const [kid = '', key = ''] = (
-        line.split('license_key=')[1] || ''
-      ).split(',')[0].split(':');
+      const rawLic = (line.split('license_key=')[1] || '').trim();
+      if (/^https?:\/\//i.test(rawLic)) {
+        cur.licenseUrl = rawLic;
+      } else {
+        // Some entries repeat the pair, comma-separated; the first is enough.
+        const [kid = '', key = ''] = rawLic.split(',')[0].split(':');
+        cur.keyId = kid.trim();
+        cur.key = key.trim();
+      }
+      continue;
+    }
 
-      cur.keyId = kid.trim();
-      cur.key = key.trim();
+    if (line.startsWith('#EXTVLCOPT:http-user-agent=')) {
+      cur.ua = line.slice('#EXTVLCOPT:http-user-agent='.length).trim();
       continue;
     }
 
@@ -413,6 +422,9 @@ function normalize(ch) {
     cleanValue(ch.expire_time) ||
     '0';
 
+  const license_url = cleanValue(ch.licenseUrl || ch.license_url);
+  const user_agent = cleanValue(ch.ua || ch.user_agent);
+
   return {
     channel_id: cleanValue(ch.channel_id ?? ch.id),
     channel_name:
@@ -426,6 +438,8 @@ function normalize(ch) {
     keyId: cleanValue(ch.keyId || ch.key_id),
     key: cleanValue(ch.key),
     cookie,
+    ...(license_url ? { license_url } : {}),
+    ...(user_agent ? { user_agent } : {}),
     expire_time: expiry,
     token_expired:
       Number(expiry) > 0
@@ -692,6 +706,90 @@ async function handleSportsFeed() {
   }
 }
 
+function b64urlToHex(b64) {
+  const norm = String(b64 || '').replace(/-/g, '+').replace(/_/g, '/');
+  const pad = norm + '='.repeat((4 - (norm.length % 4)) % 4);
+  const bin = atob(pad);
+  let hex = '';
+  for (let i = 0; i < bin.length; i++) {
+    hex += bin.charCodeAt(i).toString(16).padStart(2, '0');
+  }
+  return hex.toLowerCase();
+}
+
+async function handleJtvResolve(reqUrl) {
+  const streamUrl = cleanValue(reqUrl.searchParams.get('url'));
+  const licenseUrl = cleanValue(reqUrl.searchParams.get('license'));
+  const ua =
+    cleanValue(reqUrl.searchParams.get('ua')) ||
+    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0';
+
+  if (!/^https?:\/\//i.test(streamUrl)) {
+    return json({ error: 'missing_url' }, 400);
+  }
+
+  try {
+    const streamTask = fetch(streamUrl, {
+      headers: { 'User-Agent': ua, Accept: '*/*' },
+    }).then(async res => {
+      const finalUrl = res.url || streamUrl;
+      await res.body?.cancel().catch(() => {});
+      return { ok: res.ok, status: res.status, finalUrl };
+    });
+
+    const licenseTask = /^https?:\/\//i.test(licenseUrl)
+      ? fetch(licenseUrl, {
+          method: 'POST',
+          headers: { 'User-Agent': ua, 'Content-Type': 'application/json' },
+          body: '{"kids":[],"type":"temporary"}',
+        })
+          .then(async res => (res.ok ? res.json() : null))
+          .catch(() => null)
+      : Promise.resolve(null);
+
+    const [streamInfo, licJson] = await Promise.all([streamTask, licenseTask]);
+    if (!streamInfo.ok) {
+      return json(
+        { error: 'jtv_stream', status: streamInfo.status },
+        502
+      );
+    }
+
+    let finalUrl = streamInfo.finalUrl || streamUrl;
+    let cookie = '';
+    try {
+      const u = new URL(finalUrl);
+      const tok = u.searchParams.get('__hdnea__');
+      if (tok) cookie = '__hdnea__=' + tok;
+    } catch {
+      // Keep original url.
+    }
+
+    const clearKeys = {};
+    if (licJson && Array.isArray(licJson.keys)) {
+      for (const k of licJson.keys) {
+        if (k && k.kid && k.k) {
+          const hk = b64urlToHex(k.kid);
+          const hv = b64urlToHex(k.k);
+          if (hk && hv) clearKeys[hk] = hv;
+        }
+      }
+    }
+    const pairs = Object.entries(clearKeys);
+
+    return json({
+      url: finalUrl,
+      cookie,
+      clearKeys,
+      keyId: pairs.length ? pairs[0][0] : '',
+      key: pairs.length ? pairs[0][1] : '',
+      ua,
+    });
+  } catch (e) {
+    return json({ error: 'jtv_resolve', message: e.message }, 502);
+  }
+}
+
 // HLS PROXY
 
 async function handleProxy(reqUrl) {
@@ -711,6 +809,7 @@ async function handleProxy(reqUrl) {
   const cookie = reqUrl.searchParams.get('cookie') || '';
   const ref = reqUrl.searchParams.get('ref') || '';
   const ua = reqUrl.searchParams.get('ua') || '';
+  const noref = reqUrl.searchParams.get('noref') === '1';
 
   let refOrigin = targetUrl.origin;
 
@@ -727,22 +826,30 @@ async function handleProxy(reqUrl) {
       'User-Agent':
         ua ||
         'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36',
-      Referer: ref || targetUrl.origin + '/',
-      Origin: refOrigin,
+      ...(noref ? {} : { Referer: ref || targetUrl.origin + '/', Origin: refOrigin }),
       Accept: '*/*',
       ...(cookie ? { Cookie: cookie } : {}),
     },
   });
 
+  const finalUrl = (() => {
+    try { return new URL(upstream.url || targetUrl.toString()); }
+    catch { return targetUrl; }
+  })();
+
   const contentType =
     upstream.headers.get('content-type') || '';
 
-  const path = targetUrl.pathname.toLowerCase();
+  const path = finalUrl.pathname.toLowerCase();
 
   const isPlaylist =
     path.endsWith('.m3u8') ||
     contentType.includes('mpegurl') ||
     contentType.includes('vnd.apple.mpegurl');
+
+  const isDash =
+    path.endsWith('.mpd') ||
+    contentType.includes('dash+xml');
 
   const proxyBase = reqUrl.origin + reqUrl.pathname;
 
@@ -767,11 +874,12 @@ async function handleProxy(reqUrl) {
         ? '&cookie=' + encodeURIComponent(cookie)
         : '') +
       (ref ? '&ref=' + encodeURIComponent(ref) : '') +
-      (ua ? '&ua=' + encodeURIComponent(ua) : '');
+      (ua ? '&ua=' + encodeURIComponent(ua) : '') +
+      (noref ? '&noref=1' : '');
 
     const rewritten = rewritePlaylist(
       text,
-      targetUrl,
+      finalUrl,
       proxyBase,
       extras
     );
@@ -781,6 +889,22 @@ async function handleProxy(reqUrl) {
       headers: {
         ...cors(),
         'Content-Type': 'application/vnd.apple.mpegurl',
+        'Cache-Control': 'no-cache',
+      },
+    });
+  }
+
+  if (isDash) {
+    const xml = await upstream.text();
+    const rewrittenMpd = xml.replace(/<BaseURL>([^<]+)<\/BaseURL>/g, (_m, rel) => {
+      try { return `<BaseURL>${new URL(rel.trim(), finalUrl).toString()}</BaseURL>`; }
+      catch { return `<BaseURL>${rel}</BaseURL>`; }
+    });
+    return new Response(rewrittenMpd, {
+      status: upstream.status,
+      headers: {
+        ...cors(),
+        'Content-Type': contentType || 'application/dash+xml',
         'Cache-Control': 'no-cache',
       },
     });

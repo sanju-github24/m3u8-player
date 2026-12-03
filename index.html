@@ -2759,6 +2759,7 @@
             if (ch.channel_id) map[ch.channel_id] = {
               id: ch.channel_id, name: ch.channel_name || 'Channel',
               url, keyId: ch.keyId || '', key: ch.key || '',
+              license_url: ch.license_url || '', user_agent: ch.user_agent || '',
               cookie: ch.cookie || '', logo: ch.channel_logo || ''
             };
           });
@@ -3792,7 +3793,7 @@
         const ch = map[id];
         if (ch) {
           _playingChannelId = ch.id; _playingChannelLogo = ch.logo || null;
-          return loadVideo(ch.url, ch.name, false, { keyId: ch.keyId, key: ch.key, cookie: ch.cookie });
+          return playLiveEntry(ch);
         }
       }
       spin.classList.remove('on');
@@ -4312,7 +4313,43 @@
         return;
       }
       _playingChannelId = ch.id; _playingChannelLogo = ch.logo || null;
-      loadVideo(ch.url, ch.name, false, { keyId: ch.keyId, key: ch.key, cookie: ch.cookie });
+      await playLiveEntry(ch);
+    }
+
+    async function playLiveEntry(ch) {
+      if (ch.license_url || ch.user_agent || /alex4528\.site/i.test(ch.url || '')) {
+        try {
+          const q = new URLSearchParams({
+            feed: 'jtv-resolve',
+            url: ch.url,
+            ...(ch.license_url ? { license: ch.license_url } : {}),
+            ...(ch.user_agent ? { ua: ch.user_agent } : {}),
+          });
+          const res = await fetch(NEW_JSON_URL + '?' + q.toString() + '&_=' + Date.now(), { cache: 'no-store' });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const info = await res.json();
+          const resolvedUrl = info.url || ch.url;
+          const ua = info.ua || ch.user_agent || '';
+          const cookie = info.cookie || ch.cookie || '';
+          if (/\.mpd(\?|$)/i.test(resolvedUrl)) {
+            return loadVideo(resolvedUrl, ch.name, false, {
+              clearKeys: info.clearKeys, keyId: info.keyId || ch.keyId, key: info.key || ch.key,
+              cookie, proxy: { base: NEW_JSON_URL, ua, noref: 1 }
+            });
+          }
+          const via = NEW_JSON_URL + '?url=' + encodeURIComponent(resolvedUrl)
+            + (ua ? '&ua=' + encodeURIComponent(ua) : '')
+            + (cookie ? '&cookie=' + encodeURIComponent(cookie) : '')
+            + '&noref=1';
+          return loadVideo(via, ch.name, false, null);
+        } catch (e) {
+          spin.classList.remove('on');
+          showToast('Could not start ' + ch.name + ': ' + e.message, 4000);
+          announceError();
+          return;
+        }
+      }
+      return loadVideo(ch.url, ch.name, false, { keyId: ch.keyId, key: ch.key, cookie: ch.cookie });
     }
 
     // ══════════════════════════════════════════════════════════
@@ -4865,6 +4902,12 @@
         });
       } catch (e) { console.warn('live-edge config not applied:', e.message); }
 
+      if (drm && drm.cookie) {
+        shakaInst.getNetworkingEngine().registerRequestFilter((type, request) => {
+          request.uris = request.uris.map(uri => withJioToken(uri, drm.cookie));
+        });
+      }
+
       /* DASH through a proxy needs every request rewritten, not just the
          manifest. Shaka resolves a segment against the manifest's own URL, and
          that URL is the proxy's — so left alone it asks the proxy for a path
@@ -4892,14 +4935,9 @@
             return P.base + '?url=' + encodeURIComponent(uri)
               + (P.cookie ? '&cookie=' + encodeURIComponent(P.cookie) : '')
               + (P.ref ? '&ref=' + encodeURIComponent(P.ref) : '')
-              + (P.ua ? '&ua=' + encodeURIComponent(P.ua) : '');
+              + (P.ua ? '&ua=' + encodeURIComponent(P.ua) : '')
+              + (P.noref ? '&noref=1' : '');
           });
-        });
-      }
-
-      if (drm && drm.cookie) {
-        shakaInst.getNetworkingEngine().registerRequestFilter((type, request) => {
-          request.uris = request.uris.map(uri => withJioToken(uri, drm.cookie));
         });
       }
       shakaInst.addEventListener('error', ev => {

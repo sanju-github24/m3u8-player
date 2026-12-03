@@ -14,6 +14,11 @@ const FEEDS = [
     ok: (t) => t.startsWith("#EXTM3U") && (t.match(/#EXTINF/g) || []).length > 100 && t.includes("__hdnea__="),
   },
   {
+    file: "jin.m3u",
+    url: "https://raw.githubusercontent.com/maybetv/jojo/refs/heads/main/jin.m3u",
+    ok: (t) => t.includes("#EXTM3U") && (t.match(/#EXTINF/g) || []).length > 100,
+  },
+  {
     file: "hotstar.m3u",
     url: "https://raw.githubusercontent.com/sportlive18/sportlink-update/refs/heads/main/tstar.m3u",
     ok: (t) => t.startsWith("#EXTM3U") && (t.match(/#EXTINF/g) || []).length > 20 && t.includes("hdntl="),
