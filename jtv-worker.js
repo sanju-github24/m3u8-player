@@ -68,6 +68,9 @@ const PRIME_JSON =
 const CRICKET_JSON =
   'https://raw.githubusercontent.com/dilzyking/allrounderlive/refs/heads/main/api/cricket.json';
 
+const SPORTS_JSON =
+  'https://raw.githubusercontent.com/dilzyking/allrounder2.0/refs/heads/main/api/sports.json';
+
 const PV_SERVER_ORDER = [
   'Cloudfront Server 1',
   'Amazon Server',
@@ -100,6 +103,7 @@ export default {
     if (feed === 'hotstar') return handleHotstarFeed();
     if (feed === 'prime') return handlePrimeFeed();
     if (feed === 'cricket') return handleCricketFeed();
+    if (feed === 'sports') return handleSportsFeed();
     if (feed === 'tmdb') return handleTmdbFeed(reqUrl);
 
     return handleFeed(env, ctx);
@@ -564,6 +568,123 @@ async function handleCricketFeed() {
     return json(
       {
         error: 'cricket_feed',
+        message: e.message,
+      },
+      502
+    );
+  }
+}
+
+// ALLROUNDER 2.0 SPORTS CHANNELS FEED
+
+function parseSportsKeys(rawKey, rawKeyId) {
+  const clearKeys = {};
+  const entries = Array.isArray(rawKey) ? rawKey : [rawKey];
+
+  for (const item of entries) {
+    const text = cleanValue(item);
+    if (!text) continue;
+    if (text.includes(':')) {
+      const [kid = '', k = ''] = text.split(':');
+      const nk = kid.replace(/-/g, '').toLowerCase().trim();
+      const nv = k.replace(/-/g, '').toLowerCase().trim();
+      if (nk && nv) clearKeys[nk] = nv;
+    } else {
+      const nk = cleanValue(rawKeyId).replace(/-/g, '').toLowerCase().trim();
+      const nv = text.replace(/-/g, '').toLowerCase().trim();
+      if (nk && nv) clearKeys[nk] = nv;
+    }
+  }
+
+  const pairs = Object.entries(clearKeys);
+  return {
+    clearKeys,
+    keyId: pairs.length ? pairs[0][0] : '',
+    key: pairs.length ? pairs[0][1] : '',
+  };
+}
+
+function sportsChannelShape(ch) {
+  if (!ch || typeof ch !== 'object') return null;
+
+  const base = normalize({
+    ...ch,
+    key_id: null,
+    key: '',
+    group: ch.group || ch.channel_group || ch.category || 'Sports',
+  });
+  if (!base.channel_id || !base.channel_url) return null;
+
+  const { clearKeys, keyId, key } = parseSportsKeys(ch.key, ch.keyId || ch.key_id);
+  const cookie = base.cookie || cleanValue(ch.cookie);
+  const expiry =
+    tokenExpiry(cookie) ||
+    cleanValue(ch.cookie_expire ?? ch.expire_time) ||
+    '0';
+
+  return {
+    ...base,
+    channel_group: base.channel_group || 'Sports',
+    keyId,
+    key,
+    clearKeys,
+    cookie,
+    expire_time: expiry,
+    token_expired:
+      Number(expiry) > 0
+        ? Number(expiry) <= Date.now() / 1000
+        : null,
+  };
+}
+
+async function handleSportsFeed() {
+  try {
+    const res = await fetchMirrored('sports.json', SPORTS_JSON, {
+      accept: 'application/json',
+      'user-agent': 'player.html/1.0',
+    });
+
+    if (!res.ok) {
+      return json(
+        {
+          error: 'sports_feed',
+          status: res.status,
+        },
+        502
+      );
+    }
+
+    const parsed = JSON.parse(await res.text());
+    const rows = Array.isArray(parsed)
+      ? parsed
+      : Array.isArray(parsed?.channels)
+        ? parsed.channels
+        : [];
+
+    const channels = rows.map(sportsChannelShape).filter(Boolean);
+    if (!channels.length) {
+      return json(
+        { error: 'sports_feed', message: '0 channels' },
+        502
+      );
+    }
+
+    return json(
+      {
+        updated: cleanValue(parsed?.last_updated),
+        channels,
+      },
+      200,
+      {
+        'X-Feed-Source': 'sports.json',
+        'X-Feed-Updated': cleanValue(parsed?.last_updated) || new Date().toISOString(),
+        'X-Channel-Count': String(channels.length),
+      }
+    );
+  } catch (e) {
+    return json(
+      {
+        error: 'sports_feed',
         message: e.message,
       },
       502

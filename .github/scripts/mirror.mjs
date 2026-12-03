@@ -43,6 +43,11 @@ const FEEDS = [
     url: "https://raw.githubusercontent.com/dilzyking/allrounderlive/refs/heads/main/api/cricket.json",
     ok: (t) => Array.isArray(JSON.parse(t)),
   },
+  {
+    file: "sports.json",
+    url: "https://raw.githubusercontent.com/dilzyking/allrounder2.0/refs/heads/main/api/sports.json",
+    ok: (t) => Array.isArray(JSON.parse(t).channels),
+  },
 ];
 
 let failures = 0;

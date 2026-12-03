@@ -3622,7 +3622,7 @@
        one fixture from it. Unlike a bundle URL this holds no stream details,
        so it does not rot when the tokens behind it are rotated — it names
        what to show and the feed is read fresh on arrival. */
-    const TAB_KEYS = { custom: 'custom', tmdb: 'tmdb', live: 'live', sony: 'sony', fc: 'fc', bb: 'bb', willow: 'willow', prime: 'prime', cricket: 'cricket', iptv: 'iptv' };
+    const TAB_KEYS = { custom: 'custom', tmdb: 'tmdb', live: 'live', sony: 'sony', fc: 'fc', bb: 'bb', willow: 'willow', prime: 'prime', cricket: 'cricket', sports: 'sports', iptv: 'iptv' };
 
     /* Solo: this window exists to play one thing.
      *
@@ -3770,6 +3770,23 @@
         const m = (_cricketList || []).find(x => String(x.id) === String(id));
         const srv = new URLSearchParams(location.search).get('srv');
         if (m) return playCricket(m.id, srv != null ? Number(srv) : null);
+      } else if (tabKey === 'sports') {
+        const r = await fetch(NEW_JSON_URL + '?feed=sports&_=' + Date.now(), { cache: 'no-store' });
+        if (r.ok) {
+          const body = await r.json();
+          const list = Array.isArray(body) ? body : (body.channels || []);
+          const ch = list.find(x => String(x.channel_id || x.id) === String(id));
+          if (ch) {
+            _playingChannelId = ch.channel_id || ch.id;
+            _playingChannelLogo = ch.channel_logo || null;
+            return loadVideo(ch.channel_url || ch.stream_url, ch.channel_name || ch.name, false, {
+              clearKeys: ch.clearKeys,
+              keyId: ch.keyId,
+              key: ch.key,
+              cookie: ch.cookie,
+            });
+          }
+        }
       } else if (tabKey === 'live') {
         const map = await getChMap();
         const ch = map[id];
@@ -4808,11 +4825,24 @@
         manifest: { retryParameters: { maxAttempts: 6, baseDelay: 800 } },
         abr: { enabled: true },
       };
-      if (drm && drm.keyId && drm.key) {
-        const kid = String(drm.keyId).replace(/-/g, '').toLowerCase().trim();
-        const key = String(drm.key).replace(/-/g, '').toLowerCase().trim();
-        cfg.drm = { clearKeys: { [kid]: key } };
-        drmBadge.style.display = 'flex';
+      if (drm) {
+        const ck = {};
+        if (drm.clearKeys && typeof drm.clearKeys === 'object') {
+          for (const [k, v] of Object.entries(drm.clearKeys)) {
+            const nk = String(k).replace(/-/g, '').toLowerCase().trim();
+            const nv = String(v).replace(/-/g, '').toLowerCase().trim();
+            if (nk && nv) ck[nk] = nv;
+          }
+        }
+        if (drm.keyId && drm.key) {
+          const kid = String(drm.keyId).replace(/-/g, '').toLowerCase().trim();
+          const key = String(drm.key).replace(/-/g, '').toLowerCase().trim();
+          if (kid && key) ck[kid] = key;
+        }
+        if (Object.keys(ck).length) {
+          cfg.drm = { clearKeys: ck };
+          drmBadge.style.display = 'flex';
+        }
       }
       shakaInst.configure(cfg);
 
