@@ -1,8 +1,60 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "12:37:27 04-12-2026",
+    "last update time": "21:13:20 04-12-2026",
     "matches": [
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090557894_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703125362934_ISL26_EBFC_vs_PunjabFC_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "East Bengal FC vs Punjab FC - 4 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796442199~acl=/*~id=67649152736714518759951276986841~hmac=3ebcb65bf84924d24f1e188503c8000e9234634ba9bd39c8a25a1ca2acbd1492",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796442199~acl=/*~id=67649152736714518759951276986841~hmac=3ebcb65bf84924d24f1e188503c8000e9234634ba9bd39c8a25a1ca2acbd1492",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796442199~acl=/*~id=67649152736714518759951276986841~hmac=3ebcb65bf84924d24f1e188503c8000e9234634ba9bd39c8a25a1ca2acbd1492"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090557894_HIN",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703125362934_ISL26_EBFC_vs_PunjabFC_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "HIN",
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "East Bengal FC vs Punjab FC - 4 Dec 2026 [HIN]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive0412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796442199~acl=/*~id=67649152736714518759951276986841~hmac=3ebcb65bf84924d24f1e188503c8000e9234634ba9bd39c8a25a1ca2acbd1492",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive0412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796442199~acl=/*~id=67649152736714518759951276986841~hmac=3ebcb65bf84924d24f1e188503c8000e9234634ba9bd39c8a25a1ca2acbd1492",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive0412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796442199~acl=/*~id=67649152736714518759951276986841~hmac=3ebcb65bf84924d24f1e188503c8000e9234634ba9bd39c8a25a1ca2acbd1492"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090557894_BEN",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703125362934_ISL26_EBFC_vs_PunjabFC_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "BEN",
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "East Bengal FC vs Punjab FC - 4 Dec 2026 [BEN]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive0412/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796442199~acl=/*~id=67649152736714518759951276986841~hmac=3ebcb65bf84924d24f1e188503c8000e9234634ba9bd39c8a25a1ca2acbd1492",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive0412/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796442199~acl=/*~id=67649152736714518759951276986841~hmac=3ebcb65bf84924d24f1e188503c8000e9234634ba9bd39c8a25a1ca2acbd1492",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive0412/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796442199~acl=/*~id=67649152736714518759951276986841~hmac=3ebcb65bf84924d24f1e188503c8000e9234634ba9bd39c8a25a1ca2acbd1492"
+        },
+        {
+            "event_category": "Boxing",
+            "isLive": true,
+            "contentId": "1090558134_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030529/1796281664543456_Zuffa-Boxing_Prelim-Main-Card_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 1",
+            "audioLanguageName": "ENG",
+            "event_name": "Zuffa Boxing",
+            "match_name": "Prelims & Main Card - 4 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796442199~acl=/*~id=67649152736714518759951276986841~hmac=3ebcb65bf84924d24f1e188503c8000e9234634ba9bd39c8a25a1ca2acbd1492",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796442199~acl=/*~id=67649152736714518759951276986841~hmac=3ebcb65bf84924d24f1e188503c8000e9234634ba9bd39c8a25a1ca2acbd1492",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796442199~acl=/*~id=67649152736714518759951276986841~hmac=3ebcb65bf84924d24f1e188503c8000e9234634ba9bd39c8a25a1ca2acbd1492"
+        },
         {
             "event_category": "Football",
             "isLive": false,
@@ -11,6 +63,15 @@
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - Matchday 6 - UEFA Champions League 2026-27"
+        },
+        {
+            "event_category": "Football",
+            "isLive": false,
+            "contentId": 1090557868,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796132849581608_UCL26_MD6_Arsenal_vs_Real-Madrid_promo_DDT_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "Upcoming - Arsenal FC vs Real Madrid - UEFA Champions League 2026-27"
         },
         {
             "event_category": "Football",
@@ -33,29 +94,20 @@
         {
             "event_category": "Football",
             "isLive": false,
-            "contentId": 1090558161,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030496/1796194735352802_ISL_Odissa-FC-vs-Bengaluru-FC_Promo_today_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "HIN",
-            "event_name": "Upcoming - MG Indian Super League 2026-27"
-        },
-        {
-            "event_category": "Football",
-            "isLive": false,
-            "contentId": 1090557868,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796132849581608_UCL26_MD6_Arsenal_vs_Real-Madrid_promo_DDT_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "ENG",
-            "event_name": "Upcoming - Arsenal FC vs Real Madrid - UEFA Champions League 2026-27"
-        },
-        {
-            "event_category": "Football",
-            "isLive": false,
             "contentId": 1090557874,
             "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796133576276608_UCL26_MD6_Liverpool_vs_Porto_promo_DDT_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - Liverpool vs FC Porto - UEFA Champions League 2026-27"
+        },
+        {
+            "event_category": "Cricket",
+            "isLive": false,
+            "contentId": 1090558173,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030606/1796383391815627_ACC-U19-Womens_promo_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 5",
+            "audioLanguageName": "HIN",
+            "event_name": "Upcoming - DP World Women's U19 Asia Cup 2026"
         },
         {
             "event_category": "Cricket",
@@ -67,15 +119,6 @@
             "event_name": "Upcoming - Asia Cup 2027"
         },
         {
-            "event_category": "Cricket",
-            "isLive": false,
-            "contentId": 1090558173,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030573/1796309256084722_womens_u19_Asia_cup_landscape_thumbnail.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "HIN",
-            "event_name": "Upcoming - DP World Women's U19 Asia Cup 2026"
-        },
-        {
             "event_category": "Fight Sports",
             "isLive": false,
             "contentId": 1090557648,
@@ -83,6 +126,15 @@
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - UFC 335 - Oliveira vs Lopes"
+        },
+        {
+            "event_category": "Football",
+            "isLive": false,
+            "contentId": 1090558161,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "HIN",
+            "event_name": "Upcoming - MG Indian Super League 2026-27"
         },
         {
             "event_category": "Cricket",
