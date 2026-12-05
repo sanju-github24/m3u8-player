@@ -13,12 +13,49 @@
       "teamB": "ILT T20",
       "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-      "startTimeIST": "2026-12-05 20:00:14 IST",
-      "endTimeIST": "2026-12-06 00:00:18 IST",
-      "startTimeUTC": "2026/12/05 14:30:14 +0000",
-      "endTimeUTC": "2026/12/05 18:30:18 +0000"
+      "startTimeIST": "2026-12-06 15:30:52 IST",
+      "endTimeIST": "2026-12-07 00:00:57 IST",
+      "startTimeUTC": "2026/12/06 10:00:52 +0000",
+      "endTimeUTC": "2026/12/06 18:30:57 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gx7wb3pas6/out/v1/dbf0ba4bde3e4fe483ea8a0a00c7193d/cenc.mpd",
+        "key": "17de5c4a8fd7017e52973196ed075031:1049e3c18c18538025e783587bae0ec5"
+      },
+      {
+        "title": "FANCODE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+      },
+      {
+        "title": "WILLOW - ALT",
+        "type": "dash",
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/gx7wb3pas6/out/v1/dbf0ba4bde3e4fe483ea8a0a00c7193d/cenc.mpd",
+        "key": "17de5c4a8fd7017e52973196ed075031:1049e3c18c18538025e783587bae0ec5"
+      },
+      {
+        "title": "TEN SPORTS HD",
+        "type": "hls",
+        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "ZEE ZEST - IN",
+        "type": "dash",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
+        "key": "ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735"
+      },
+      {
+        "title": "UNITE8 SPORTS - IN",
+        "type": "dash",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
+        "key": "bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060"
+      }
+    ]
   },
   {
     "id": 6805,
@@ -174,6 +211,48 @@
       "endTimeIST": "2026-12-09 21:30:57 IST",
       "startTimeUTC": "2026/12/09 08:00:00 +0000",
       "endTimeUTC": "2026/12/09 16:00:57 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 14554,
+    "title": "New Zealand Women vs Bangladesh Women",
+    "slug": "New-Zealand-Women-vs-Bangladesh-Women",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "New Zealand Women",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
+      "teamB": "Bangladesh Women",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
+      "startTimeIST": "2026-12-10 08:30:00 IST",
+      "endTimeIST": "2026-12-10 12:30:00 IST",
+      "startTimeUTC": "2026/12/10 03:00:00 +0000",
+      "endTimeUTC": "2026/12/10 07:00:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 14555,
+    "title": "Melbourne Renegades vs Perth Scorchers",
+    "slug": "Melbourne-Renegades-vs-Perth-Scorchers",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Melbourne Renegades",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187761/image",
+      "teamB": "Perth Scorchers",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187735/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "startTimeIST": "2026-12-12 14:40:00 IST",
+      "endTimeIST": "2026-12-12 18:40:00 IST",
+      "startTimeUTC": "2026/12/12 09:10:00 +0000",
+      "endTimeUTC": "2026/12/12 13:10:00 +0000"
     },
     "dashStreams": []
   }

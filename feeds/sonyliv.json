@@ -1,46 +1,72 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "18:05:13 05-12-2026",
+    "last update time": "02:10:43 06-12-2026",
     "matches": [
         {
-            "event_category": "Football",
+            "event_category": "Fight Sports",
             "isLive": true,
-            "contentId": "1090557926_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703966827934_ISL26_FC_Goa_vs_MumbaiCity_FC_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
+            "contentId": "1090558025_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "ENG",
-            "event_name": "MG Indian Super League 2026-27",
-            "match_name": "FC Goa vs Mumbai City FC - 5 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796517312~acl=/*~id=97758693923255220578465283536690~hmac=650c3f5d6a27c4e3cecddb454df2e5aa9ecb5051dd550315955402fe26465230",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796517312~acl=/*~id=97758693923255220578465283536690~hmac=650c3f5d6a27c4e3cecddb454df2e5aa9ecb5051dd550315955402fe26465230",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796517312~acl=/*~id=97758693923255220578465283536690~hmac=650c3f5d6a27c4e3cecddb454df2e5aa9ecb5051dd550315955402fe26465230"
+            "event_name": "UFC Fight Night - Israel Adesanya vs Roman Kopylov",
+            "match_name": "UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796546442~acl=/*~id=88515356073603736529932075373113~hmac=cfdc3f49cf91d61073229ed137e23013916d392cd2df6a50a7d7e252c34323a3",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796546442~acl=/*~id=88515356073603736529932075373113~hmac=cfdc3f49cf91d61073229ed137e23013916d392cd2df6a50a7d7e252c34323a3",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796546442~acl=/*~id=88515356073603736529932075373113~hmac=cfdc3f49cf91d61073229ed137e23013916d392cd2df6a50a7d7e252c34323a3"
         },
         {
-            "event_category": "Football",
+            "event_category": "Fight Sports",
             "isLive": true,
-            "contentId": "1090557926_HIN",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703966827934_ISL26_FC_Goa_vs_MumbaiCity_FC_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
+            "contentId": "1090558025_HIN",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "HIN",
-            "event_name": "MG Indian Super League 2026-27",
-            "match_name": "FC Goa vs Mumbai City FC - 5 Dec 2026 [HIN]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796517312~acl=/*~id=97758693923255220578465283536690~hmac=650c3f5d6a27c4e3cecddb454df2e5aa9ecb5051dd550315955402fe26465230",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796517312~acl=/*~id=97758693923255220578465283536690~hmac=650c3f5d6a27c4e3cecddb454df2e5aa9ecb5051dd550315955402fe26465230",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796517312~acl=/*~id=97758693923255220578465283536690~hmac=650c3f5d6a27c4e3cecddb454df2e5aa9ecb5051dd550315955402fe26465230"
+            "event_name": "UFC Fight Night - Israel Adesanya vs Roman Kopylov",
+            "match_name": "UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [HIN]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796546442~acl=/*~id=88515356073603736529932075373113~hmac=cfdc3f49cf91d61073229ed137e23013916d392cd2df6a50a7d7e252c34323a3",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796546442~acl=/*~id=88515356073603736529932075373113~hmac=cfdc3f49cf91d61073229ed137e23013916d392cd2df6a50a7d7e252c34323a3",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796546442~acl=/*~id=88515356073603736529932075373113~hmac=cfdc3f49cf91d61073229ed137e23013916d392cd2df6a50a7d7e252c34323a3"
         },
         {
-            "event_category": "Golf",
+            "event_category": "Fight Sports",
             "isLive": true,
-            "contentId": "1090557919_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611720506595_DP-World_27_Nedbank-Golf-Challenge_Day3_landscape_thumb.jpg",
-            "broadcast_channel": "LIV",
-            "audioLanguageName": "ENG",
-            "event_name": "DP World Tour",
-            "match_name": "Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796517312~acl=/*~id=97758693923255220578465283536690~hmac=650c3f5d6a27c4e3cecddb454df2e5aa9ecb5051dd550315955402fe26465230",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796517312~acl=/*~id=97758693923255220578465283536690~hmac=650c3f5d6a27c4e3cecddb454df2e5aa9ecb5051dd550315955402fe26465230",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796517312~acl=/*~id=97758693923255220578465283536690~hmac=650c3f5d6a27c4e3cecddb454df2e5aa9ecb5051dd550315955402fe26465230"
+            "contentId": "1090558025_TAM",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 5",
+            "audioLanguageName": "TAM",
+            "event_name": "UFC Fight Night - Israel Adesanya vs Roman Kopylov",
+            "match_name": "UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [TAM]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796546442~acl=/*~id=88515356073603736529932075373113~hmac=cfdc3f49cf91d61073229ed137e23013916d392cd2df6a50a7d7e252c34323a3",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796546442~acl=/*~id=88515356073603736529932075373113~hmac=cfdc3f49cf91d61073229ed137e23013916d392cd2df6a50a7d7e252c34323a3",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796546442~acl=/*~id=88515356073603736529932075373113~hmac=cfdc3f49cf91d61073229ed137e23013916d392cd2df6a50a7d7e252c34323a3"
+        },
+        {
+            "event_category": "Fight Sports",
+            "isLive": true,
+            "contentId": "1090558025_TEL",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 5",
+            "audioLanguageName": "TEL",
+            "event_name": "UFC Fight Night - Israel Adesanya vs Roman Kopylov",
+            "match_name": "UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [TEL]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796546442~acl=/*~id=88515356073603736529932075373113~hmac=cfdc3f49cf91d61073229ed137e23013916d392cd2df6a50a7d7e252c34323a3",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796546442~acl=/*~id=88515356073603736529932075373113~hmac=cfdc3f49cf91d61073229ed137e23013916d392cd2df6a50a7d7e252c34323a3",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796546442~acl=/*~id=88515356073603736529932075373113~hmac=cfdc3f49cf91d61073229ed137e23013916d392cd2df6a50a7d7e252c34323a3"
+        },
+        {
+            "event_category": "Fight Sports",
+            "isLive": true,
+            "contentId": "1090558025_KAN",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 5",
+            "audioLanguageName": "KAN",
+            "event_name": "UFC Fight Night - Israel Adesanya vs Roman Kopylov",
+            "match_name": "UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [KAN]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796546442~acl=/*~id=88515356073603736529932075373113~hmac=cfdc3f49cf91d61073229ed137e23013916d392cd2df6a50a7d7e252c34323a3",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796546442~acl=/*~id=88515356073603736529932075373113~hmac=cfdc3f49cf91d61073229ed137e23013916d392cd2df6a50a7d7e252c34323a3",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796546442~acl=/*~id=88515356073603736529932075373113~hmac=cfdc3f49cf91d61073229ed137e23013916d392cd2df6a50a7d7e252c34323a3"
         },
         {
             "event_category": "Football",
@@ -63,6 +89,15 @@
         {
             "event_category": "Football",
             "isLive": false,
+            "contentId": 1090558161,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030496/1796199876424802_ISL_Kerala-Blasters-FC-vs-Churchill-Brothers-FC_Promo_today_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "HIN",
+            "event_name": "Upcoming - MG Indian Super League 2026-27"
+        },
+        {
+            "event_category": "Football",
+            "isLive": false,
             "contentId": 1090557866,
             "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796131716728608_UCL26_MD6_Barcelona_vs_Man-City_promo_DDT_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 2",
@@ -77,15 +112,6 @@
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - Aston Villa vs PSG - UEFA Champions League 2026-27"
-        },
-        {
-            "event_category": "Football",
-            "isLive": false,
-            "contentId": 1090558161,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030496/1796197983449802_ISL_Inter-Kashi-vs-Mohun-Bagan-Super-Giant_Promo_tonight_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "HIN",
-            "event_name": "Upcoming - MG Indian Super League 2026-27"
         },
         {
             "event_category": "Football",
