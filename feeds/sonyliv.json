@@ -1,20 +1,46 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "09:09:57 05-12-2026",
+    "last update time": "18:05:13 05-12-2026",
     "matches": [
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090557926_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703966827934_ISL26_FC_Goa_vs_MumbaiCity_FC_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "FC Goa vs Mumbai City FC - 5 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796517312~acl=/*~id=97758693923255220578465283536690~hmac=650c3f5d6a27c4e3cecddb454df2e5aa9ecb5051dd550315955402fe26465230",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796517312~acl=/*~id=97758693923255220578465283536690~hmac=650c3f5d6a27c4e3cecddb454df2e5aa9ecb5051dd550315955402fe26465230",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796517312~acl=/*~id=97758693923255220578465283536690~hmac=650c3f5d6a27c4e3cecddb454df2e5aa9ecb5051dd550315955402fe26465230"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090557926_HIN",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703966827934_ISL26_FC_Goa_vs_MumbaiCity_FC_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "HIN",
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "FC Goa vs Mumbai City FC - 5 Dec 2026 [HIN]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796517312~acl=/*~id=97758693923255220578465283536690~hmac=650c3f5d6a27c4e3cecddb454df2e5aa9ecb5051dd550315955402fe26465230",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796517312~acl=/*~id=97758693923255220578465283536690~hmac=650c3f5d6a27c4e3cecddb454df2e5aa9ecb5051dd550315955402fe26465230",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796517312~acl=/*~id=97758693923255220578465283536690~hmac=650c3f5d6a27c4e3cecddb454df2e5aa9ecb5051dd550315955402fe26465230"
+        },
         {
             "event_category": "Golf",
             "isLive": true,
-            "contentId": "1090557914_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030430/1796113969907310_DP-World_27_Australian-Open_Day-3_landscape_thumb.jpg",
+            "contentId": "1090557919_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611720506595_DP-World_27_Nedbank-Golf-Challenge_Day3_landscape_thumb.jpg",
             "broadcast_channel": "LIV",
             "audioLanguageName": "ENG",
             "event_name": "DP World Tour",
-            "match_name": "Capital.com Australian Open - Day 3 - 5 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Golf_Cap0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796485197~acl=/*~id=75402391653951352453099745462564~hmac=27c4d4aebac0e67747941d05ee043833d12c1dda62cbe5c8cfd75378e6dd5319",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Golf_Cap0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796485197~acl=/*~id=75402391653951352453099745462564~hmac=27c4d4aebac0e67747941d05ee043833d12c1dda62cbe5c8cfd75378e6dd5319",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Golf_Cap0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796485197~acl=/*~id=75402391653951352453099745462564~hmac=27c4d4aebac0e67747941d05ee043833d12c1dda62cbe5c8cfd75378e6dd5319"
+            "match_name": "Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796517312~acl=/*~id=97758693923255220578465283536690~hmac=650c3f5d6a27c4e3cecddb454df2e5aa9ecb5051dd550315955402fe26465230",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796517312~acl=/*~id=97758693923255220578465283536690~hmac=650c3f5d6a27c4e3cecddb454df2e5aa9ecb5051dd550315955402fe26465230",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796517312~acl=/*~id=97758693923255220578465283536690~hmac=650c3f5d6a27c4e3cecddb454df2e5aa9ecb5051dd550315955402fe26465230"
         },
         {
             "event_category": "Football",
@@ -55,20 +81,20 @@
         {
             "event_category": "Football",
             "isLive": false,
+            "contentId": 1090558161,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030496/1796197983449802_ISL_Inter-Kashi-vs-Mohun-Bagan-Super-Giant_Promo_tonight_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "HIN",
+            "event_name": "Upcoming - MG Indian Super League 2026-27"
+        },
+        {
+            "event_category": "Football",
+            "isLive": false,
             "contentId": 1090557874,
             "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796133576276608_UCL26_MD6_Liverpool_vs_Porto_promo_DDT_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - Liverpool vs FC Porto - UEFA Champions League 2026-27"
-        },
-        {
-            "event_category": "Football",
-            "isLive": false,
-            "contentId": 1090558161,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030496/1796195961157802_ISL_FC-Goa-vs-Mumbai-City-FC_Promo_today_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "HIN",
-            "event_name": "Upcoming - MG Indian Super League 2026-27"
         },
         {
             "event_category": "Cricket",
@@ -96,6 +122,15 @@
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - UFC 335 - Oliveira vs Lopes"
+        },
+        {
+            "event_category": "Football",
+            "isLive": false,
+            "contentId": 1090558294,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030655/1796453812952393_champions_leagues_9th_Dec__landscape_thumbnail.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "Upcoming - UEFA Champions League 2026-27"
         },
         {
             "event_category": "Cricket",
