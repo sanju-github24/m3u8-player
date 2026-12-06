@@ -1,32 +1,8 @@
 {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "07:23:26 AM 06-12-2026",
+    "last update time": "02:37:33 PM 06-12-2026",
     "matches": [
-        {
-            "event_category": "Cricket",
-            "match_id": 4251178,
-            "title": "Nepal vs Uganda (ICC Cricket World Cup Qualifiers Playoff, 2026)",
-            "match_name": "Nepal vs Uganda",
-            "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251178_53172_NEP_UGA_FC-Web.png",
-            "team_1": "Nepal",
-            "team_2": "Uganda",
-            "status": "UPCOMING",
-            "startTime": "08:45:00 AM 06-12-2026"
-        },
-        {
-            "event_category": "Cricket",
-            "match_id": 4251179,
-            "title": "Italy vs Namibia (ICC Cricket World Cup Qualifiers Playoff, 2026)",
-            "match_name": "Italy vs Namibia",
-            "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251179_53172_ITA_NAM_FC-Web.png",
-            "team_1": "Italy",
-            "team_2": "Namibia",
-            "status": "UPCOMING",
-            "startTime": "08:45:00 AM 06-12-2026"
-        },
         {
             "event_category": "Cricket",
             "match_id": 4251068,
@@ -52,18 +28,6 @@
             "startTime": "04:00:00 PM 06-12-2026"
         },
         {
-            "event_category": "Football",
-            "match_id": 4250023,
-            "title": "Burnley vs Preston North End F.C. (EFL Championship 2026-27)",
-            "match_name": "Burnley vs Preston North End F.C.",
-            "event_name": "EFL Championship 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250023_52993_BUR_PST_fc-web.jpg",
-            "team_1": "Burnley",
-            "team_2": "Preston North End F.C.",
-            "status": "UPCOMING",
-            "startTime": "05:30:00 PM 06-12-2026"
-        },
-        {
             "event_category": "Cricket",
             "match_id": 4251069,
             "title": "Desert Vipers vs Dubai Capitals (DP World ILT20 2026)",
@@ -76,18 +40,6 @@
             "startTime": "08:00:00 PM 06-12-2026"
         },
         {
-            "event_category": "Football",
-            "match_id": 4247717,
-            "title": "CA Osasuna vs Elche CF (LALIGA 2026-27)",
-            "match_name": "CA Osasuna vs Elche CF",
-            "event_name": "LALIGA 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4247717_53004_OSN_ELC_FC-Web.png",
-            "team_1": "CA Osasuna",
-            "team_2": "Elche CF",
-            "status": "UPCOMING",
-            "startTime": "06:30:00 PM 06-12-2026"
-        },
-        {
             "event_category": "Cricket",
             "match_id": 4250923,
             "title": "Wadi Kabir Royals Women vs Danube Titans  Women (Oman Women's D20, 2026)",
@@ -98,6 +50,30 @@
             "team_2": "Danube Titans  Women",
             "status": "UPCOMING",
             "startTime": "08:30:00 PM 06-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4250023,
+            "title": "Burnley vs Preston North End F.C. (EFL Championship 2026-27)",
+            "match_name": "Burnley vs Preston North End F.C.",
+            "event_name": "EFL Championship 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250023_52993_BUR_PST_fc-web.jpg",
+            "team_1": "Burnley",
+            "team_2": "Preston North End F.C.",
+            "status": "UPCOMING",
+            "startTime": "05:30:00 PM 06-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4247717,
+            "title": "CA Osasuna vs Elche CF (LALIGA 2026-27)",
+            "match_name": "CA Osasuna vs Elche CF",
+            "event_name": "LALIGA 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4247717_53004_OSN_ELC_FC-Web.png",
+            "team_1": "CA Osasuna",
+            "team_2": "Elche CF",
+            "status": "UPCOMING",
+            "startTime": "06:30:00 PM 06-12-2026"
         },
         {
             "event_category": "Football",
@@ -134,30 +110,6 @@
             "team_2": "Real Betis",
             "status": "UPCOMING",
             "startTime": "01:30:00 AM 07-12-2026"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4251170,
-            "title": "Castell\u00f3n vs Almer\u00eda (LALIGA Hypermotion 2026-27)",
-            "match_name": "Castell\u00f3n vs Almer\u00eda",
-            "event_name": "LALIGA Hypermotion 2026-27",
-            "src": "https://images.fancode.com/aig/match/v1795678540546/4251170_CASACARDS_APP.png",
-            "team_1": "Castell\u00f3n",
-            "team_2": "Almer\u00eda",
-            "status": "UPCOMING",
-            "startTime": "08:45:00 PM 06-12-2026"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4251171,
-            "title": "Sporting de Gij\u00f3n vs Granada (LALIGA Hypermotion 2026-27)",
-            "match_name": "Sporting de Gij\u00f3n vs Granada",
-            "event_name": "LALIGA Hypermotion 2026-27",
-            "src": "https://images.fancode.com/aig/match/v1795678540546/4251171_CASACARDS_APP.png",
-            "team_1": "Sporting de Gij\u00f3n",
-            "team_2": "Granada",
-            "status": "UPCOMING",
-            "startTime": "11:00:00 PM 06-12-2026"
         },
         {
             "event_category": "Cricket",
@@ -197,27 +149,51 @@
         },
         {
             "event_category": "Football",
-            "match_id": 4249867,
-            "title": "Sydney FC vs Melbourne Victory (A-League 2026-27)",
-            "match_name": "Sydney FC vs Melbourne Victory",
-            "event_name": "A-League 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249867_53101_SYD_MLV_fc-Web_1792223293951.jpg",
-            "team_1": "Sydney FC",
-            "team_2": "Melbourne Victory",
+            "match_id": 4251170,
+            "title": "Castell\u00f3n vs Almer\u00eda (LALIGA Hypermotion 2026-27)",
+            "match_name": "Castell\u00f3n vs Almer\u00eda",
+            "event_name": "LALIGA Hypermotion 2026-27",
+            "src": "https://images.fancode.com/aig/match/v1795678540546/4251170_CASACARDS_APP.png",
+            "team_1": "Castell\u00f3n",
+            "team_2": "Almer\u00eda",
             "status": "UPCOMING",
-            "startTime": "11:30:00 AM 06-12-2026"
+            "startTime": "08:45:00 PM 06-12-2026"
         },
         {
-            "event_category": "Motorsports",
-            "match_id": 139665,
-            "title": "Feature Race vs Yas Island (F2 ABU DHABI 2026)",
-            "match_name": "Feature Race",
-            "event_name": "F2 ABU DHABI 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/Formula2_old_Match_card_1795686330431.jpg",
-            "team_1": "Feature Race",
-            "team_2": "Yas Island",
+            "event_category": "Football",
+            "match_id": 4251171,
+            "title": "Sporting de Gij\u00f3n vs Granada (LALIGA Hypermotion 2026-27)",
+            "match_name": "Sporting de Gij\u00f3n vs Granada",
+            "event_name": "LALIGA Hypermotion 2026-27",
+            "src": "https://images.fancode.com/aig/match/v1795678540546/4251171_CASACARDS_APP.png",
+            "team_1": "Sporting de Gij\u00f3n",
+            "team_2": "Granada",
             "status": "UPCOMING",
-            "startTime": "02:45:00 PM 06-12-2026"
+            "startTime": "11:00:00 PM 06-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4250654,
+            "title": "South Africa vs Bangladesh (Bangladesh tour of South Africa, 2026)",
+            "match_name": "South Africa vs Bangladesh",
+            "event_name": "Bangladesh tour of South Africa, 2026",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/SA_vs_BAN_ODI_2026_FC-WEB.jpg",
+            "team_1": "South Africa",
+            "team_2": "Bangladesh",
+            "status": "UPCOMING",
+            "startTime": "05:00:00 PM 07-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251322,
+            "title": "Bhutan vs Thailand (Gelephu Men's T20I Series 2026)",
+            "match_name": "Bhutan vs Thailand",
+            "event_name": "Gelephu Men's T20I Series 2026",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251322_53177_BHU_THA_fc-web.jpg",
+            "team_1": "Bhutan",
+            "team_2": "Thailand",
+            "status": "UPCOMING",
+            "startTime": "01:00:00 PM 07-12-2026"
         },
         {
             "event_category": "Formula 1",
@@ -244,18 +220,6 @@
             "startTime": "10:00:00 PM 06-12-2026"
         },
         {
-            "event_category": "Cricket",
-            "match_id": 4251322,
-            "title": "Bhutan vs Thailand (Gelephu Men's T20I Series 2026)",
-            "match_name": "Bhutan vs Thailand",
-            "event_name": "Gelephu Men's T20I Series 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251322_53177_BHU_THA_fc-web.jpg",
-            "team_1": "Bhutan",
-            "team_2": "Thailand",
-            "status": "UPCOMING",
-            "startTime": "01:00:00 PM 07-12-2026"
-        },
-        {
             "event_category": "Golf",
             "match_id": 4250619,
             "title": "ATL vs LA vs Palm Beach Gardens, FL (WTGL 2026)",
@@ -266,18 +230,6 @@
             "team_2": "Palm Beach Gardens, FL",
             "status": "UPCOMING",
             "startTime": "05:30:00 AM 07-12-2026"
-        },
-        {
-            "event_category": "Cricket",
-            "match_id": 4250654,
-            "title": "South Africa vs Bangladesh (Bangladesh tour of South Africa, 2026)",
-            "match_name": "South Africa vs Bangladesh",
-            "event_name": "Bangladesh tour of South Africa, 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/SA_vs_BAN_ODI_2026_FC-WEB.jpg",
-            "team_1": "South Africa",
-            "team_2": "Bangladesh",
-            "status": "UPCOMING",
-            "startTime": "05:00:00 PM 07-12-2026"
         },
         {
             "event_category": "Football",
@@ -446,6 +398,54 @@
             "team_2": "Al Seeb Club",
             "status": "UPCOMING",
             "startTime": "09:30:00 PM 08-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249040,
+            "title": "Al Shorta vs East Bengal FC (AFC Champions League Two 2026-27)",
+            "match_name": "Al Shorta vs East Bengal FC",
+            "event_name": "AFC Champions League Two 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249040_53057_SHR_EBFC_fc-web_1789025066153.jpg",
+            "team_1": "Al Shorta",
+            "team_2": "East Bengal FC",
+            "status": "UPCOMING",
+            "startTime": "09:30:00 PM 08-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4248767,
+            "title": "Al-Ahli Saudi FC vs Shabab Al Ahli (AFC Champions League Elite 2026-27)",
+            "match_name": "Al-Ahli Saudi FC vs Shabab Al Ahli",
+            "event_name": "AFC Champions League Elite 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/Al-Ahli-Saudi-FC-vs-Shabab-Al-Ahli-Old-card.jpg",
+            "team_1": "Al-Ahli Saudi FC",
+            "team_2": "Shabab Al Ahli",
+            "status": "UPCOMING",
+            "startTime": "11:45:00 PM 08-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4250024,
+            "title": "West Ham United vs Middlesbrough F.C. (EFL Championship 2026-27)",
+            "match_name": "West Ham United vs Middlesbrough F.C.",
+            "event_name": "EFL Championship 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250024_52993_WHU_MIDD_fc-web.jpg",
+            "team_1": "West Ham United",
+            "team_2": "Middlesbrough F.C.",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 AM 09-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251260,
+            "title": "West Indies Women vs Pakistan Women (Pakistan Women tour of West Indies, 2026)",
+            "match_name": "West Indies Women vs Pakistan Women",
+            "event_name": "Pakistan Women tour of West Indies, 2026",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/ahahah_1796392308621.png",
+            "team_1": "West Indies Women",
+            "team_2": "Pakistan Women",
+            "status": "UPCOMING",
+            "startTime": "04:00:00 AM 09-12-2026"
         }
     ]
 }

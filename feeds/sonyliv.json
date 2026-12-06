@@ -1,25 +1,29 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "07:13:08 06-12-2026",
+    "last update time": "14:57:16 06-12-2026",
     "matches": [
         {
-            "event_category": "Football",
-            "isLive": false,
-            "contentId": 1090557870,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030444/1796118128291114_matchday_6_landscape_thumbnail.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
+            "event_category": "Golf",
+            "isLive": true,
+            "contentId": "1090558031_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611721532195_DP-World_27_Nedbank-Golf-Challenge_Day4_landscape_thumb.jpg",
+            "broadcast_channel": "LIV",
             "audioLanguageName": "ENG",
-            "event_name": "Upcoming - Matchday 6 - UEFA Champions League 2026-27"
+            "event_name": "DP World Tour",
+            "match_name": "Nedbank Golf Challenge - Day 4 - 6 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796592436~acl=/*~id=42994799525607340414171287296495~hmac=b39e9b0f547c5a2b592be0be64f300d625aa5a3d01d3c29b0bd83ba1157b9dd5",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796592436~acl=/*~id=42994799525607340414171287296495~hmac=b39e9b0f547c5a2b592be0be64f300d625aa5a3d01d3c29b0bd83ba1157b9dd5",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796592436~acl=/*~id=42994799525607340414171287296495~hmac=b39e9b0f547c5a2b592be0be64f300d625aa5a3d01d3c29b0bd83ba1157b9dd5"
         },
         {
             "event_category": "Football",
             "isLive": false,
-            "contentId": 1090557868,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796132849581608_UCL26_MD6_Arsenal_vs_Real-Madrid_promo_DDT_landscape_thumb.jpg",
+            "contentId": 1090558294,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030655/1796453812952393_champions_leagues_9th_Dec__landscape_thumbnail.jpg",
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
-            "event_name": "Upcoming - Arsenal FC vs Real Madrid - UEFA Champions League 2026-27"
+            "event_name": "Upcoming - UEFA Champions League 2026-27"
         },
         {
             "event_category": "Football",
@@ -47,6 +51,15 @@
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - Aston Villa vs PSG - UEFA Champions League 2026-27"
+        },
+        {
+            "event_category": "Football",
+            "isLive": false,
+            "contentId": 1090557868,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796132849581608_UCL26_MD6_Arsenal_vs_Real-Madrid_promo_DDT_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "Upcoming - Arsenal FC vs Real Madrid - UEFA Champions League 2026-27"
         },
         {
             "event_category": "Football",
@@ -87,11 +100,11 @@
         {
             "event_category": "Football",
             "isLive": false,
-            "contentId": 1090558294,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030655/1796453812952393_champions_leagues_9th_Dec__landscape_thumbnail.jpg",
+            "contentId": 1090557870,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030444/1796118128291114_matchday_6_landscape_thumbnail.jpg",
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
-            "event_name": "Upcoming - UEFA Champions League 2026-27"
+            "event_name": "Upcoming - Matchday 6 - UEFA Champions League 2026-27"
         },
         {
             "event_category": "Cricket",
