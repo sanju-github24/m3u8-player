@@ -1,7 +1,7 @@
 {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "05:32:35 AM 07-12-2026",
+    "last update time": "12:12:09 PM 07-12-2026",
     "matches": [
         {
             "event_category": "Cricket",
@@ -14,42 +14,6 @@
             "team_2": "Bangladesh",
             "status": "UPCOMING",
             "startTime": "05:00:00 PM 07-12-2026"
-        },
-        {
-            "event_category": "Cricket",
-            "match_id": 4251180,
-            "title": "Kuwait vs Jersey (ICC Cricket World Cup Qualifiers Playoff, 2026)",
-            "match_name": "Kuwait vs Jersey",
-            "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251180_53172_KUW_JSY_FC-Web.png",
-            "team_1": "Kuwait",
-            "team_2": "Jersey",
-            "status": "UPCOMING",
-            "startTime": "08:45:00 AM 07-12-2026"
-        },
-        {
-            "event_category": "Cricket",
-            "match_id": 4251181,
-            "title": "Canada vs United Arab Emirates (ICC Cricket World Cup Qualifiers Playoff, 2026)",
-            "match_name": "Canada vs United Arab Emirates",
-            "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251181_53172_CAN_UAE_FC-Web.png",
-            "team_1": "Canada",
-            "team_2": "United Arab Emirates",
-            "status": "UPCOMING",
-            "startTime": "08:45:00 AM 07-12-2026"
-        },
-        {
-            "event_category": "Cricket",
-            "match_id": 4251321,
-            "title": "Maldives vs Bahrain (Gelephu Men's T20I Series 2026)",
-            "match_name": "Maldives vs Bahrain",
-            "event_name": "Gelephu Men's T20I Series 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251321_53177_MDV_BRN_fc-web.jpg",
-            "team_1": "Maldives",
-            "team_2": "Bahrain",
-            "status": "UPCOMING",
-            "startTime": "09:00:00 AM 07-12-2026"
         },
         {
             "event_category": "Cricket",
@@ -468,6 +432,18 @@
             "src": "https://www.fancode.com/skillup-uploads/cms-media/4249033_53057_ALK_KSC_fc-web_1789025065877.jpg",
             "team_1": "Al Khaldiya SC",
             "team_2": "Kuwait SC",
+            "status": "UPCOMING",
+            "startTime": "09:30:00 PM 09-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249034,
+            "title": "Al Wahda vs PFC Nasaf (AFC Champions League Two 2026-27)",
+            "match_name": "Al Wahda vs PFC Nasaf",
+            "event_name": "AFC Champions League Two 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249034_53057_ALW_NAS_fc-web_1789025066228.jpg",
+            "team_1": "Al Wahda",
+            "team_2": "PFC Nasaf",
             "status": "UPCOMING",
             "startTime": "09:30:00 PM 09-12-2026"
         }
