@@ -142,6 +142,27 @@
     "dashStreams": []
   },
   {
+    "id": 14654,
+    "title": "South Africa vs Bangladesh",
+    "slug": "South-Africa-vs-Bangladesh",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "South Africa",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+      "teamB": "Bangladesh",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187744/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18833/image/dark",
+      "startTimeIST": "2026-12-10 21:30:53 IST",
+      "endTimeIST": "2026-12-11 02:00:05 IST",
+      "startTimeUTC": "2026/12/10 16:00:53 +0000",
+      "endTimeUTC": "2026/12/10 20:30:05 +0000"
+    },
+    "dashStreams": []
+  },
+  {
     "id": 14555,
     "title": "Melbourne Renegades vs Perth Scorchers",
     "slug": "Melbourne-Renegades-vs-Perth-Scorchers",
