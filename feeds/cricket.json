@@ -1,31 +1,10 @@
 [
   {
-    "id": 14550,
-    "title": "West Indies Women vs Pakistan Women",
-    "slug": "West-Indies-Women-vs-Pakistan-Women",
-    "cat": "Cricket",
-    "status": "upcoming",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "West Indies Women",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/213120/image",
-      "teamB": "Pakistan Women",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187808/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
-      "startTimeIST": "2026-12-09 04:00:00 IST",
-      "endTimeIST": "2026-12-09 08:00:00 IST",
-      "startTimeUTC": "2026/12/08 22:30:00 +0000",
-      "endTimeUTC": "2026/12/09 02:30:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 14551,
     "title": "Australia vs New Zealand",
     "slug": "Australia-vs-New-Zealand",
     "cat": "Cricket",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Cricket",
       "category": "Cricket",
@@ -39,7 +18,56 @@
       "startTimeUTC": "2026/12/09 02:20:00 +0000",
       "endTimeUTC": "2026/12/09 11:00:14 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n4raipkqu1/out/v1/66e56d9ba37f438e9dc84b047cc83bf3/cenc.mpd",
+        "key": "ceb3436f42b299e568634cce7a4991d3:6f4fd971a40c8d1daa41ad8db899368b"
+      },
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+        "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+      },
+      {
+        "title": "FANCODE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+      },
+      {
+        "title": "WILLOW - ALT",
+        "type": "dash",
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/n4raipkqu1/out/v1/66e56d9ba37f438e9dc84b047cc83bf3/cenc.mpd",
+        "key": "ceb3436f42b299e568634cce7a4991d3:6f4fd971a40c8d1daa41ad8db899368b"
+      },
+      {
+        "title": "EUROSPORT - AQ",
+        "type": "dash",
+        "url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+        "key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814"
+      },
+      {
+        "title": "TEN SPORTS HD",
+        "type": "hls",
+        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+        "key": null
+      },
+      {
+        "title": "WILLOW HD",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+        "key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
+      }
+    ]
   },
   {
     "id": 14552,
@@ -167,6 +195,34 @@
       "endTimeUTC": "2026/12/10 20:30:05 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 14550,
+    "title": "West Indies Women vs Pakistan Women",
+    "slug": "West-Indies-Women-vs-Pakistan-Women",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "West Indies Women",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/213120/image",
+      "teamB": "Pakistan Women",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187808/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
+      "startTimeIST": "2026-12-11 04:00:33 IST",
+      "endTimeIST": "2026-12-11 08:00:38 IST",
+      "startTimeUTC": "2026/12/10 22:30:33 +0000",
+      "endTimeUTC": "2026/12/11 02:30:38 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "FANCODE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+        "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+      }
+    ]
   },
   {
     "id": 14555,
