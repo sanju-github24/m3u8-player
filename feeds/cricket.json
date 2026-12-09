@@ -1,101 +1,10 @@
 [
   {
-    "id": 14551,
-    "title": "Australia vs New Zealand",
-    "slug": "Australia-vs-New-Zealand",
-    "cat": "Cricket",
-    "status": "live",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "Australia",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
-      "teamB": "New Zealand",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
-      "startTimeIST": "2026-12-09 07:50:00 IST",
-      "endTimeIST": "2026-12-09 16:30:14 IST",
-      "startTimeUTC": "2026/12/09 02:20:00 +0000",
-      "endTimeUTC": "2026/12/09 11:00:14 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "WILLOW - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n4raipkqu1/out/v1/66e56d9ba37f438e9dc84b047cc83bf3/cenc.mpd",
-        "key": "ceb3436f42b299e568634cce7a4991d3:6f4fd971a40c8d1daa41ad8db899368b"
-      },
-      {
-        "title": "TNT SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-        "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-      },
-      {
-        "title": "FANCODE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-      },
-      {
-        "title": "WILLOW - ALT",
-        "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/n4raipkqu1/out/v1/66e56d9ba37f438e9dc84b047cc83bf3/cenc.mpd",
-        "key": "ceb3436f42b299e568634cce7a4991d3:6f4fd971a40c8d1daa41ad8db899368b"
-      },
-      {
-        "title": "EUROSPORT - AQ",
-        "type": "dash",
-        "url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
-        "key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814"
-      },
-      {
-        "title": "TEN SPORTS HD",
-        "type": "hls",
-        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-        "key": null
-      },
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-        "key": null
-      },
-      {
-        "title": "WILLOW HD",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-        "key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
-      }
-    ]
-  },
-  {
-    "id": 14552,
-    "title": "South Africa Women vs India Women",
-    "slug": "South-Africa-Women-vs-India-Women",
-    "cat": "Cricket",
-    "status": "upcoming",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "South Africa Women",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
-      "teamB": "India Women",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
-      "startTimeIST": "2026-12-09 13:30:00 IST",
-      "endTimeIST": "2026-12-09 21:30:57 IST",
-      "startTimeUTC": "2026/12/09 08:00:00 +0000",
-      "endTimeUTC": "2026/12/09 16:00:57 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 14511,
     "title": "International League T20",
     "slug": "ilt-international-league-t20",
     "cat": "Cricket",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Cricket",
       "category": "Cricket",
@@ -113,8 +22,8 @@
       {
         "title": "WILLOW - AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yxasvwzdif/out/v1/92e7d42863164e149eaf6cab902af505/cenc.mpd",
-        "key": "10949eb3849a702b971fc7b2052eb376:07a687cf09cb6085ffc117c603d69c93"
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rakvsvrqu7/out/v1/e8d15d57424d4ef6acbc991a77a86c48/cenc.mpd",
+        "key": "8e2bf9ed1f33bf58ac7e1d6affeeb2a1:09271b0365720fec2d8d09339453ff01"
       },
       {
         "title": "TNT SPORTS - AQ",
@@ -131,8 +40,8 @@
       {
         "title": "WILLOW - ALT",
         "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yxasvwzdif/out/v1/92e7d42863164e149eaf6cab902af505/cenc.mpd",
-        "key": "10949eb3849a702b971fc7b2052eb376:07a687cf09cb6085ffc117c603d69c93"
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rakvsvrqu7/out/v1/e8d15d57424d4ef6acbc991a77a86c48/cenc.mpd",
+        "key": "8e2bf9ed1f33bf58ac7e1d6affeeb2a1:09271b0365720fec2d8d09339453ff01"
       },
       {
         "title": "TEN SPORTS HD",
@@ -155,6 +64,27 @@
     ]
   },
   {
+    "id": 14675,
+    "title": "Australia vs New Zealand",
+    "slug": "Australia-vs-New-Zealand",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Australia",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
+      "teamB": "New Zealand",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
+      "startTimeIST": "2026-12-10 07:50:29 IST",
+      "endTimeIST": "2026-12-10 16:30:35 IST",
+      "startTimeUTC": "2026/12/10 02:20:29 +0000",
+      "endTimeUTC": "2026/12/10 11:00:35 +0000"
+    },
+    "dashStreams": []
+  },
+  {
     "id": 14554,
     "title": "New Zealand Women vs Bangladesh Women",
     "slug": "New-Zealand-Women-vs-Bangladesh-Women",
@@ -174,6 +104,58 @@
       "endTimeUTC": "2026/12/10 07:00:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 14552,
+    "title": "South Africa Women vs India Women",
+    "slug": "South-Africa-Women-vs-India-Women",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "South Africa Women",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
+      "teamB": "India Women",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
+      "startTimeIST": "2026-12-10 13:30:35 IST",
+      "endTimeIST": "2026-12-10 21:30:38 IST",
+      "startTimeUTC": "2026/12/10 08:00:35 +0000",
+      "endTimeUTC": "2026/12/10 16:00:38 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s5dn9w3vqh/out/v1/df7e48e8633c40c5af68f8aa9ca43214/cenc.mpd",
+        "key": "85751dd6b56c7831909a5e290646b585:6604d5607c2c316bc6a35cd02cb933c1"
+      },
+      {
+        "title": "WILLOW - ALT",
+        "type": "dash",
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/s5dn9w3vqh/out/v1/df7e48e8633c40c5af68f8aa9ca43214/cenc.mpd",
+        "key": "85751dd6b56c7831909a5e290646b585:6604d5607c2c316bc6a35cd02cb933c1"
+      },
+      {
+        "title": "SKY CRICKET - AQ",
+        "type": "hls",
+        "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+        "key": null
+      },
+      {
+        "title": "A SPORTS HD",
+        "type": "hls",
+        "url": "https://live.msnetworks.net/a-sports/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "HOTSTAR - IN",
+        "type": "dash",
+        "url": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd",
+        "key": null
+      }
+    ]
   },
   {
     "id": 14654,
@@ -225,6 +207,27 @@
     ]
   },
   {
+    "id": 14674,
+    "title": "Women's U19 Asia Cup",
+    "slug": "women-u19-asia-cup",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Asia Cup",
+      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+      "teamB": "Asia Cup",
+      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+      "startTimeIST": "2026-12-11 10:00:14 IST",
+      "endTimeIST": "2026-12-11 18:30:19 IST",
+      "startTimeUTC": "2026/12/11 04:30:14 +0000",
+      "endTimeUTC": "2026/12/11 13:00:19 +0000"
+    },
+    "dashStreams": []
+  },
+  {
     "id": 14555,
     "title": "Melbourne Renegades vs Perth Scorchers",
     "slug": "Melbourne-Renegades-vs-Perth-Scorchers",
@@ -242,6 +245,48 @@
       "endTimeIST": "2026-12-12 18:40:00 IST",
       "startTimeUTC": "2026/12/12 09:10:00 +0000",
       "endTimeUTC": "2026/12/12 13:10:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 14671,
+    "title": "India vs Sri Lanka",
+    "slug": "India-vs-Sri-Lanka",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "India",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+      "teamB": "Sri Lanka",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+      "startTimeIST": "2026-12-13 14:00:00 IST",
+      "endTimeIST": "2026-12-13 22:30:36 IST",
+      "startTimeUTC": "2026/12/13 08:30:00 +0000",
+      "endTimeUTC": "2026/12/13 17:00:36 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 14672,
+    "title": "Sri Lanka Women vs Australia Women",
+    "slug": "Sri-Lanka-Women-vs-Australia-Women",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Sri Lanka Women",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
+      "teamB": "Australia Women",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
+      "startTimeIST": "2026-12-15 10:00:00 IST",
+      "endTimeIST": "2026-12-15 18:30:14 IST",
+      "startTimeUTC": "2026/12/15 04:30:00 +0000",
+      "endTimeUTC": "2026/12/15 13:00:14 +0000"
     },
     "dashStreams": []
   }
