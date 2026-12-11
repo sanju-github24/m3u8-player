@@ -1,10 +1,56 @@
 [
   {
+    "id": 15216,
+    "title": "West Indies Women vs Pakistan Women",
+    "slug": "West-Indies-Women-vs-Pakistan-Women",
+    "cat": "Cricket",
+    "status": "live",
+    "event": {
+      "name": "Twenty20 International Women",
+      "category": "Cricket",
+      "teamA": "West Indies Women",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/213120/image",
+      "teamB": "Pakistan Women",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187808/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
+      "startTimeIST": "2026-12-11 04:00:00 IST",
+      "endTimeIST": "2026-12-11 07:45:00 IST",
+      "startTimeUTC": "2026/12/10 22:30:00 +0000",
+      "endTimeUTC": "2026/12/11 02:15:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
+        "key": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
+      },
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+        "key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
+      },
+      {
+        "title": "SKY CRICKET - AQ",
+        "type": "hls",
+        "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+        "key": null
+      },
+      {
+        "title": "FANCODE [IND]",
+        "type": "hls",
+        "url": "https://in-mc-vod.fancode.com/mumbai/4251260_english_hls_d44875cc049423_7ta-di_h264/index.m3u8",
+        "key": null
+      }
+    ]
+  },
+  {
     "id": 15192,
     "title": "Australia vs New Zealand",
     "slug": "Australia-vs-New-Zealand",
     "cat": "Cricket",
-    "status": "live",
+    "status": "upcoming",
     "event": {
       "name": "Trans-Tasman Trophy",
       "category": "Cricket",
@@ -13,9 +59,9 @@
       "teamB": "New Zealand",
       "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
-      "startTimeIST": "2026-12-10 07:50:00 IST",
+      "startTimeIST": "2026-12-11 07:50:00 IST",
       "endTimeIST": null,
-      "startTimeUTC": "2026/12/10 02:20:00 +0000",
+      "startTimeUTC": "2026/12/11 02:20:00 +0000",
       "endTimeUTC": null
     },
     "dashStreams": [
@@ -58,11 +104,127 @@
     ]
   },
   {
+    "id": 15195,
+    "title": "South Africa Women vs India Women",
+    "slug": "South-Africa-Women-vs-India-Women",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Test International, Women",
+      "category": "Cricket",
+      "teamA": "South Africa Women",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
+      "teamB": "India Women",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
+      "startTimeIST": "2026-12-11 13:30:00 IST",
+      "endTimeIST": null,
+      "startTimeUTC": "2026/12/11 08:00:00 +0000",
+      "endTimeUTC": null
+    },
+    "dashStreams": [
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd",
+        "key": "3ffc72e61f4c8961018aba9dda495289:d5184645bbd9fa0ea8fa1783ab86166c"
+      },
+      {
+        "title": "SKY CRICKET AQ",
+        "type": "hls",
+        "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
+        "key": null
+      },
+      {
+        "title": "WILLOW S2 - AQ",
+        "type": "dash",
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd",
+        "key": "3ffc72e61f4c8961018aba9dda495289:d5184645bbd9fa0ea8fa1783ab86166c"
+      },
+      {
+        "title": "SS SPORTS 1 - [IND]",
+        "type": "dash",
+        "url": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd",
+        "key": "b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f"
+      },
+      {
+        "title": "A SPORTS - AQ",
+        "type": "hls",
+        "url": "https://live.msnetworks.net/a-sports/master.m3u8",
+        "key": null
+      }
+    ]
+  },
+  {
+    "id": 15198,
+    "title": "International League T20",
+    "slug": "ILT-T20-vs-ILT-T",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "International League T20",
+      "category": "Cricket",
+      "teamA": "ILT T20",
+      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
+      "teamB": "ILT T20",
+      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
+      "startTimeIST": "2026-12-11 20:00:00 IST",
+      "endTimeIST": null,
+      "startTimeUTC": "2026/12/11 14:30:00 +0000",
+      "endTimeUTC": null
+    },
+    "dashStreams": [
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/4wfzb2hia8/out/v1/e879cae27d71418da8f46857e6220011/cenc.mpd",
+        "key": "2364d475692d81900751f625bc5341b1:95552c18957e5ceaae4189f2517118fd"
+      },
+      {
+        "title": "TNT SPORTS AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+        "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+      },
+      {
+        "title": "FANCODE - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+      },
+      {
+        "title": "TAMASHA PRO AQ",
+        "type": "hls",
+        "url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8",
+        "key": null
+      },
+      {
+        "title": "ZEE ZEST IN",
+        "type": "dash",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
+        "key": "ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735"
+      },
+      {
+        "title": "UNITE8 SPORTS IN",
+        "type": "dash",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
+        "key": "d5859726f4804398b37aa6eb9d571a4f:11c43967054ad1765d919f854889912f"
+      },
+      {
+        "title": "FANCODE [IND]",
+        "type": "hls",
+        "url": "https://in-mc-vod.fancode.com/mumbai/4251073_english_hls_73d193f75482488_1ta-di_h264/index.m3u8",
+        "key": null
+      }
+    ]
+  },
+  {
     "id": 15194,
     "title": "New Zealand Women vs Bangladesh Women",
     "slug": "New-Zealand-Women-vs-Bangladesh-Women",
     "cat": "Cricket",
-    "status": "live",
+    "status": "upcoming",
     "event": {
       "name": "Twenty20 International Women",
       "category": "Cricket",
@@ -71,9 +233,9 @@
       "teamB": "Bangladesh Women",
       "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
-      "startTimeIST": "2026-12-10 08:30:00 IST",
+      "startTimeIST": "2026-12-12 05:30:00 IST",
       "endTimeIST": null,
-      "startTimeUTC": "2026/12/10 03:00:00 +0000",
+      "startTimeUTC": "2026/12/12 00:00:00 +0000",
       "endTimeUTC": null
     },
     "dashStreams": [
@@ -96,152 +258,6 @@
         "key": null
       }
     ]
-  },
-  {
-    "id": 15230,
-    "title": "Kuwait vs Namibia",
-    "slug": "Kuwait-vs-Namibia",
-    "cat": "Cricket",
-    "status": "live",
-    "event": {
-      "name": "Mens CWC Qualifiers Playoff",
-      "category": "Cricket",
-      "teamA": "Kuwait",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187773/image",
-      "teamB": "Namibia",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/199275/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",
-      "startTimeIST": "2026-12-10 08:45:00 IST",
-      "endTimeIST": null,
-      "startTimeUTC": "2026/12/10 03:15:00 +0000",
-      "endTimeUTC": null
-    },
-    "dashStreams": [
-      {
-        "title": "ICC TV AQ",
-        "type": "dash",
-        "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796900732~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=2f2a1db54aa0d47d3d7dbaf9b0ece05b15ec966852b5494beff5e0e46c4804dc/manifest.mpd?vcfilter=9bf85fe2-6e31-434a-898b-12ded43c164c",
-        "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
-      }
-    ]
-  },
-  {
-    "id": 15231,
-    "title": "Nepal vs United Arab Emirates",
-    "slug": "Nepal-vs-United-Arab-Emirates",
-    "cat": "Cricket",
-    "status": "live",
-    "event": {
-      "name": "Mens CWC Qualifiers Playoff",
-      "category": "Cricket",
-      "teamA": "Nepal",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187772/image",
-      "teamB": "United Arab Emirates",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187771/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",
-      "startTimeIST": "2026-12-10 08:45:00 IST",
-      "endTimeIST": null,
-      "startTimeUTC": "2026/12/10 03:15:00 +0000",
-      "endTimeUTC": null
-    },
-    "dashStreams": [
-      {
-        "title": "ICC TV EN AQ",
-        "type": "dash",
-        "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796900731~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=9ce5920cc02d241b828f5708d8d2d37500fab0c06508c19bb41bb0f60456a3e8/manifest.mpd?vcfilter=b5470ff7-cd08-4a8f-97e8-c34c14e5db19",
-        "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
-      },
-      {
-        "title": "ICCTV NE AQ",
-        "type": "dash",
-        "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1796901039~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=7cf9f5763b26765781a0c77646cab0e7b3441a90be06872428028d829229cb74/manifest.mpd?vcfilter=e06ec3c8-6622-4896-981b-0875662c3858",
-        "key": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c"
-      }
-    ]
-  },
-  {
-    "id": 15195,
-    "title": "South Africa Women vs India Women",
-    "slug": "South-Africa-Women-vs-India-Women",
-    "cat": "Cricket",
-    "status": "upcoming",
-    "event": {
-      "name": "Test International, Women",
-      "category": "Cricket",
-      "teamA": "South Africa Women",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
-      "teamB": "India Women",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
-      "startTimeIST": "2026-12-10 13:30:00 IST",
-      "endTimeIST": null,
-      "startTimeUTC": "2026/12/10 08:00:00 +0000",
-      "endTimeUTC": null
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 15198,
-    "title": "International League T20",
-    "slug": "ILT-T20-vs-ILT-T",
-    "cat": "Cricket",
-    "status": "upcoming",
-    "event": {
-      "name": "International League T20",
-      "category": "Cricket",
-      "teamA": "ILT T20",
-      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
-      "teamB": "ILT T20",
-      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
-      "startTimeIST": "2026-12-10 20:00:00 IST",
-      "endTimeIST": null,
-      "startTimeUTC": "2026/12/10 14:30:00 +0000",
-      "endTimeUTC": null
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 15199,
-    "title": "South Africa vs Bangladesh",
-    "slug": "South-Africa-vs-Bangladesh",
-    "cat": "Cricket",
-    "status": "upcoming",
-    "event": {
-      "name": "T20 International",
-      "category": "Cricket",
-      "teamA": "South Africa",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
-      "teamB": "Bangladesh",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187744/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
-      "startTimeIST": "2026-12-10 21:30:00 IST",
-      "endTimeIST": null,
-      "startTimeUTC": "2026/12/10 16:00:00 +0000",
-      "endTimeUTC": null
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 15216,
-    "title": "West Indies Women vs Pakistan Women",
-    "slug": "West-Indies-Women-vs-Pakistan-Women",
-    "cat": "Cricket",
-    "status": "upcoming",
-    "event": {
-      "name": "Twenty20 International Women",
-      "category": "Cricket",
-      "teamA": "West Indies Women",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/213120/image",
-      "teamB": "Pakistan Women",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187808/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
-      "startTimeIST": "2026-12-11 04:00:00 IST",
-      "endTimeIST": "2026-12-11 07:45:00 IST",
-      "startTimeUTC": "2026/12/10 22:30:00 +0000",
-      "endTimeUTC": "2026/12/11 02:15:00 +0000"
-    },
-    "dashStreams": []
   },
   {
     "id": 15205,
