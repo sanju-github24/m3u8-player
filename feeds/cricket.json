@@ -1,62 +1,10 @@
 [
   {
-    "id": 19840,
-    "title": "Women's U19 Asia Cup",
-    "slug": "women-u19-asia-cup",
-    "cat": "Cricket",
-    "status": "upcoming",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "Asia Cup",
-      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-      "teamB": "Asia Cup",
-      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-      "startTimeIST": "2026-12-14 10:30:45 IST",
-      "endTimeIST": "2026-12-14 18:30:49 IST",
-      "startTimeUTC": "2026/12/14 05:00:45 +0000",
-      "endTimeUTC": "2026/12/14 13:00:49 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "WILLOW - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/myujtaz5ci/out/v1/2554a6a8c4d24a5b930a002a7a4b5141/cenc.mpd",
-        "key": "2698d34e922969ee472922cb0fea8a28:fc7bf57c1a2a2a2af5a283dc28206a16"
-      },
-      {
-        "title": "STARZPLAY - AQ",
-        "type": "dash",
-        "url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
-        "key": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
-      },
-      {
-        "title": "WILLOW- ALT",
-        "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/myujtaz5ci/out/v1/2554a6a8c4d24a5b930a002a7a4b5141/cenc.mpd",
-        "key": "2698d34e922969ee472922cb0fea8a28:fc7bf57c1a2a2a2af5a283dc28206a16"
-      },
-      {
-        "title": "SonyLiv",
-        "type": "hls",
-        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2005444/criclive1312/ENG/master.m3u8",
-        "key": null
-      },
-      {
-        "title": "TEN CRICKET HD",
-        "type": "hls",
-        "url": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 19843,
     "title": "International League T20",
     "slug": "ilt-international-league-t20",
     "cat": "Cricket",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Cricket",
       "category": "Cricket",
@@ -74,14 +22,26 @@
       {
         "title": "WILLOW - AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/se2hvexco9/out/v1/05c532d3a7f745c1a9af567ef0021ea9/cenc.mpd",
-        "key": "870bf7b72cd31d6999a048e47e24c3a9:2024e0ba79b49c22a435221e735f3020"
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhko4p0yqv/out/v1/dc84292187214ddc926d71c646a7c265/cenc.mpd",
+        "key": "9306915bab41f18535fe2f98863609e8:848c28eb429de04795f59657b3cbe89e"
+      },
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+        "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+      },
+      {
+        "title": "FANCODE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
       },
       {
         "title": "WILLOW - ALT",
         "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/se2hvexco9/out/v1/05c532d3a7f745c1a9af567ef0021ea9/cenc.mpd",
-        "key": "870bf7b72cd31d6999a048e47e24c3a9:2024e0ba79b49c22a435221e735f3020"
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rhko4p0yqv/out/v1/dc84292187214ddc926d71c646a7c265/cenc.mpd",
+        "key": "9306915bab41f18535fe2f98863609e8:848c28eb429de04795f59657b3cbe89e"
       },
       {
         "title": "TEN SPORTS HD",
@@ -178,6 +138,58 @@
       "endTimeUTC": "2026/12/15 13:00:14 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 19840,
+    "title": "Women's U19 Asia Cup",
+    "slug": "women-u19-asia-cup",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Asia Cup",
+      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+      "teamB": "Asia Cup",
+      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+      "startTimeIST": "2026-12-15 10:30:17 IST",
+      "endTimeIST": "2026-12-15 18:30:21 IST",
+      "startTimeUTC": "2026/12/15 05:00:17 +0000",
+      "endTimeUTC": "2026/12/15 13:00:21 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k1xaein7ce/out/v1/0637e31a55074dc3bb585913925d6f91/cenc.mpd",
+        "key": "7adfc46274647c124f2e6be4f25c200a:b7811cdef969d99998f9fa7e31d026bc"
+      },
+      {
+        "title": "STARZPLAY - AQ",
+        "type": "dash",
+        "url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
+        "key": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
+      },
+      {
+        "title": "WILLOW- ALT",
+        "type": "dash",
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/k1xaein7ce/out/v1/0637e31a55074dc3bb585913925d6f91/cenc.mpd",
+        "key": "7adfc46274647c124f2e6be4f25c200a:b7811cdef969d99998f9fa7e31d026bc"
+      },
+      {
+        "title": "SonyLiv",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120306/criclive1412/ENG/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "TEN CRICKET HD",
+        "type": "hls",
+        "url": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 19897,
