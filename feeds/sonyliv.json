@@ -1,26 +1,26 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "17:26:59 15-12-2026",
+    "last update time": "11:16:37 16-12-2026",
     "matches": [
         {
             "event_category": "Cricket",
             "isLive": true,
-            "contentId": "1090559396_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031032/1797140568502875_AWCU19_15Dec_Pakistan_vs_Indonesia_live_landscape_thumb.jpg",
+            "contentId": "1090559490_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031034/1797141624427820_AWCU19_15Dec_Bangladesh_vs_UAE_live_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "ENG",
             "event_name": "DP World Women's U19 Asia Cup 2026",
-            "match_name": "Pakistan vs Indonesia - 15 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797379019~acl=/*~id=23692002878219006613051797148435~hmac=b44127d734f2d2f2edea57893e1c9230e1cf9bb58b3ff9b4663475ccd6b5e613",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797379019~acl=/*~id=23692002878219006613051797148435~hmac=b44127d734f2d2f2edea57893e1c9230e1cf9bb58b3ff9b4663475ccd6b5e613",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797379019~acl=/*~id=23692002878219006613051797148435~hmac=b44127d734f2d2f2edea57893e1c9230e1cf9bb58b3ff9b4663475ccd6b5e613"
+            "match_name": "Bangladesh vs UAE - 16 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797443197~acl=/*~id=21803733935360338849124172879169~hmac=2bc3a8964388e492e12d0f46c736bba00ef316a9666cca76eb43748ac081eb21",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797443197~acl=/*~id=21803733935360338849124172879169~hmac=2bc3a8964388e492e12d0f46c736bba00ef316a9666cca76eb43748ac081eb21",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797443197~acl=/*~id=21803733935360338849124172879169~hmac=2bc3a8964388e492e12d0f46c736bba00ef316a9666cca76eb43748ac081eb21"
         },
         {
             "event_category": "Football",
             "isLive": false,
             "contentId": 1090558161,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031087/179724316462758_ISL26_Chennaiyin-FC-vs-Inter-Kashi_promo_DDT_landscape_thumb.jpg",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031087/179724317972558_ISL26_Chennaiyin-FC-vs-Inter-Kashi_promo_Tonight_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - MG Indian Super League 2026-27"

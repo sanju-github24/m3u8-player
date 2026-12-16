@@ -1,5 +1,69 @@
 [
   {
+    "id": 19921,
+    "title": "IPL Auction 2027",
+    "slug": "ipl-auction-2027",
+    "cat": "Cricket",
+    "status": "live",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "IPL Auction",
+      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanNOkyYzS2NQvcxQnlnxvEAs-Go-XlpZUuTN6reN2rm59Qzoj8d_CRfFK&s=10",
+      "teamB": "IPL Auction",
+      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanNOkyYzS2NQvcxQnlnxvEAs-Go-XlpZUuTN6reN2rm59Qzoj8d_CRfFK&s=10",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanNOkyYzS2NQvcxQnlnxvEAs-Go-XlpZUuTN6reN2rm59Qzoj8d_CRfFK&s=10",
+      "startTimeIST": "2026-12-16 10:30:12 IST",
+      "endTimeIST": "2026-12-16 23:26:15 IST",
+      "startTimeUTC": "2026/12/16 05:00:12 +0000",
+      "endTimeUTC": "2026/12/16 17:56:15 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd",
+        "key": "8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c"
+      },
+      {
+        "title": "WILLOW - ALT",
+        "type": "dash",
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd",
+        "key": "8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c"
+      },
+      {
+        "title": "HOTSTAR HIN - IN",
+        "type": "dash",
+        "url": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd",
+        "key": "b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774"
+      },
+      {
+        "title": "HOTSTAR ENG - IN",
+        "type": "dash",
+        "url": "https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd",
+        "key": "e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a"
+      },
+      {
+        "title": "HOTSTAR TAM - IN",
+        "type": "dash",
+        "url": "https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd",
+        "key": "01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf"
+      },
+      {
+        "title": "HOTSTAR TEL - IN",
+        "type": "dash",
+        "url": "https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd",
+        "key": "4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc"
+      },
+      {
+        "title": "HOTSTAR KAN - IN",
+        "type": "dash",
+        "url": "https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd",
+        "key": "eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065"
+      }
+    ]
+  },
+  {
     "id": 19840,
     "title": "Women's U19 Asia Cup",
     "slug": "women-u19-asia-cup",
@@ -13,17 +77,17 @@
       "teamB": "Asia Cup",
       "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-      "startTimeIST": "2026-12-15 14:30:00 IST",
-      "endTimeIST": "2026-12-15 18:30:21 IST",
-      "startTimeUTC": "2026/12/15 09:00:00 +0000",
-      "endTimeUTC": "2026/12/15 13:00:21 +0000"
+      "startTimeIST": "2026-12-16 10:30:39 IST",
+      "endTimeIST": "2026-12-16 18:30:44 IST",
+      "startTimeUTC": "2026/12/16 05:00:39 +0000",
+      "endTimeUTC": "2026/12/16 13:00:44 +0000"
     },
     "dashStreams": [
       {
         "title": "WILLOW - AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hpu1bfldr6/out/v1/ed48baee3ef44a018168d27b4a6412b8/cenc.mpd",
-        "key": "73525c8ac3d5143ba0da9543b2c89310:af0812e2678ff842a5c68b452a227c78"
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qfypov1owp/out/v1/c201ca01cdac4a26aee60dd698c604ac/cenc.mpd",
+        "key": "00ed0d32fe36606301740f5da31e07dd:7283785fe715bd6ac462141b70c669e4"
       },
       {
         "title": "STARZPLAY - AQ",
@@ -34,48 +98,14 @@
       {
         "title": "WILLOW - ALT",
         "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/hpu1bfldr6/out/v1/ed48baee3ef44a018168d27b4a6412b8/cenc.mpd",
-        "key": "73525c8ac3d5143ba0da9543b2c89310:af0812e2678ff842a5c68b452a227c78"
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qfypov1owp/out/v1/c201ca01cdac4a26aee60dd698c604ac/cenc.mpd",
+        "key": "00ed0d32fe36606301740f5da31e07dd:7283785fe715bd6ac462141b70c669e4"
       },
       {
         "title": "SonyLiv",
         "type": "hls",
-        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/criclive1512/ENG/master.m3u8",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120299/criclive1612/ENG/master.m3u8",
         "key": null
-      }
-    ]
-  },
-  {
-    "id": 19838,
-    "title": "West Indies Women vs Pakistan Women",
-    "slug": "West-Indies-Women-vs-Pakistan-Women",
-    "cat": "Cricket",
-    "status": "upcoming",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "West Indies Women",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/213120/image",
-      "teamB": "Pakistan Women",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187808/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
-      "startTimeIST": "2026-12-15 23:30:36 IST",
-      "endTimeIST": "2026-12-16 07:30:40 IST",
-      "startTimeUTC": "2026/12/15 18:00:36 +0000",
-      "endTimeUTC": "2026/12/16 02:00:40 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "FANCODE 1 - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-        "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-      },
-      {
-        "title": "FANCODE 2 - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
       }
     ]
   },
@@ -339,6 +369,40 @@
       "endTimeUTC": "2026/12/17 16:00:42 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 19838,
+    "title": "West Indies Women vs Pakistan Women",
+    "slug": "West-Indies-Women-vs-Pakistan-Women",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "West Indies Women",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/213120/image",
+      "teamB": "Pakistan Women",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187808/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
+      "startTimeIST": "2026-12-17 23:30:23 IST",
+      "endTimeIST": "2026-12-18 07:30:26 IST",
+      "startTimeUTC": "2026/12/17 18:00:23 +0000",
+      "endTimeUTC": "2026/12/18 02:00:26 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "FANCODE 1 - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+        "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+      },
+      {
+        "title": "FANCODE 2 - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+      }
+    ]
   },
   {
     "id": 19895,

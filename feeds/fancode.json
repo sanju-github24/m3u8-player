@@ -1,32 +1,8 @@
 {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "05:44:32 PM 15-12-2026",
+    "last update time": "10:55:26 AM 16-12-2026",
     "matches": [
-        {
-            "event_category": "Cricket",
-            "match_id": 4251263,
-            "title": "West Indies Women vs Pakistan Women (Pakistan Women tour of West Indies, 2026)",
-            "match_name": "West Indies Women vs Pakistan Women",
-            "event_name": "Pakistan Women tour of West Indies, 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/WI-vs-PAK_odi_fc-web.png",
-            "team_1": "West Indies Women",
-            "team_2": "Pakistan Women",
-            "status": "UPCOMING",
-            "startTime": "11:30:00 PM 15-12-2026"
-        },
-        {
-            "event_category": "Cricket",
-            "match_id": 4249536,
-            "title": "South Australian Scorpions vs Western Australia Women (Women's National Cricket League, 2026/27)",
-            "match_name": "South Australian Scorpions vs Western Australia Women",
-            "event_name": "Women's National Cricket League, 2026/27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249536_53075_SAU-W_WA-W_fc-web.jpg",
-            "team_1": "South Australian Scorpions",
-            "team_2": "Western Australia Women",
-            "status": "UPCOMING",
-            "startTime": "05:30:00 AM 16-12-2026"
-        },
         {
             "event_category": "Cricket",
             "match_id": 4251269,
@@ -41,138 +17,6 @@
         },
         {
             "event_category": "Cricket",
-            "match_id": 4251582,
-            "title": "Delhi Legends vs Chennai Kings (Super T10 League 2026)",
-            "match_name": "Delhi Legends vs Chennai Kings",
-            "event_name": "Super T10 League 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
-            "team_1": "Delhi Legends",
-            "team_2": "Chennai Kings",
-            "status": "UPCOMING",
-            "startTime": "08:00:00 PM 15-12-2026"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4250993,
-            "title": "Al-Hazem FC vs Al-Qadsiah FC (Roshn Saudi League 2026-2027)",
-            "match_name": "Al-Hazem FC vs Al-Qadsiah FC",
-            "event_name": "Roshn Saudi League 2026-2027",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250993_53025_HAZ_ALQ_FC-Web_1795077036357.png",
-            "team_1": "Al-Hazem FC",
-            "team_2": "Al-Qadsiah FC",
-            "status": "UPCOMING",
-            "startTime": "08:20:00 PM 15-12-2026"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4250994,
-            "title": "Al-Ahli Saudi FC vs Al-Ettifaq (Roshn Saudi League 2026-2027)",
-            "match_name": "Al-Ahli Saudi FC vs Al-Ettifaq",
-            "event_name": "Roshn Saudi League 2026-2027",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250994_53025_AAS_ETT_FC-Web_1795077036222.png",
-            "team_1": "Al-Ahli Saudi FC",
-            "team_2": "Al-Ettifaq",
-            "status": "UPCOMING",
-            "startTime": "10:30:00 PM 15-12-2026"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4251493,
-            "title": "Zamora vs Real Betis (Copa del Rey 2026-27)",
-            "match_name": "Zamora vs Real Betis",
-            "event_name": "Copa del Rey 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251493_53185_ZAM_RB_FC-Web.png",
-            "team_1": "Zamora",
-            "team_2": "Real Betis",
-            "status": "UPCOMING",
-            "startTime": "11:30:00 PM 15-12-2026"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4251508,
-            "title": "CE Europa vs Malaga (Copa del Rey 2026-27)",
-            "match_name": "CE Europa vs Malaga",
-            "event_name": "Copa del Rey 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251508_53185_CEE_MAG_FC-Web.png",
-            "team_1": "CE Europa",
-            "team_2": "Malaga",
-            "status": "UPCOMING",
-            "startTime": "11:30:00 PM 15-12-2026"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4250737,
-            "title": "Manchester City vs Bradford City (Carabao Cup 2026-27)",
-            "match_name": "Manchester City vs Bradford City",
-            "event_name": "Carabao Cup 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250737_53016_MCI_BC_fc-web.jpg",
-            "team_1": "Manchester City",
-            "team_2": "Bradford City",
-            "status": "UPCOMING",
-            "startTime": "01:30:00 AM 16-12-2026"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4251494,
-            "title": "FC Cartagena vs Sevilla FC (Copa del Rey 2026-27)",
-            "match_name": "FC Cartagena vs Sevilla FC",
-            "event_name": "Copa del Rey 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251494_53185_CAR_SEV_FC-Web.png",
-            "team_1": "FC Cartagena",
-            "team_2": "Sevilla FC",
-            "status": "UPCOMING",
-            "startTime": "01:30:00 AM 16-12-2026"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4251495,
-            "title": "Antequera CF vs Villarreal CF (Copa del Rey 2026-27)",
-            "match_name": "Antequera CF vs Villarreal CF",
-            "event_name": "Copa del Rey 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/Football_FC-Web_1796981019075.png",
-            "team_1": "Antequera CF",
-            "team_2": "Villarreal CF",
-            "status": "UPCOMING",
-            "startTime": "01:30:00 AM 16-12-2026"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4251496,
-            "title": "Real Zaragoza vs FC Barcelona (Copa del Rey 2026-27)",
-            "match_name": "Real Zaragoza vs FC Barcelona",
-            "event_name": "Copa del Rey 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251496_53185_RZ_BAR_FC-Web.png",
-            "team_1": "Real Zaragoza",
-            "team_2": "FC Barcelona",
-            "status": "UPCOMING",
-            "startTime": "01:30:00 AM 16-12-2026"
-        },
-        {
-            "event_category": "Cricket",
-            "match_id": 4251667,
-            "title": "Bahrain vs Maldives (Gelephu Men's T20I Tri-Series 2026)",
-            "match_name": "Bahrain vs Maldives",
-            "event_name": "Gelephu Men's T20I Tri-Series 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251667_53193_BRN_MDV_fc-web.png",
-            "team_1": "Bahrain",
-            "team_2": "Maldives",
-            "status": "UPCOMING",
-            "startTime": "09:00:00 AM 16-12-2026"
-        },
-        {
-            "event_category": "Cricket",
-            "match_id": 4251583,
-            "title": "UP Challengers vs Bengaluru Thunders (Super T10 League 2026)",
-            "match_name": "UP Challengers vs Bengaluru Thunders",
-            "event_name": "Super T10 League 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
-            "team_1": "UP Challengers",
-            "team_2": "Bengaluru Thunders",
-            "status": "UPCOMING",
-            "startTime": "11:00:00 AM 16-12-2026"
-        },
-        {
-            "event_category": "Cricket",
             "match_id": 4251103,
             "title": "Yalla Shabab Giants vs Royal Oman Stallions (Oman D20 2026)",
             "match_name": "Yalla Shabab Giants vs Royal Oman Stallions",
@@ -182,6 +26,18 @@
             "team_2": "Royal Oman Stallions",
             "status": "UPCOMING",
             "startTime": "11:30:00 AM 16-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4250960,
+            "title": "Australia vs New Zealand (New Zealand tour of Australia, 2026-27)",
+            "match_name": "Australia vs New Zealand",
+            "event_name": "New Zealand tour of Australia, 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797332506046.png",
+            "team_1": "Australia",
+            "team_2": "New Zealand",
+            "status": "UPCOMING",
+            "startTime": "06:00:00 AM 17-12-2026"
         },
         {
             "event_category": "Cricket",
@@ -280,18 +136,6 @@
             "startTime": "08:00:00 PM 16-12-2026"
         },
         {
-            "event_category": "Hockey",
-            "match_id": 4251358,
-            "title": "Belgium vs Germany (FIH Pro League Men's Season 8 2026)",
-            "match_name": "Belgium vs Germany",
-            "event_name": "FIH Pro League Men's Season 8 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
-            "team_1": "Belgium",
-            "team_2": "Germany",
-            "status": "UPCOMING",
-            "startTime": "07:00:00 PM 16-12-2026"
-        },
-        {
             "event_category": "Cricket",
             "match_id": 4251105,
             "title": "Muscat Thunderers vs IAS Invincibles (Oman D20 2026)",
@@ -304,16 +148,16 @@
             "startTime": "08:30:00 PM 16-12-2026"
         },
         {
-            "event_category": "Golf",
-            "match_id": 4250621,
-            "title": "LA vs BOS vs Palm Beach Gardens, FL (WTGL 2026)",
-            "match_name": "LA vs BOS",
-            "event_name": "WTGL 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/10_web.png",
-            "team_1": "LA vs BOS",
-            "team_2": "Palm Beach Gardens, FL",
+            "event_category": "Cricket",
+            "match_id": 4249537,
+            "title": "ACT Meteors vs New South Wales Breakers (Women's National Cricket League, 2026/27)",
+            "match_name": "ACT Meteors vs New South Wales Breakers",
+            "event_name": "Women's National Cricket League, 2026/27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249537_53075_AM-W_NSW-W_fc-web.jpg",
+            "team_1": "ACT Meteors",
+            "team_2": "New South Wales Breakers",
             "status": "UPCOMING",
-            "startTime": "06:30:00 AM 16-12-2026"
+            "startTime": "09:00:00 AM 17-12-2026"
         },
         {
             "event_category": "Football",
@@ -326,18 +170,6 @@
             "team_2": "Al-Nassr FC",
             "status": "UPCOMING",
             "startTime": "09:30:00 PM 16-12-2026"
-        },
-        {
-            "event_category": "Live Events",
-            "match_id": 4251316,
-            "title": "Auction vs Andhra Pradesh (Kakinada Premier League Auction)",
-            "match_name": "Auction",
-            "event_name": "Kakinada Premier League Auction",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/Kakinada-Premier-League-Auction-2026-Web.png",
-            "team_1": "Auction",
-            "team_2": "Andhra Pradesh",
-            "status": "UPCOMING",
-            "startTime": "11:00:00 AM 16-12-2026"
         },
         {
             "event_category": "Football",
@@ -376,30 +208,6 @@
             "startTime": "11:30:00 PM 16-12-2026"
         },
         {
-            "event_category": "Hockey",
-            "match_id": 4251428,
-            "title": "Belgium Women vs Germany Women (FIH Pro League Women's Season 8 2026)",
-            "match_name": "Belgium Women vs Germany Women",
-            "event_name": "FIH Pro League Women's Season 8 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251428_53183_BEL-W_GER-W_FC-WEB.jpg",
-            "team_1": "Belgium Women",
-            "team_2": "Germany Women",
-            "status": "UPCOMING",
-            "startTime": "04:30:00 PM 16-12-2026"
-        },
-        {
-            "event_category": "Hockey",
-            "match_id": 4251359,
-            "title": "Spain vs Netherlands (FIH Pro League Men's Season 8 2026)",
-            "match_name": "Spain vs Netherlands",
-            "event_name": "FIH Pro League Men's Season 8 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
-            "team_1": "Spain",
-            "team_2": "Netherlands",
-            "status": "UPCOMING",
-            "startTime": "12:00:00 AM 17-12-2026"
-        },
-        {
             "event_category": "Football",
             "match_id": 4250738,
             "title": "Crystal Palace vs Sunderland (Carabao Cup 2026-27)",
@@ -422,6 +230,186 @@
             "team_2": "Real Madrid Women",
             "status": "UPCOMING",
             "startTime": "01:30:00 AM 17-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249514,
+            "title": "Bayern Munich Women vs Barcelona Women (UEFA Women's Champions League 2026-27)",
+            "match_name": "Bayern Munich Women vs Barcelona Women",
+            "event_name": "UEFA Women's Champions League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249514_53078_BAY-W_BAR-W_fc-web.jpg",
+            "team_1": "Bayern Munich Women",
+            "team_2": "Barcelona Women",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 AM 17-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249515,
+            "title": "Inter Women vs Arsenal Women (UEFA Women's Champions League 2026-27)",
+            "match_name": "Inter Women vs Arsenal Women",
+            "event_name": "UEFA Women's Champions League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249515_53078_INT-W_ARS-W_fc-web.jpg",
+            "team_1": "Inter Women",
+            "team_2": "Arsenal Women",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 AM 17-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249516,
+            "title": "HB K\u00f8ge Women vs Benfica Women (UEFA Women's Champions League 2026-27)",
+            "match_name": "HB K\u00f8ge Women vs Benfica Women",
+            "event_name": "UEFA Women's Champions League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249516_53078_KOG-W_BEN-W_fc-web.jpg",
+            "team_1": "HB K\u00f8ge Women",
+            "team_2": "Benfica Women",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 AM 17-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249517,
+            "title": "Manchester City Women vs Austria Wien Women (UEFA Women's Champions League 2026-27)",
+            "match_name": "Manchester City Women vs Austria Wien Women",
+            "event_name": "UEFA Women's Champions League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249517_53078_MCI-W_AW-W_fc-web.jpg",
+            "team_1": "Manchester City Women",
+            "team_2": "Austria Wien Women",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 AM 17-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249518,
+            "title": "Oud-Heverlee Leuven Women vs Chelsea F.C. Women (UEFA Women's Champions League 2026-27)",
+            "match_name": "Oud-Heverlee Leuven Women vs Chelsea F.C. Women",
+            "event_name": "UEFA Women's Champions League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249518_53078_OHL-W_CHE-W_fc-web.jpg",
+            "team_1": "Oud-Heverlee Leuven Women",
+            "team_2": "Chelsea F.C. Women",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 AM 17-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249519,
+            "title": "OL Lyonnes vs BK H\u00e4cken Women (UEFA Women's Champions League 2026-27)",
+            "match_name": "OL Lyonnes vs BK H\u00e4cken Women",
+            "event_name": "UEFA Women's Champions League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249519_53078_OLY-W_BKH-W_fc-web.jpg",
+            "team_1": "OL Lyonnes",
+            "team_2": "BK H\u00e4cken Women",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 AM 17-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249520,
+            "title": "Paris Saint-Germain Women vs Juventus Women (UEFA Women's Champions League 2026-27)",
+            "match_name": "Paris Saint-Germain Women vs Juventus Women",
+            "event_name": "UEFA Women's Champions League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249520_53078_PSG-W_JUV-W_fc-web.jpg",
+            "team_1": "Paris Saint-Germain Women",
+            "team_2": "Juventus Women",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 AM 17-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249521,
+            "title": "Servette Women vs Paris FC Women (UEFA Women's Champions League 2026-27)",
+            "match_name": "Servette Women vs Paris FC Women",
+            "event_name": "UEFA Women's Champions League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249521_53078_SVT-W_PFC-W_fc-web.jpg",
+            "team_1": "Servette Women",
+            "team_2": "Paris FC Women",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 AM 17-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4250739,
+            "title": "Liverpool vs Bournemouth (Carabao Cup 2026-27)",
+            "match_name": "Liverpool vs Bournemouth",
+            "event_name": "Carabao Cup 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250739_53016_LIV_BOU_fc-web.jpg",
+            "team_1": "Liverpool",
+            "team_2": "Bournemouth",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 AM 17-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4251500,
+            "title": "Mirand\u00e9s vs Deportivo de La Coruna (Copa del Rey 2026-27)",
+            "match_name": "Mirand\u00e9s vs Deportivo de La Coruna",
+            "event_name": "Copa del Rey 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/Football_FC-Web_1796981019075.png",
+            "team_1": "Mirand\u00e9s",
+            "team_2": "Deportivo de La Coruna",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 AM 17-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4251501,
+            "title": "Arosa SC vs Atletico de Madrid (Copa del Rey 2026-27)",
+            "match_name": "Arosa SC vs Atletico de Madrid",
+            "event_name": "Copa del Rey 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/Football_FC-Web_1796981019075.png",
+            "team_1": "Arosa SC",
+            "team_2": "Atletico de Madrid",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 AM 17-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4251502,
+            "title": "Rayo Majadahonda vs CA Osasuna (Copa del Rey 2026-27)",
+            "match_name": "Rayo Majadahonda vs CA Osasuna",
+            "event_name": "Copa del Rey 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/Football_FC-Web_1796981019075.png",
+            "team_1": "Rayo Majadahonda",
+            "team_2": "CA Osasuna",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 AM 17-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4251503,
+            "title": "UE Sant Andreu vs Valencia CF (Copa del Rey 2026-27)",
+            "match_name": "UE Sant Andreu vs Valencia CF",
+            "event_name": "Copa del Rey 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/Football_FC-Web_1796981019075.png",
+            "team_1": "UE Sant Andreu",
+            "team_2": "Valencia CF",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 AM 17-12-2026"
+        },
+        {
+            "event_category": "Hockey",
+            "match_id": 4251358,
+            "title": "Belgium vs Germany (FIH Pro League Men's Season 8 2026)",
+            "match_name": "Belgium vs Germany",
+            "event_name": "FIH Pro League Men's Season 8 2026",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
+            "team_1": "Belgium",
+            "team_2": "Germany",
+            "status": "UPCOMING",
+            "startTime": "07:00:00 PM 16-12-2026"
+        },
+        {
+            "event_category": "Hockey",
+            "match_id": 4251359,
+            "title": "Spain vs Netherlands (FIH Pro League Men's Season 8 2026)",
+            "match_name": "Spain vs Netherlands",
+            "event_name": "FIH Pro League Men's Season 8 2026",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
+            "team_1": "Spain",
+            "team_2": "Netherlands",
+            "status": "UPCOMING",
+            "startTime": "12:00:00 AM 17-12-2026"
         }
     ]
 }
