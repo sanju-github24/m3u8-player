@@ -4,7 +4,7 @@
     "title": "New Zealand Women vs Bangladesh Women",
     "slug": "New-Zealand-Women-vs-Bangladesh-Women",
     "cat": "Cricket",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Cricket",
       "category": "Cricket",
@@ -19,12 +19,6 @@
       "endTimeUTC": "2026/12/18 06:00:27 +0000"
     },
     "dashStreams": [
-      {
-        "title": "PRIME VIDEO - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k5z6mbr0iw/out/v1/f5089ec2922a40ebb3fe1fbdaf9c2799/cenc.mpd",
-        "key": "b567a6934c88fa5420401edfa6a9d6af:5d7eff206e4b4d0dc5568659edf5e7a8"
-      },
       {
         "title": "TNT SPORTS - AQ",
         "type": "dash",

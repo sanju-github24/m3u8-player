@@ -1,20 +1,20 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "01:50:21 18-12-2026",
+    "last update time": "05:12:18 18-12-2026",
     "matches": [
         {
-            "event_category": "Football",
+            "event_category": "Cricket",
             "isLive": true,
-            "contentId": "1090559634_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313832000956_UECL26_MD6_Panathinaikos_FC_vs_Brighton_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
+            "contentId": "1090559740_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797494888897945_NZ-W_vs_BAN-W_1st-ODI_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "ENG",
-            "event_name": "UEFA Conference League 2026-27",
-            "match_name": "Panathinaikos FC vs Brighton & Hove Albion - 18 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797582021~acl=/*~id=90702829504359642462816691235715~hmac=4337310b745b7c1f33c7fd4e10605c8eb2b848db840c04a4cd3d656b103fc9fb",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797582021~acl=/*~id=90702829504359642462816691235715~hmac=4337310b745b7c1f33c7fd4e10605c8eb2b848db840c04a4cd3d656b103fc9fb",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797582021~acl=/*~id=90702829504359642462816691235715~hmac=4337310b745b7c1f33c7fd4e10605c8eb2b848db840c04a4cd3d656b103fc9fb"
+            "event_name": "Bangladesh Women's Tour of New Zealand 2026",
+            "match_name": "1st ODI - 18 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797594138~acl=/*~id=92493496744139888290715903490167~hmac=50a4e822b714eb2cf2c0fe2fd1cdb91bad6aef8242b86443bd09b93238234ffc",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797594138~acl=/*~id=92493496744139888290715903490167~hmac=50a4e822b714eb2cf2c0fe2fd1cdb91bad6aef8242b86443bd09b93238234ffc",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797594138~acl=/*~id=92493496744139888290715903490167~hmac=50a4e822b714eb2cf2c0fe2fd1cdb91bad6aef8242b86443bd09b93238234ffc"
         },
         {
             "event_category": "Cricket",
