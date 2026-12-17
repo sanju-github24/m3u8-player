@@ -4,7 +4,7 @@
     "title": "Australia vs New Zealand",
     "slug": "Australia-vs-New-Zealand",
     "cat": "Cricket",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Cricket",
       "category": "Cricket",
@@ -22,14 +22,14 @@
       {
         "title": "WILLOW - AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/63zkowywac/out/v1/ac4b041175cf47a395e65598a9c8b2b3/cenc.mpd",
-        "key": "2ac9be49f23b9852faec01d7cfb2ca8f:8aff3a6c7dea7c0ad9c7f5ced99d9064"
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zoxjp9a3dy/out/v1/36ae1c864a294b98a7a2be833f1fb7f0/cenc.mpd",
+        "key": "f7d9238af20705fcead5886c3ff817ca:b532be1d037318c83f4345f7fd977645"
       },
       {
         "title": "TNT SPORTS - AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-        "key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+        "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
       },
       {
         "title": "FANCODE - AQ",
@@ -40,13 +40,13 @@
       {
         "title": "WILLOW - ALT",
         "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/63zkowywac/out/v1/ac4b041175cf47a395e65598a9c8b2b3/cenc.mpd",
-        "key": "2ac9be49f23b9852faec01d7cfb2ca8f:8aff3a6c7dea7c0ad9c7f5ced99d9064"
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zoxjp9a3dy/out/v1/36ae1c864a294b98a7a2be833f1fb7f0/cenc.mpd",
+        "key": "f7d9238af20705fcead5886c3ff817ca:b532be1d037318c83f4345f7fd977645"
       },
       {
         "title": "TAPMAD - AQ",
         "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
         "key": null
       },
       {
