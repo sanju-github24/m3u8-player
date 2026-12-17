@@ -1,52 +1,26 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "21:17:54 17-12-2026",
+    "last update time": "01:50:21 18-12-2026",
     "matches": [
         {
             "event_category": "Football",
             "isLive": true,
-            "contentId": "1090559618_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg",
+            "contentId": "1090559634_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313832000956_UECL26_MD6_Panathinaikos_FC_vs_Brighton_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
-            "event_name": "MG Indian Super League 2026-27",
-            "match_name": "Bengaluru FC vs East Bengal FC - 17 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797565673~acl=/*~id=06464542695489316558095348849825~hmac=7d74548e37f85a450623edec9eec81b2d8bd78d8150ad8a626694460c4c01568",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797565673~acl=/*~id=06464542695489316558095348849825~hmac=7d74548e37f85a450623edec9eec81b2d8bd78d8150ad8a626694460c4c01568",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797565673~acl=/*~id=06464542695489316558095348849825~hmac=7d74548e37f85a450623edec9eec81b2d8bd78d8150ad8a626694460c4c01568"
-        },
-        {
-            "event_category": "Football",
-            "isLive": true,
-            "contentId": "1090559618_HIN",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "HIN",
-            "event_name": "MG Indian Super League 2026-27",
-            "match_name": "Bengaluru FC vs East Bengal FC - 17 Dec 2026 [HIN]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797565673~acl=/*~id=06464542695489316558095348849825~hmac=7d74548e37f85a450623edec9eec81b2d8bd78d8150ad8a626694460c4c01568",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797565673~acl=/*~id=06464542695489316558095348849825~hmac=7d74548e37f85a450623edec9eec81b2d8bd78d8150ad8a626694460c4c01568",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797565673~acl=/*~id=06464542695489316558095348849825~hmac=7d74548e37f85a450623edec9eec81b2d8bd78d8150ad8a626694460c4c01568"
-        },
-        {
-            "event_category": "Football",
-            "isLive": true,
-            "contentId": "1090559618_BEN",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "BEN",
-            "event_name": "MG Indian Super League 2026-27",
-            "match_name": "Bengaluru FC vs East Bengal FC - 17 Dec 2026 [BEN]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797565673~acl=/*~id=06464542695489316558095348849825~hmac=7d74548e37f85a450623edec9eec81b2d8bd78d8150ad8a626694460c4c01568",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797565673~acl=/*~id=06464542695489316558095348849825~hmac=7d74548e37f85a450623edec9eec81b2d8bd78d8150ad8a626694460c4c01568",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797565673~acl=/*~id=06464542695489316558095348849825~hmac=7d74548e37f85a450623edec9eec81b2d8bd78d8150ad8a626694460c4c01568"
+            "event_name": "UEFA Conference League 2026-27",
+            "match_name": "Panathinaikos FC vs Brighton & Hove Albion - 18 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797582021~acl=/*~id=90702829504359642462816691235715~hmac=4337310b745b7c1f33c7fd4e10605c8eb2b848db840c04a4cd3d656b103fc9fb",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797582021~acl=/*~id=90702829504359642462816691235715~hmac=4337310b745b7c1f33c7fd4e10605c8eb2b848db840c04a4cd3d656b103fc9fb",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797582021~acl=/*~id=90702829504359642462816691235715~hmac=4337310b745b7c1f33c7fd4e10605c8eb2b848db840c04a4cd3d656b103fc9fb"
         },
         {
             "event_category": "Cricket",
             "isLive": false,
             "contentId": 1090559778,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031185/1797433678371918_AC26_womensU19_india_vs_Bangladesh_dated_landscape_thumb.jpg",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031185/1797433662474918_AC26_womensU19_india_vs_Bangladesh_today_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "HIN",
             "event_name": "Upcoming - India vs Bangladesh - DP World Women's U19 Asia Cup 2026"
