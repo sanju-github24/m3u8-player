@@ -1,39 +1,5 @@
 [
   {
-    "id": 3122,
-    "title": "Sri Lanka Women vs Australia Women",
-    "slug": "Sri-Lanka-Women-vs-Australia-Women",
-    "cat": "Cricket",
-    "status": "live",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "Sri Lanka Women",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
-      "teamB": "Australia Women",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
-      "startTimeIST": "2026-12-18 10:00:58 IST",
-      "endTimeIST": "2026-12-18 18:30:03 IST",
-      "startTimeUTC": "2026/12/18 04:30:58 +0000",
-      "endTimeUTC": "2026/12/18 13:00:03 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "FANCODE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-      },
-      {
-        "title": "FANCODE - IN",
-        "type": "hls",
-        "url": "https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8?hdntl=Expires=1797654385~_GO=Generated~acl=/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/*~SessionID=b45df5d7-3fa7-411d-9946-7f85cd943df9_jiotv_c7d326fa-7c1e-44~Signature=AWsuTo2xkWfjke5aXC4XPHBkAQ_8YukaZ0MN9bvMkv8YXDK4xhY1rcLnvAQbniQYIjaqja59i8fb30eKcpvml0XHoCsO",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 3156,
     "title": "South Africa vs England",
     "slug": "South-Africa-vs-England",
@@ -86,109 +52,11 @@
     ]
   },
   {
-    "id": 3155,
-    "title": "Melbourne Stars vs Adelaide Strikers",
-    "slug": "Melbourne-Stars-vs-Adelaide-Strikers",
-    "cat": "Cricket",
-    "status": "live",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "Melbourne Stars",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187762/image",
-      "teamB": "Adelaide Strikers",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-      "startTimeIST": "2026-12-18 13:45:00 IST",
-      "endTimeIST": "2026-12-18 17:45:00 IST",
-      "startTimeUTC": "2026/12/18 08:15:00 +0000",
-      "endTimeUTC": "2026/12/18 12:15:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "WILLOW - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6uyekaqur/out/v1/eb82d460905e45bb928bd7da04509bad/cenc.mpd",
-        "key": "9b663a06b65f5cf8700d07ae83f232ba:f477d836e95cf9c8ae93eaf778350b1a"
-      },
-      {
-        "title": "WILLOW - ALT",
-        "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/m6uyekaqur/out/v1/eb82d460905e45bb928bd7da04509bad/cenc.mpd",
-        "key": "9b663a06b65f5cf8700d07ae83f232ba:f477d836e95cf9c8ae93eaf778350b1a"
-      },
-      {
-        "title": "TEN SPORTS HD",
-        "type": "hls",
-        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-        "key": null
-      },
-      {
-        "title": "PTV SPORTS HD",
-        "type": "hls",
-        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-        "key": null
-      },
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 3123,
-    "title": "Women's U19 Asia Cup",
-    "slug": "women-u19-asia-cup",
-    "cat": "Cricket",
-    "status": "upcoming",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "Asia Cup",
-      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-      "teamB": "Asia Cup",
-      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-      "startTimeIST": "2026-12-18 14:30:07 IST",
-      "endTimeIST": "2026-12-18 18:30:54 IST",
-      "startTimeUTC": "2026/12/18 09:00:07 +0000",
-      "endTimeUTC": "2026/12/18 13:00:54 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "WILLOW - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd",
-        "key": "70328959c4ac088a63bfe5778d130055:5aca5003d7a0a56e1cdcf140d8c9ff6c"
-      },
-      {
-        "title": "STARZPLAY - AQ",
-        "type": "dash",
-        "url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
-        "key": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
-      },
-      {
-        "title": "WILLOW - ALT",
-        "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd",
-        "key": "70328959c4ac088a63bfe5778d130055:5aca5003d7a0a56e1cdcf140d8c9ff6c"
-      },
-      {
-        "title": "SonyLiv",
-        "type": "hls",
-        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2105080/criclive1812/ENG/master.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 3118,
     "title": "International League T20",
     "slug": "ilt-international-league-t20",
     "cat": "Cricket",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Cricket",
       "category": "Cricket",
@@ -206,14 +74,14 @@
       {
         "title": "WILLOW - AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd",
-        "key": "8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044"
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rb9xkz9har/out/v1/67cca60fb2ca4eb7a249a15dd5e48e26/cenc.mpd",
+        "key": "fb34cd96891eab2614370413fef0c152:4c547b936569b72d327299beedd3f283"
       },
       {
         "title": "TNT SPORTS - AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-        "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+        "key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
       },
       {
         "title": "FANCODE - AQ",
@@ -224,20 +92,20 @@
       {
         "title": "WILLOW - ALT",
         "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd",
-        "key": "8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044"
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rb9xkz9har/out/v1/67cca60fb2ca4eb7a249a15dd5e48e26/cenc.mpd",
+        "key": "fb34cd96891eab2614370413fef0c152:4c547b936569b72d327299beedd3f283"
+      },
+      {
+        "title": "ZEE5 HINDI - AQ",
+        "type": "hls",
+        "url": "https://falconstream.zee5.com/cmaf/live/2109038/ILT20S5-M01-181226_HIN/master.m3u8?hdntl=exp=1797689307~acl=%2f*~id=0-1-6z51111267_DF060DB4-0033-4A5F-A1B0-A060E2AF87F3~data=hdntl,2109038,ILT20S5-M01-181226,HIN,5276fce618cf90502e2542f0a69f75dfd88b9782177da8c3bee0a20661d5524d~hmac=0e35a1c7201f6d6d9e65415e4a63d66b210809c9fa4cc9244bc67c460a0021a0",
+        "key": null
       },
       {
         "title": "TEN SPORTS HD",
         "type": "hls",
         "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
         "key": null
-      },
-      {
-        "title": "ZEE ZEST - IN",
-        "type": "dash",
-        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
-        "key": "ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735"
       },
       {
         "title": "UNITE8 SPORTS - IN",
@@ -312,6 +180,27 @@
     ]
   },
   {
+    "id": 3174,
+    "title": "Sydney Thunder vs Sydney Sixers",
+    "slug": "Sydney-Thunder-vs-Sydney-Sixers",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Sydney Thunder",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
+      "teamB": "Sydney Sixers",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187764/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "startTimeIST": "2026-12-19 13:45:00 IST",
+      "endTimeIST": "2026-12-19 17:45:00 IST",
+      "startTimeUTC": "2026/12/19 08:15:00 +0000",
+      "endTimeUTC": "2026/12/19 12:15:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
     "id": 3125,
     "title": "India vs Sri Lanka",
     "slug": "India-vs-Sri-Lanka",
@@ -380,6 +269,107 @@
         "title": "HOTSTAR - IN",
         "type": "dash",
         "url": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd",
+        "key": null
+      }
+    ]
+  },
+  {
+    "id": 3122,
+    "title": "Sri Lanka Women vs Australia Women",
+    "slug": "Sri-Lanka-Women-vs-Australia-Women",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Sri Lanka Women",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
+      "teamB": "Australia Women",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
+      "startTimeIST": "2026-12-20 10:00:37 IST",
+      "endTimeIST": "2026-12-20 18:30:41 IST",
+      "startTimeUTC": "2026/12/20 04:30:37 +0000",
+      "endTimeUTC": "2026/12/20 13:00:41 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "FANCODE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+      },
+      {
+        "title": "FANCODE - IN",
+        "type": "hls",
+        "url": "https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8?hdntl=Expires=1797654385~_GO=Generated~acl=/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/*~SessionID=b45df5d7-3fa7-411d-9946-7f85cd943df9_jiotv_c7d326fa-7c1e-44~Signature=AWsuTo2xkWfjke5aXC4XPHBkAQ_8YukaZ0MN9bvMkv8YXDK4xhY1rcLnvAQbniQYIjaqja59i8fb30eKcpvml0XHoCsO",
+        "key": null
+      }
+    ]
+  },
+  {
+    "id": 3175,
+    "title": "Perth Scorchers vs Hobart Hurricanes",
+    "slug": "Perth-Scorchers-vs-Hobart-Hurricanes",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Perth Scorchers",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187735/image",
+      "teamB": "Hobart Hurricanes",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187759/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "startTimeIST": "2026-12-20 13:45:00 IST",
+      "endTimeIST": "2026-12-20 17:45:00 IST",
+      "startTimeUTC": "2026/12/20 08:15:00 +0000",
+      "endTimeUTC": "2026/12/20 12:15:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 3123,
+    "title": "Women's U19 Asia Cup",
+    "slug": "women-u19-asia-cup",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Asia Cup",
+      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+      "teamB": "Asia Cup",
+      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+      "startTimeIST": "2026-12-20 14:30:47 IST",
+      "endTimeIST": "2026-12-20 19:30:51 IST",
+      "startTimeUTC": "2026/12/20 09:00:47 +0000",
+      "endTimeUTC": "2026/12/20 14:00:51 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd",
+        "key": "9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1"
+      },
+      {
+        "title": "STARZPLAY - AQ",
+        "type": "dash",
+        "url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
+        "key": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
+      },
+      {
+        "title": "WILLOW - ALT",
+        "type": "dash",
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd",
+        "key": "9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1"
+      },
+      {
+        "title": "SonyLiv",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/criclive1812/ENG/master.m3u8",
         "key": null
       }
     ]
