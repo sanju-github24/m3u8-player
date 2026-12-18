@@ -1,20 +1,8 @@
 {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "05:10:11 AM 18-12-2026",
+    "last update time": "08:04:15 AM 18-12-2026",
     "matches": [
-        {
-            "event_category": "Cricket",
-            "match_id": 4250960,
-            "title": "New Zealand vs Australia (New Zealand tour of Australia, 2026-27)",
-            "match_name": "New Zealand vs Australia",
-            "event_name": "New Zealand tour of Australia, 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
-            "team_1": "New Zealand",
-            "team_2": "Australia",
-            "status": "PAUSED",
-            "startTime": "06:00:00 AM 17-12-2026"
-        },
         {
             "event_category": "Cricket",
             "match_id": 4251128,
@@ -53,18 +41,6 @@
         },
         {
             "event_category": "Cricket",
-            "match_id": 4251677,
-            "title": "Thailand vs Singapore (Thailand T20I Invitational 2026)",
-            "match_name": "Thailand vs Singapore",
-            "event_name": "Thailand T20I Invitational 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png",
-            "team_1": "Thailand",
-            "team_2": "Singapore",
-            "status": "UPCOMING",
-            "startTime": "08:00:00 AM 18-12-2026"
-        },
-        {
-            "event_category": "Cricket",
             "match_id": 4251196,
             "title": "Nepal vs Namibia (ICC Cricket World Cup Qualifiers Playoff, 2026)",
             "match_name": "Nepal vs Namibia",
@@ -98,6 +74,18 @@
             "team_2": "Maldives",
             "status": "UPCOMING",
             "startTime": "09:00:00 AM 18-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4249538,
+            "title": "Tasmania Women vs Victoria Women (Women's National Cricket League, 2026-27)",
+            "match_name": "Tasmania Women vs Victoria Women",
+            "event_name": "Women's National Cricket League, 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249538_53075_TAS-W_VCT-W_fc-web.jpg",
+            "team_1": "Tasmania Women",
+            "team_2": "Victoria Women",
+            "status": "UPCOMING",
+            "startTime": "05:00:00 AM 19-12-2026"
         },
         {
             "event_category": "Cricket",
@@ -172,18 +160,6 @@
             "startTime": "08:00:00 PM 18-12-2026"
         },
         {
-            "event_category": "Cricket",
-            "match_id": 4249538,
-            "title": "Tasmania Women vs Victoria Women (Women's National Cricket League, 2026-27)",
-            "match_name": "Tasmania Women vs Victoria Women",
-            "event_name": "Women's National Cricket League, 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249538_53075_TAS-W_VCT-W_fc-web.jpg",
-            "team_1": "Tasmania Women",
-            "team_2": "Victoria Women",
-            "status": "UPCOMING",
-            "startTime": "05:00:00 AM 19-12-2026"
-        },
-        {
             "event_category": "Football",
             "match_id": 4250028,
             "title": "West Bromwich Albion F.C. vs Sheffield United F.C. (EFL Championship 2026-27)",
@@ -208,18 +184,6 @@
             "startTime": "08:00:00 AM 19-12-2026"
         },
         {
-            "event_category": "Football",
-            "match_id": 4249874,
-            "title": "Sydney FC vs Perth Glory (A-League 2026-27)",
-            "match_name": "Sydney FC vs Perth Glory",
-            "event_name": "A-League 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249874_53101_SYD_PG_fc-Web_1792223294859.jpg",
-            "team_1": "Sydney FC",
-            "team_2": "Perth Glory",
-            "status": "UPCOMING",
-            "startTime": "02:10:00 PM 18-12-2026"
-        },
-        {
             "event_category": "Cricket",
             "match_id": 4251671,
             "title": "TBC vs TBC (Gelephu Men's T20I Tri-Series 2026)",
@@ -242,6 +206,18 @@
             "team_2": "Sydney Sixers",
             "status": "UPCOMING",
             "startTime": "01:45:00 PM 19-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249874,
+            "title": "Sydney FC vs Perth Glory (A-League 2026-27)",
+            "match_name": "Sydney FC vs Perth Glory",
+            "event_name": "A-League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249874_53101_SYD_PG_fc-Web_1792223294859.jpg",
+            "team_1": "Sydney FC",
+            "team_2": "Perth Glory",
+            "status": "UPCOMING",
+            "startTime": "02:10:00 PM 18-12-2026"
         },
         {
             "event_category": "Cricket",
@@ -292,16 +268,16 @@
             "startTime": "01:00:00 PM 19-12-2026"
         },
         {
-            "event_category": "Live Events",
-            "match_id": 4251349,
-            "title": "Knockout Phase Draw vs Nyon, Switzerland (UEFA Women's Champions League Knockout Phase Draw)",
-            "match_name": "Knockout Phase Draw",
-            "event_name": "UEFA Women's Champions League Knockout Phase Draw",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/ii.png",
-            "team_1": "Knockout Phase Draw",
-            "team_2": "Nyon, Switzerland",
+            "event_category": "Cricket",
+            "match_id": 4251110,
+            "title": "Mustafa Fragrance House Strikers vs Muscat Thunderers (Oman D20 2026)",
+            "match_name": "Mustafa Fragrance House Strikers vs Muscat Thunderers",
+            "event_name": "Oman D20 2026",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251110_53163_MFR_MUT_fc-web.jpg",
+            "team_1": "Mustafa Fragrance House Strikers",
+            "team_2": "Muscat Thunderers",
             "status": "UPCOMING",
-            "startTime": "05:30:00 PM 18-12-2026"
+            "startTime": "04:00:00 PM 19-12-2026"
         },
         {
             "event_category": "Football",
@@ -316,28 +292,16 @@
             "startTime": "09:30:00 AM 19-12-2026"
         },
         {
-            "event_category": "Cricket",
-            "match_id": 4251110,
-            "title": "Mustafa Fragrance House Strikers vs Muscat Thunderers (Oman D20 2026)",
-            "match_name": "Mustafa Fragrance House Strikers vs Muscat Thunderers",
-            "event_name": "Oman D20 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251110_53163_MFR_MUT_fc-web.jpg",
-            "team_1": "Mustafa Fragrance House Strikers",
-            "team_2": "Muscat Thunderers",
+            "event_category": "Live Events",
+            "match_id": 4251349,
+            "title": "Knockout Phase Draw vs Nyon, Switzerland (UEFA Women's Champions League Knockout Phase Draw)",
+            "match_name": "Knockout Phase Draw",
+            "event_name": "UEFA Women's Champions League Knockout Phase Draw",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/ii.png",
+            "team_1": "Knockout Phase Draw",
+            "team_2": "Nyon, Switzerland",
             "status": "UPCOMING",
-            "startTime": "04:00:00 PM 19-12-2026"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4249876,
-            "title": "Brisbane Roar vs Western Sydney Wanderers (A-League 2026-27)",
-            "match_name": "Brisbane Roar vs Western Sydney Wanderers",
-            "event_name": "A-League 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249876_53101_BRB_SYW_fc-Web_1792223292296.jpg",
-            "team_1": "Brisbane Roar",
-            "team_2": "Western Sydney Wanderers",
-            "status": "UPCOMING",
-            "startTime": "11:30:00 AM 19-12-2026"
+            "startTime": "05:30:00 PM 18-12-2026"
         },
         {
             "event_category": "Cricket",
@@ -362,6 +326,18 @@
             "team_2": "Netherlands",
             "status": "UPCOMING",
             "startTime": "04:30:00 PM 19-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249876,
+            "title": "Brisbane Roar vs Western Sydney Wanderers (A-League 2026-27)",
+            "match_name": "Brisbane Roar vs Western Sydney Wanderers",
+            "event_name": "A-League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249876_53101_BRB_SYW_fc-Web_1792223292296.jpg",
+            "team_1": "Brisbane Roar",
+            "team_2": "Western Sydney Wanderers",
+            "status": "UPCOMING",
+            "startTime": "11:30:00 AM 19-12-2026"
         },
         {
             "event_category": "Football",
@@ -432,6 +408,18 @@
             "src": "https://www.fancode.com/skillup-uploads/cms-media/4251111_53163_YSG_MAT_fc-web.jpg",
             "team_1": "Yalla Shabab Giants",
             "team_2": "Majees Titans",
+            "status": "UPCOMING",
+            "startTime": "08:30:00 PM 19-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4250030,
+            "title": "Southampton F.C. vs Blackburn Rovers F.C. (EFL Championship 2026-27)",
+            "match_name": "Southampton F.C. vs Blackburn Rovers F.C.",
+            "event_name": "EFL Championship 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250030_52993_SOU_BLK_fc-web.jpg",
+            "team_1": "Southampton F.C.",
+            "team_2": "Blackburn Rovers F.C.",
             "status": "UPCOMING",
             "startTime": "08:30:00 PM 19-12-2026"
         }
