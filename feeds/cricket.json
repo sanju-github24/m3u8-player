@@ -1,10 +1,160 @@
 [
   {
+    "id": 3224,
+    "title": "South Africa vs England",
+    "slug": "South-Africa-vs-England",
+    "cat": "Cricket",
+    "status": "live",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "South Africa",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+      "teamB": "England",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
+      "startTimeIST": "2026-12-19 13:30:23 IST",
+      "endTimeIST": "2026-12-19 21:30:28 IST",
+      "startTimeUTC": "2026/12/19 08:00:23 +0000",
+      "endTimeUTC": "2026/12/19 16:00:28 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ovsjjv8wm2/out/v1/0c4a71f3e4f645adb2ce50ae4723befe/cenc.mpd",
+        "key": "0ba4b7cb7d1c5e40ae0022539b5805e5:cba9f5a1dd457da91282e9f117ed85eb"
+      },
+      {
+        "title": "WILLOW - ALT",
+        "type": "dash",
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ovsjjv8wm2/out/v1/0c4a71f3e4f645adb2ce50ae4723befe/cenc.mpd",
+        "key": "0ba4b7cb7d1c5e40ae0022539b5805e5:cba9f5a1dd457da91282e9f117ed85eb"
+      },
+      {
+        "title": "FANCODE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+        "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+      },
+      {
+        "title": "SKY CRICKET - AQ",
+        "type": "hls",
+        "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+        "key": null
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
+        "key": null
+      }
+    ]
+  },
+  {
+    "id": 3125,
+    "title": "India vs Sri Lanka",
+    "slug": "India-vs-Sri-Lanka",
+    "cat": "Cricket",
+    "status": "live",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "India",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+      "teamB": "Sri Lanka",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+      "startTimeIST": "2026-12-19 14:00:30 IST",
+      "endTimeIST": "2026-12-19 22:30:36 IST",
+      "startTimeUTC": "2026/12/19 08:30:30 +0000",
+      "endTimeUTC": "2026/12/19 17:00:36 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd",
+        "key": "ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f"
+      },
+      {
+        "title": "WILLOW - ALT",
+        "type": "dash",
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd",
+        "key": "ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f"
+      },
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+        "key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+        "key": null
+      },
+      {
+        "title": "HOTSTAR HIN - IN",
+        "type": "dash",
+        "url": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?",
+        "key": "effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc"
+      },
+      {
+        "title": "HOTSTAR ENG - IN",
+        "type": "dash",
+        "url": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd",
+        "key": "14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1"
+      }
+    ]
+  },
+  {
+    "id": 3126,
+    "title": "South Africa Women vs India Women",
+    "slug": "South-Africa-Women-vs-India-Women",
+    "cat": "Cricket",
+    "status": "live",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "South Africa Women",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
+      "teamB": "India Women",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
+      "startTimeIST": "2026-12-19 17:30:29 IST",
+      "endTimeIST": "2026-12-20 01:30:36 IST",
+      "startTimeUTC": "2026/12/19 12:00:29 +0000",
+      "endTimeUTC": "2026/12/19 20:00:36 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iy9x7xrriz/out/v1/cba0daec4b7c42cd89ff6ecf35d13b66/cenc.mpd",
+        "key": "83bc473661ccfec1a3c26c75a4a47a8e:b798fff6cc4c4bd53a2c815e2bb7edc8"
+      },
+      {
+        "title": "WILLOW - ALT",
+        "type": "dash",
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/iy9x7xrriz/out/v1/cba0daec4b7c42cd89ff6ecf35d13b66/cenc.mpd",
+        "key": "83bc473661ccfec1a3c26c75a4a47a8e:b798fff6cc4c4bd53a2c815e2bb7edc8"
+      },
+      {
+        "title": "HOTSTAR - IN",
+        "type": "dash",
+        "url": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd",
+        "key": null
+      }
+    ]
+  },
+  {
     "id": 3116,
     "title": "Australia vs New Zealand",
     "slug": "Australia-vs-New-Zealand",
     "cat": "Cricket",
-    "status": "live",
+    "status": "upcoming",
     "event": {
       "name": "Cricket",
       "category": "Cricket",
@@ -13,10 +163,10 @@
       "teamB": "New Zealand",
       "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
-      "startTimeIST": "2026-12-19 06:00:07 IST",
-      "endTimeIST": "2026-12-19 14:30:10 IST",
-      "startTimeUTC": "2026/12/19 00:30:07 +0000",
-      "endTimeUTC": "2026/12/19 09:00:10 +0000"
+      "startTimeIST": "2026-12-20 06:00:56 IST",
+      "endTimeIST": "2026-12-20 14:30:00 IST",
+      "startTimeUTC": "2026/12/20 00:30:56 +0000",
+      "endTimeUTC": "2026/12/20 09:00:00 +0000"
     },
     "dashStreams": [
       {
@@ -59,152 +209,6 @@
         "title": "PTV SPORTS HD",
         "type": "hls",
         "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 3224,
-    "title": "South Africa vs England",
-    "slug": "South-Africa-vs-England",
-    "cat": "Cricket",
-    "status": "upcoming",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "South Africa",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
-      "teamB": "England",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
-      "startTimeIST": "2026-12-19 13:30:23 IST",
-      "endTimeIST": "2026-12-19 21:30:28 IST",
-      "startTimeUTC": "2026/12/19 08:00:23 +0000",
-      "endTimeUTC": "2026/12/19 16:00:28 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "WILLOW - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2chqropqfi/out/v1/729d26467399413eb025fa1a339c48bb/cenc.mpd",
-        "key": "f125f6171dec544a156978a1a5253443:ac1368074676f47eb1fab240a510a702"
-      },
-      {
-        "title": "WILLOW - ALT",
-        "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/2chqropqfi/out/v1/729d26467399413eb025fa1a339c48bb/cenc.mpd",
-        "key": "f125f6171dec544a156978a1a5253443:ac1368074676f47eb1fab240a510a702"
-      },
-      {
-        "title": "FANCODE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-        "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-      },
-      {
-        "title": "SKY CRICKET - AQ",
-        "type": "hls",
-        "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-        "key": null
-      },
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 3174,
-    "title": "Sydney Thunder vs Sydney Sixers",
-    "slug": "Sydney-Thunder-vs-Sydney-Sixers",
-    "cat": "Cricket",
-    "status": "upcoming",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "Sydney Thunder",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-      "teamB": "Sydney Sixers",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187764/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-      "startTimeIST": "2026-12-19 13:45:00 IST",
-      "endTimeIST": "2026-12-19 17:45:00 IST",
-      "startTimeUTC": "2026/12/19 08:15:00 +0000",
-      "endTimeUTC": "2026/12/19 12:15:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 3125,
-    "title": "India vs Sri Lanka",
-    "slug": "India-vs-Sri-Lanka",
-    "cat": "Cricket",
-    "status": "upcoming",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "India",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
-      "teamB": "Sri Lanka",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-      "startTimeIST": "2026-12-19 14:00:30 IST",
-      "endTimeIST": "2026-12-19 22:30:36 IST",
-      "startTimeUTC": "2026/12/19 08:30:30 +0000",
-      "endTimeUTC": "2026/12/19 17:00:36 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 3126,
-    "title": "South Africa Women vs India Women",
-    "slug": "South-Africa-Women-vs-India-Women",
-    "cat": "Cricket",
-    "status": "upcoming",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "South Africa Women",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
-      "teamB": "India Women",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
-      "startTimeIST": "2026-12-19 17:30:29 IST",
-      "endTimeIST": "2026-12-20 01:30:36 IST",
-      "startTimeUTC": "2026/12/19 12:00:29 +0000",
-      "endTimeUTC": "2026/12/19 20:00:36 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "WILLOW - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i8vysxy0ic/out/v1/06ca19c5652c4e71b48ef52b3cadb3ab/cenc.mpd",
-        "key": "51c613a7b3e5a4e6cf9ff5133c492db2:3d316c332b31bdcd70a27125199b5903"
-      },
-      {
-        "title": "WILLOW - ALT",
-        "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/i8vysxy0ic/out/v1/06ca19c5652c4e71b48ef52b3cadb3ab/cenc.mpd",
-        "key": "51c613a7b3e5a4e6cf9ff5133c492db2:3d316c332b31bdcd70a27125199b5903"
-      },
-      {
-        "title": "SKY CRICKET - AQ",
-        "type": "hls",
-        "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-        "key": null
-      },
-      {
-        "title": "A SPORTS HD",
-        "type": "hls",
-        "url": "https://live.msnetworks.net/a-sports/master.m3u8",
-        "key": null
-      },
-      {
-        "title": "HOTSTAR - IN",
-        "type": "dash",
-        "url": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd",
         "key": null
       }
     ]
