@@ -64,40 +64,6 @@
     ]
   },
   {
-    "id": 3122,
-    "title": "Sri Lanka Women vs Australia Women",
-    "slug": "Sri-Lanka-Women-vs-Australia-Women",
-    "cat": "Cricket",
-    "status": "upcoming",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "Sri Lanka Women",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
-      "teamB": "Australia Women",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
-      "startTimeIST": "2026-12-20 10:00:37 IST",
-      "endTimeIST": "2026-12-20 18:30:41 IST",
-      "startTimeUTC": "2026/12/20 04:30:37 +0000",
-      "endTimeUTC": "2026/12/20 13:00:41 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "FANCODE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-      },
-      {
-        "title": "FANCODE - IN",
-        "type": "hls",
-        "url": "https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8?hdntl=Expires=1797654385~_GO=Generated~acl=/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/*~SessionID=b45df5d7-3fa7-411d-9946-7f85cd943df9_jiotv_c7d326fa-7c1e-44~Signature=AWsuTo2xkWfjke5aXC4XPHBkAQ_8YukaZ0MN9bvMkv8YXDK4xhY1rcLnvAQbniQYIjaqja59i8fb30eKcpvml0XHoCsO",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 3224,
     "title": "South Africa vs England",
     "slug": "South-Africa-vs-England",
@@ -120,14 +86,14 @@
       {
         "title": "WILLOW - AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ovsjjv8wm2/out/v1/0c4a71f3e4f645adb2ce50ae4723befe/cenc.mpd",
-        "key": "0ba4b7cb7d1c5e40ae0022539b5805e5:cba9f5a1dd457da91282e9f117ed85eb"
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yji8r9sfp5/out/v1/05d6caac07ed4883ae33402c98207f66/cenc.mpd",
+        "key": "589475545783934873ac85d5c8ab1ffe:f68703356c721c9217ca38783fe6cb15"
       },
       {
         "title": "WILLOW - ALT",
         "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ovsjjv8wm2/out/v1/0c4a71f3e4f645adb2ce50ae4723befe/cenc.mpd",
-        "key": "0ba4b7cb7d1c5e40ae0022539b5805e5:cba9f5a1dd457da91282e9f117ed85eb"
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yji8r9sfp5/out/v1/05d6caac07ed4883ae33402c98207f66/cenc.mpd",
+        "key": "589475545783934873ac85d5c8ab1ffe:f68703356c721c9217ca38783fe6cb15"
       },
       {
         "title": "FANCODE - AQ",
