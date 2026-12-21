@@ -1,124 +1,5 @@
 [
   {
-    "id": 3120,
-    "title": "New Zealand Women vs Bangladesh Women",
-    "slug": "New-Zealand-Women-vs-Bangladesh-Women",
-    "cat": "Cricket",
-    "status": "live",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "New Zealand Women",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
-      "teamB": "Bangladesh Women",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
-      "startTimeIST": "2026-12-21 03:30:46 IST",
-      "endTimeIST": "2026-12-21 11:30:50 IST",
-      "startTimeUTC": "2026/12/20 22:00:46 +0000",
-      "endTimeUTC": "2026/12/21 06:00:50 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "TNT SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-        "key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
-      },
-      {
-        "title": "SonyLiv",
-        "type": "hls",
-        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/Criclive2012/ENG/master.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 3116,
-    "title": "Australia vs New Zealand",
-    "slug": "Australia-vs-New-Zealand",
-    "cat": "Cricket",
-    "status": "live",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "Australia",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
-      "teamB": "New Zealand",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
-      "startTimeIST": "2026-12-21 06:00:18 IST",
-      "endTimeIST": "2026-12-21 14:30:21 IST",
-      "startTimeUTC": "2026/12/21 00:30:18 +0000",
-      "endTimeUTC": "2026/12/21 09:00:21 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "WILLOW - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xpbn7rbg96/out/v1/c0b5816b8776464a99dfcfa26cf6dda4/cenc.mpd",
-        "key": "27e083ef98a45cda55bb4f4b81c9f771:20a8d0e14748b2e334f087298f23d73e"
-      },
-      {
-        "title": "TNT SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-        "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-      },
-      {
-        "title": "FANCODE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-      },
-      {
-        "title": "WILLOW - ALT",
-        "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xpbn7rbg96/out/v1/c0b5816b8776464a99dfcfa26cf6dda4/cenc.mpd",
-        "key": "27e083ef98a45cda55bb4f4b81c9f771:20a8d0e14748b2e334f087298f23d73e"
-      },
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-        "key": null
-      },
-      {
-        "title": "TEN SPORTS HD",
-        "type": "hls",
-        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-        "key": null
-      },
-      {
-        "title": "PTV SPORTS HD",
-        "type": "hls",
-        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 3279,
-    "title": "Melbourne Stars vs Brisbane Heat",
-    "slug": "Melbourne-Stars-vs-Brisbane-Heat",
-    "cat": "Cricket",
-    "status": "upcoming",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "Melbourne Stars",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187762/image",
-      "teamB": "Brisbane Heat",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-      "startTimeIST": "2026-12-21 13:45:00 IST",
-      "endTimeIST": "2026-12-21 17:45:00 IST",
-      "startTimeUTC": "2026/12/21 08:15:00 +0000",
-      "endTimeUTC": "2026/12/21 12:15:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 3280,
     "title": "Sydney Sixers vs Melbourne Renegades",
     "slug": "Sydney-Sixers-vs-Melbourne-Renegades",
@@ -238,6 +119,40 @@
     ]
   },
   {
+    "id": 3120,
+    "title": "New Zealand Women vs Bangladesh Women",
+    "slug": "New-Zealand-Women-vs-Bangladesh-Women",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "New Zealand Women",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
+      "teamB": "Bangladesh Women",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
+      "startTimeIST": "2026-12-23 03:30:29 IST",
+      "endTimeIST": "2026-12-23 11:30:34 IST",
+      "startTimeUTC": "2026/12/22 22:00:29 +0000",
+      "endTimeUTC": "2026/12/23 06:00:34 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+        "key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+      },
+      {
+        "title": "SonyLiv",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/Criclive2012/ENG/master.m3u8",
+        "key": null
+      }
+    ]
+  },
+  {
     "id": 3270,
     "title": "D3 T20 Trophy",
     "slug": "d3-t20-trophy",
@@ -257,6 +172,70 @@
       "endTimeUTC": "2026/12/23 16:30:58 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 3116,
+    "title": "Australia vs New Zealand",
+    "slug": "Australia-vs-New-Zealand",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Australia",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
+      "teamB": "New Zealand",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
+      "startTimeIST": "2026-12-26 05:00:19 IST",
+      "endTimeIST": "2026-12-26 13:30:24 IST",
+      "startTimeUTC": "2026/12/25 23:30:19 +0000",
+      "endTimeUTC": "2026/12/26 08:00:24 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xpbn7rbg96/out/v1/c0b5816b8776464a99dfcfa26cf6dda4/cenc.mpd",
+        "key": "27e083ef98a45cda55bb4f4b81c9f771:20a8d0e14748b2e334f087298f23d73e"
+      },
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+        "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+      },
+      {
+        "title": "FANCODE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+      },
+      {
+        "title": "WILLOW - ALT",
+        "type": "dash",
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xpbn7rbg96/out/v1/c0b5816b8776464a99dfcfa26cf6dda4/cenc.mpd",
+        "key": "27e083ef98a45cda55bb4f4b81c9f771:20a8d0e14748b2e334f087298f23d73e"
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+        "key": null
+      },
+      {
+        "title": "TEN SPORTS HD",
+        "type": "hls",
+        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "PTV SPORTS HD",
+        "type": "hls",
+        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3224,

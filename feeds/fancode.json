@@ -1,55 +1,19 @@
 {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "10:45:10 AM 21-12-2026",
+    "last update time": "06:50:08 PM 21-12-2026",
     "matches": [
         {
             "event_category": "Cricket",
-            "match_id": 4251274,
-            "title": "Melbourne Stars vs Brisbane Heat (Big Bash League, 2026-27)",
-            "match_name": "Melbourne Stars vs Brisbane Heat",
+            "match_id": 4251275,
+            "title": "Sydney Sixers vs Melbourne Renegades (Big Bash League, 2026-27)",
+            "match_name": "Sydney Sixers vs Melbourne Renegades",
             "event_name": "Big Bash League, 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251274_53175_STA_HEA_fc-web_1797426126285.jpg",
-            "team_1": "Melbourne Stars",
-            "team_2": "Brisbane Heat",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251275_53175_SIX_REN_fc-web_1797426127773.jpg",
+            "team_1": "Sydney Sixers",
+            "team_2": "Melbourne Renegades",
             "status": "UPCOMING",
-            "startTime": "01:45:00 PM 21-12-2026"
-        },
-        {
-            "event_category": "Cricket",
-            "match_id": 4251684,
-            "title": "Thailand vs Philippines (Thailand T20I Invitational 2026)",
-            "match_name": "Thailand vs Philippines",
-            "event_name": "Thailand T20I Invitational 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png",
-            "team_1": "Thailand",
-            "team_2": "Philippines",
-            "status": "UPCOMING",
-            "startTime": "12:00:00 PM 21-12-2026"
-        },
-        {
-            "event_category": "Cricket",
-            "match_id": 4251657,
-            "title": "Roorkee Striker vs Har Ki Pauri Knight (Haridwar T20 League 2026)",
-            "match_name": "Roorkee Striker vs Har Ki Pauri Knight",
-            "event_name": "Haridwar T20 League 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251657_53191_ROS_HKP_FC-Web.png",
-            "team_1": "Roorkee Striker",
-            "team_2": "Har Ki Pauri Knight",
-            "status": "UPCOMING",
-            "startTime": "01:00:00 PM 21-12-2026"
-        },
-        {
-            "event_category": "Cricket",
-            "match_id": 4251658,
-            "title": "Ganga Warriors vs Bhagwanpur Heroes (Haridwar T20 League 2026)",
-            "match_name": "Ganga Warriors vs Bhagwanpur Heroes",
-            "event_name": "Haridwar T20 League 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251658_53191_GAW_BHW_FC-Web.png",
-            "team_1": "Ganga Warriors",
-            "team_2": "Bhagwanpur Heroes",
-            "status": "UPCOMING",
-            "startTime": "05:00:00 PM 21-12-2026"
+            "startTime": "01:45:00 PM 22-12-2026"
         },
         {
             "event_category": "Football",
@@ -89,18 +53,6 @@
         },
         {
             "event_category": "Cricket",
-            "match_id": 4251275,
-            "title": "Sydney Sixers vs Melbourne Renegades (Big Bash League, 2026-27)",
-            "match_name": "Sydney Sixers vs Melbourne Renegades",
-            "event_name": "Big Bash League, 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251275_53175_SIX_REN_fc-web_1797426127773.jpg",
-            "team_1": "Sydney Sixers",
-            "team_2": "Melbourne Renegades",
-            "status": "UPCOMING",
-            "startTime": "01:45:00 PM 22-12-2026"
-        },
-        {
-            "event_category": "Cricket",
             "match_id": 4251659,
             "title": "TBC vs TBC (Haridwar T20 League 2026)",
             "match_name": "TBC vs TBC",
@@ -112,50 +64,14 @@
             "startTime": "01:00:00 PM 22-12-2026"
         },
         {
-            "event_category": "Football",
-            "match_id": 4249879,
-            "title": "Macarthur vs Central Coast Mariners (A-League 2026-27)",
-            "match_name": "Macarthur vs Central Coast Mariners",
-            "event_name": "A-League 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249879_53101_MAC_CCM_fc-Web_1792223292650.jpg",
-            "team_1": "Macarthur",
-            "team_2": "Central Coast Mariners",
-            "status": "UPCOMING",
-            "startTime": "01:30:00 PM 21-12-2026"
-        },
-        {
-            "event_category": "Golf",
-            "match_id": 4250623,
-            "title": "LA vs DET vs Palm Beach Gardens, FL (WTGL 2026)",
-            "match_name": "LA vs DET",
-            "event_name": "WTGL 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Golf-old.jpg",
-            "team_1": "LA vs DET",
-            "team_2": "Palm Beach Gardens, FL",
-            "status": "UPCOMING",
-            "startTime": "06:30:00 AM 22-12-2026"
-        },
-        {
             "event_category": "Cricket",
             "match_id": 4251115,
             "title": "Majees Titans vs Royal Oman Stallions (Oman D20 2026)",
             "match_name": "Majees Titans vs Royal Oman Stallions",
             "event_name": "Oman D20 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251091_53163_ROS_MAT_fc-web.jpg",
             "team_1": "Majees Titans",
             "team_2": "Royal Oman Stallions",
-            "status": "UPCOMING",
-            "startTime": "04:00:00 PM 22-12-2026"
-        },
-        {
-            "event_category": "Hockey",
-            "match_id": 4251366,
-            "title": "Netherlands vs Germany (FIH Pro League Men's Season 8 2026)",
-            "match_name": "Netherlands vs Germany",
-            "event_name": "FIH Pro League Men's Season 8 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
-            "team_1": "Netherlands",
-            "team_2": "Germany",
             "status": "UPCOMING",
             "startTime": "04:00:00 PM 22-12-2026"
         },
@@ -173,15 +89,27 @@
         },
         {
             "event_category": "Hockey",
-            "match_id": 4251436,
-            "title": "Netherlands Women vs Germany Women (FIH Pro League Women's Season 8 2026)",
-            "match_name": "Netherlands Women vs Germany Women",
-            "event_name": "FIH Pro League Women's Season 8 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251436_53183_NED-W_GER-W_FC-WEB.jpg",
-            "team_1": "Netherlands Women",
-            "team_2": "Germany Women",
+            "match_id": 4251366,
+            "title": "Netherlands vs Germany (FIH Pro League Men's Season 8 2026)",
+            "match_name": "Netherlands vs Germany",
+            "event_name": "FIH Pro League Men's Season 8 2026",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
+            "team_1": "Netherlands",
+            "team_2": "Germany",
             "status": "UPCOMING",
-            "startTime": "01:30:00 PM 22-12-2026"
+            "startTime": "04:00:00 PM 22-12-2026"
+        },
+        {
+            "event_category": "Golf",
+            "match_id": 4250623,
+            "title": "LA vs DET vs Palm Beach Gardens, FL (WTGL 2026)",
+            "match_name": "LA vs DET",
+            "event_name": "WTGL 2026",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Golf-old.jpg",
+            "team_1": "LA vs DET",
+            "team_2": "Palm Beach Gardens, FL",
+            "status": "UPCOMING",
+            "startTime": "06:30:00 AM 22-12-2026"
         },
         {
             "event_category": "Hockey",
@@ -197,6 +125,18 @@
         },
         {
             "event_category": "Hockey",
+            "match_id": 4251436,
+            "title": "Netherlands Women vs Germany Women (FIH Pro League Women's Season 8 2026)",
+            "match_name": "Netherlands Women vs Germany Women",
+            "event_name": "FIH Pro League Women's Season 8 2026",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251436_53183_NED-W_GER-W_FC-WEB.jpg",
+            "team_1": "Netherlands Women",
+            "team_2": "Germany Women",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 PM 22-12-2026"
+        },
+        {
+            "event_category": "Hockey",
             "match_id": 4251437,
             "title": "Spain Women vs Belgium Women (FIH Pro League Women's Season 8 2026)",
             "match_name": "Spain Women vs Belgium Women",
@@ -208,13 +148,25 @@
             "startTime": "06:30:00 PM 22-12-2026"
         },
         {
+            "event_category": "Live Events",
+            "match_id": 4251758,
+            "title": "Auction vs MCA Lounge (Maharashtra Tennis Cricket CL Auction 2027)",
+            "match_name": "Auction",
+            "event_name": "Maharashtra Tennis Cricket CL Auction 2027",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/MTCC-League-Auction-2027-Web.png",
+            "team_1": "Auction",
+            "team_2": "MCA Lounge",
+            "status": "UPCOMING",
+            "startTime": "09:00:00 AM 22-12-2026"
+        },
+        {
             "event_category": "Golf",
             "match_id": 4250624,
-            "title": "WTGL 2026 vs Palm Beach Gardens, FL (WTGL 2026)",
-            "match_name": "WTGL 2026",
+            "title": "NY vs TBC vs Palm Beach Gardens, FL (WTGL 2026)",
+            "match_name": "NY vs TBC",
             "event_name": "WTGL 2026",
             "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Golf-old.jpg",
-            "team_1": "WTGL 2026",
+            "team_1": "NY vs TBC",
             "team_2": "Palm Beach Gardens, FL",
             "status": "UPCOMING",
             "startTime": "06:30:00 AM 23-12-2026"
@@ -273,7 +225,7 @@
             "title": "Al-Ahli Saudi FC vs Al-Nassr FC (Saudi Super Cup 2026)",
             "match_name": "Al-Ahli Saudi FC vs Al-Nassr FC",
             "event_name": "Saudi Super Cup 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/Saudi-Super-cup-Final-Web.png",
             "team_1": "Al-Ahli Saudi FC",
             "team_2": "Al-Nassr FC",
             "status": "UPCOMING",
@@ -365,6 +317,18 @@
         },
         {
             "event_category": "Cricket",
+            "match_id": 4251689,
+            "title": "Seven Rings vs Citizens Bank (BCB D3 Trophy T20 2026-27)",
+            "match_name": "Seven Rings vs Citizens Bank",
+            "event_name": "BCB D3 Trophy T20 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251689_53196_SER_CIB_fc-Web.jpg",
+            "team_1": "Seven Rings",
+            "team_2": "Citizens Bank",
+            "status": "UPCOMING",
+            "startTime": "10:30:00 AM 26-12-2026"
+        },
+        {
+            "event_category": "Cricket",
             "match_id": 4251278,
             "title": "Sydney Sixers vs Brisbane Heat (Big Bash League, 2026-27)",
             "match_name": "Sydney Sixers vs Brisbane Heat",
@@ -374,6 +338,78 @@
             "team_2": "Brisbane Heat",
             "status": "UPCOMING",
             "startTime": "12:35:00 PM 26-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251129,
+            "title": "South Africa vs England (England tour of South Africa, 2026-27)",
+            "match_name": "South Africa vs England",
+            "event_name": "England tour of South Africa, 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png",
+            "team_1": "South Africa",
+            "team_2": "England",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 PM 26-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251279,
+            "title": "Perth Scorchers vs Melbourne Stars (Big Bash League, 2026-27)",
+            "match_name": "Perth Scorchers vs Melbourne Stars",
+            "event_name": "Big Bash League, 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251279_53175_SCO_STA_fc-web_1797426126316.jpg",
+            "team_1": "Perth Scorchers",
+            "team_2": "Melbourne Stars",
+            "status": "UPCOMING",
+            "startTime": "03:45:00 PM 26-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251690,
+            "title": "Fortune vs Blue Star (BCB D3 Trophy T20 2026-27)",
+            "match_name": "Fortune vs Blue Star",
+            "event_name": "BCB D3 Trophy T20 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251690_53196_FRT_BLS_fc-Web.jpg",
+            "team_1": "Fortune",
+            "team_2": "Blue Star",
+            "status": "UPCOMING",
+            "startTime": "03:00:00 PM 26-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4250031,
+            "title": "Sheffield United F.C. vs Middlesbrough F.C. (EFL Championship 2026-27)",
+            "match_name": "Sheffield United F.C. vs Middlesbrough F.C.",
+            "event_name": "EFL Championship 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250031_52993_SHF_MIDD_fc-web.jpg",
+            "team_1": "Sheffield United F.C.",
+            "team_2": "Middlesbrough F.C.",
+            "status": "UPCOMING",
+            "startTime": "06:00:00 PM 26-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249880,
+            "title": "Western Sydney Wanderers vs Newcastle Jets (A-League 2026-27)",
+            "match_name": "Western Sydney Wanderers vs Newcastle Jets",
+            "event_name": "A-League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249880_53101_SYW_NJ_fc-Web_1792223294397.jpg",
+            "team_1": "Western Sydney Wanderers",
+            "team_2": "Newcastle Jets",
+            "status": "UPCOMING",
+            "startTime": "02:10:00 PM 26-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4250032,
+            "title": "Blackburn Rovers F.C. vs Birmingham City F.C. (EFL Championship 2026-27)",
+            "match_name": "Blackburn Rovers F.C. vs Birmingham City F.C.",
+            "event_name": "EFL Championship 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250032_52993_BLK_BIR_fc-web.jpg",
+            "team_1": "Blackburn Rovers F.C.",
+            "team_2": "Birmingham City F.C.",
+            "status": "UPCOMING",
+            "startTime": "08:30:00 PM 26-12-2026"
         }
     ]
 }
