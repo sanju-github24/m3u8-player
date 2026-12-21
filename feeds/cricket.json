@@ -28,20 +28,8 @@
       {
         "title": "SonyLiv",
         "type": "hls",
-        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2037143/Criclive1712/ENG/master.m3u8",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/Criclive2012/ENG/master.m3u8",
         "key": null
-      },
-      {
-        "title": "TNT SPORTS 2 - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-        "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-      },
-      {
-        "title": "TNT SPORTS 4 - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
-        "key": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
       }
     ]
   },
@@ -50,7 +38,7 @@
     "title": "Australia vs New Zealand",
     "slug": "Australia-vs-New-Zealand",
     "cat": "Cricket",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Cricket",
       "category": "Cricket",
@@ -68,8 +56,8 @@
       {
         "title": "WILLOW - AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd",
-        "key": "76463fd75b8d08b81c383d2d0edc6734:d372a1ed6e756d97011056fff102f251"
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xpbn7rbg96/out/v1/c0b5816b8776464a99dfcfa26cf6dda4/cenc.mpd",
+        "key": "27e083ef98a45cda55bb4f4b81c9f771:20a8d0e14748b2e334f087298f23d73e"
       },
       {
         "title": "TNT SPORTS - AQ",
@@ -86,8 +74,8 @@
       {
         "title": "WILLOW - ALT",
         "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd",
-        "key": "76463fd75b8d08b81c383d2d0edc6734:d372a1ed6e756d97011056fff102f251"
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xpbn7rbg96/out/v1/c0b5816b8776464a99dfcfa26cf6dda4/cenc.mpd",
+        "key": "27e083ef98a45cda55bb4f4b81c9f771:20a8d0e14748b2e334f087298f23d73e"
       },
       {
         "title": "TAPMAD - AQ",
@@ -108,6 +96,48 @@
         "key": null
       }
     ]
+  },
+  {
+    "id": 3279,
+    "title": "Melbourne Stars vs Brisbane Heat",
+    "slug": "Melbourne-Stars-vs-Brisbane-Heat",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Melbourne Stars",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187762/image",
+      "teamB": "Brisbane Heat",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "startTimeIST": "2026-12-21 13:45:00 IST",
+      "endTimeIST": "2026-12-21 17:45:00 IST",
+      "startTimeUTC": "2026/12/21 08:15:00 +0000",
+      "endTimeUTC": "2026/12/21 12:15:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 3280,
+    "title": "Sydney Sixers vs Melbourne Renegades",
+    "slug": "Sydney-Sixers-vs-Melbourne-Renegades",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Sydney Sixers",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187764/image",
+      "teamB": "Melbourne Renegades",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187761/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "startTimeIST": "2026-12-22 13:45:00 IST",
+      "endTimeIST": "2026-12-22 17:45:00 IST",
+      "startTimeUTC": "2026/12/22 08:15:00 +0000",
+      "endTimeUTC": "2026/12/22 12:15:00 +0000"
+    },
+    "dashStreams": []
   },
   {
     "id": 3126,
