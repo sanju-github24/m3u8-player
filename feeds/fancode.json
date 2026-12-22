@@ -1,7 +1,7 @@
 {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "06:50:08 PM 21-12-2026",
+    "last update time": "08:14:10 AM 22-12-2026",
     "matches": [
         {
             "event_category": "Cricket",
@@ -16,50 +16,14 @@
             "startTime": "01:45:00 PM 22-12-2026"
         },
         {
-            "event_category": "Football",
-            "match_id": 4251002,
-            "title": "Al-Riyadh SC vs Al Hilal SFC (Roshn Saudi League 2026-2027)",
-            "match_name": "Al-Riyadh SC vs Al Hilal SFC",
-            "event_name": "Roshn Saudi League 2026-2027",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251002_53025_ALR_AHS_FC-Web_1795077036166.png",
-            "team_1": "Al-Riyadh SC",
-            "team_2": "Al Hilal SFC",
-            "status": "UPCOMING",
-            "startTime": "08:15:00 PM 21-12-2026"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4251003,
-            "title": "Al-Ittihad vs Al-Shabab FC (Roshn Saudi League 2026-2027)",
-            "match_name": "Al-Ittihad vs Al-Shabab FC",
-            "event_name": "Roshn Saudi League 2026-2027",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251003_53025_ITT_ASF_FC-Web_1795077036142.png",
-            "team_1": "Al-Ittihad",
-            "team_2": "Al-Shabab FC",
-            "status": "UPCOMING",
-            "startTime": "10:30:00 PM 21-12-2026"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4247733,
-            "title": "Athletic Club vs Real Betis (LALIGA 2026-27)",
-            "match_name": "Athletic Club vs Real Betis",
-            "event_name": "LALIGA 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4247733_53004_ATH_RB_FC-Web.png",
-            "team_1": "Athletic Club",
-            "team_2": "Real Betis",
-            "status": "UPCOMING",
-            "startTime": "01:30:00 AM 22-12-2026"
-        },
-        {
             "event_category": "Cricket",
             "match_id": 4251659,
-            "title": "TBC vs TBC (Haridwar T20 League 2026)",
-            "match_name": "TBC vs TBC",
+            "title": "Ganga Warriors vs Jwala Kings (Haridwar T20 League 2026)",
+            "match_name": "Ganga Warriors vs Jwala Kings",
             "event_name": "Haridwar T20 League 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
-            "team_1": "TBC",
-            "team_2": "TBC",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/Mini_1797882309858.png",
+            "team_1": "Ganga Warriors",
+            "team_2": "Jwala Kings",
             "status": "UPCOMING",
             "startTime": "01:00:00 PM 22-12-2026"
         },
@@ -78,12 +42,12 @@
         {
             "event_category": "Cricket",
             "match_id": 4251660,
-            "title": "TBC vs TBC (Haridwar T20 League 2026)",
-            "match_name": "TBC vs TBC",
+            "title": "Roorkee Striker vs Bhagwanpur Heroes (Haridwar T20 League 2026)",
+            "match_name": "Roorkee Striker vs Bhagwanpur Heroes",
             "event_name": "Haridwar T20 League 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
-            "team_1": "TBC",
-            "team_2": "TBC",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251651_53191_ROS_BHW_FC-Web.png",
+            "team_1": "Roorkee Striker",
+            "team_2": "Bhagwanpur Heroes",
             "status": "UPCOMING",
             "startTime": "05:00:00 PM 22-12-2026"
         },
@@ -100,18 +64,6 @@
             "startTime": "04:00:00 PM 22-12-2026"
         },
         {
-            "event_category": "Golf",
-            "match_id": 4250623,
-            "title": "LA vs DET vs Palm Beach Gardens, FL (WTGL 2026)",
-            "match_name": "LA vs DET",
-            "event_name": "WTGL 2026",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Golf-old.jpg",
-            "team_1": "LA vs DET",
-            "team_2": "Palm Beach Gardens, FL",
-            "status": "UPCOMING",
-            "startTime": "06:30:00 AM 22-12-2026"
-        },
-        {
             "event_category": "Hockey",
             "match_id": 4251367,
             "title": "Spain vs Belgium (FIH Pro League Men's Season 8 2026)",
@@ -122,6 +74,30 @@
             "team_2": "Belgium",
             "status": "UPCOMING",
             "startTime": "09:00:00 PM 22-12-2026"
+        },
+        {
+            "event_category": "Live Events",
+            "match_id": 4251758,
+            "title": "Auction vs MCA Lounge (Maharashtra Tennis Cricket CL Auction 2027)",
+            "match_name": "Auction",
+            "event_name": "Maharashtra Tennis Cricket CL Auction 2027",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/MTCC-League-Auction-2027-Web.png",
+            "team_1": "Auction",
+            "team_2": "MCA Lounge",
+            "status": "UPCOMING",
+            "startTime": "09:00:00 AM 22-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251276,
+            "title": "Adelaide Strikers vs Sydney Thunder (Big Bash League, 2026-27)",
+            "match_name": "Adelaide Strikers vs Sydney Thunder",
+            "event_name": "Big Bash League, 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251276_53175_STR_THU_fc-web_1797426126344.jpg",
+            "team_1": "Adelaide Strikers",
+            "team_2": "Sydney Thunder",
+            "status": "UPCOMING",
+            "startTime": "01:45:00 PM 23-12-2026"
         },
         {
             "event_category": "Hockey",
@@ -148,18 +124,6 @@
             "startTime": "06:30:00 PM 22-12-2026"
         },
         {
-            "event_category": "Live Events",
-            "match_id": 4251758,
-            "title": "Auction vs MCA Lounge (Maharashtra Tennis Cricket CL Auction 2027)",
-            "match_name": "Auction",
-            "event_name": "Maharashtra Tennis Cricket CL Auction 2027",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/MTCC-League-Auction-2027-Web.png",
-            "team_1": "Auction",
-            "team_2": "MCA Lounge",
-            "status": "UPCOMING",
-            "startTime": "09:00:00 AM 22-12-2026"
-        },
-        {
             "event_category": "Golf",
             "match_id": 4250624,
             "title": "NY vs TBC vs Palm Beach Gardens, FL (WTGL 2026)",
@@ -170,18 +134,6 @@
             "team_2": "Palm Beach Gardens, FL",
             "status": "UPCOMING",
             "startTime": "06:30:00 AM 23-12-2026"
-        },
-        {
-            "event_category": "Cricket",
-            "match_id": 4251276,
-            "title": "Adelaide Strikers vs Sydney Thunder (Big Bash League, 2026-27)",
-            "match_name": "Adelaide Strikers vs Sydney Thunder",
-            "event_name": "Big Bash League, 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251276_53175_STR_THU_fc-web_1797426126344.jpg",
-            "team_1": "Adelaide Strikers",
-            "team_2": "Sydney Thunder",
-            "status": "UPCOMING",
-            "startTime": "01:45:00 PM 23-12-2026"
         },
         {
             "event_category": "Cricket",
@@ -410,6 +362,66 @@
             "team_2": "Birmingham City F.C.",
             "status": "UPCOMING",
             "startTime": "08:30:00 PM 26-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249808,
+            "title": "Peterborough United vs Wycombe Wanderers (League One 2026-27)",
+            "match_name": "Peterborough United vs Wycombe Wanderers",
+            "event_name": "League One 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
+            "team_1": "Peterborough United",
+            "team_2": "Wycombe Wanderers",
+            "status": "UPCOMING",
+            "startTime": "08:30:00 PM 26-12-2026"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251280,
+            "title": "Sydney Thunder vs Melbourne Renegades (Big Bash League, 2026-27)",
+            "match_name": "Sydney Thunder vs Melbourne Renegades",
+            "event_name": "Big Bash League, 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251280_53175_THU_REN_fc-web_1797426126310.jpg",
+            "team_1": "Sydney Thunder",
+            "team_2": "Melbourne Renegades",
+            "status": "UPCOMING",
+            "startTime": "01:45:00 PM 27-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249881,
+            "title": "Melbourne City vs Auckland (A-League 2026-27)",
+            "match_name": "Melbourne City vs Auckland",
+            "event_name": "A-League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249881_53101_MLC_AFC_fc-Web_1792223292254.jpg",
+            "team_1": "Melbourne City",
+            "team_2": "Auckland",
+            "status": "UPCOMING",
+            "startTime": "12:30:00 PM 27-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249882,
+            "title": "Adelaide United vs Central Coast Mariners (A-League 2026-27)",
+            "match_name": "Adelaide United vs Central Coast Mariners",
+            "event_name": "A-League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249882_53101_ADL_CCM_fc-Web_1792223294390.jpg",
+            "team_1": "Adelaide United",
+            "team_2": "Central Coast Mariners",
+            "status": "UPCOMING",
+            "startTime": "02:30:00 PM 27-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4248716,
+            "title": "Al-Nassr FC vs Al Wasl F.C. (AFC Champions League Elite 2026-27)",
+            "match_name": "Al-Nassr FC vs Al Wasl F.C.",
+            "event_name": "AFC Champions League Elite 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4248716_53053_ANF_AWS_fc-Web.jpg",
+            "team_1": "Al-Nassr FC",
+            "team_2": "Al Wasl F.C.",
+            "status": "UPCOMING",
+            "startTime": "09:30:00 PM 27-12-2026"
         }
     ]
 }
