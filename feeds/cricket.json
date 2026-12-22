@@ -4,7 +4,7 @@
     "title": "Sydney Sixers vs Melbourne Renegades",
     "slug": "Sydney-Sixers-vs-Melbourne-Renegades",
     "cat": "Cricket",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Cricket",
       "category": "Cricket",
@@ -18,7 +18,50 @@
       "startTimeUTC": "2026/12/22 08:15:00 +0000",
       "endTimeUTC": "2026/12/22 12:15:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd",
+        "key": "0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb"
+      },
+      {
+        "title": "WILLOW - ALT",
+        "type": "dash",
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd",
+        "key": "0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb"
+      },
+      {
+        "title": "SKY CRICKET - AQ",
+        "type": "hls",
+        "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+        "key": null
+      },
+      {
+        "title": "TEN SPORTS HD",
+        "type": "hls",
+        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "PTV SPORTS HD",
+        "type": "hls",
+        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+        "key": null
+      },
+      {
+        "title": "SandBrix HD",
+        "type": "hls",
+        "url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3126,
