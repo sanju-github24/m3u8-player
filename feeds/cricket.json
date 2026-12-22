@@ -1,45 +1,5 @@
 [
   {
-    "id": 3126,
-    "title": "South Africa Women vs India Women",
-    "slug": "South-Africa-Women-vs-India-Women",
-    "cat": "Cricket",
-    "status": "live",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "South Africa Women",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
-      "teamB": "India Women",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
-      "startTimeIST": "2026-12-22 17:30:46 IST",
-      "endTimeIST": "2026-12-23 01:30:51 IST",
-      "startTimeUTC": "2026/12/22 12:00:46 +0000",
-      "endTimeUTC": "2026/12/22 20:00:51 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "WILLOW - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cx5fvsiqgj/out/v1/48740b476227444f88924c8301670b5f/cenc.mpd",
-        "key": "f233d44ee943b25a9762aa3c9b8c6192:db5295b6349bfb687cf2e56bc6859a7a"
-      },
-      {
-        "title": "WILLOW - ALT",
-        "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/cx5fvsiqgj/out/v1/48740b476227444f88924c8301670b5f/cenc.mpd",
-        "key": "f233d44ee943b25a9762aa3c9b8c6192:db5295b6349bfb687cf2e56bc6859a7a"
-      },
-      {
-        "title": "HOTSTAR - IN",
-        "type": "dash",
-        "url": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 3120,
     "title": "New Zealand Women vs Bangladesh Women",
     "slug": "New-Zealand-Women-vs-Bangladesh-Women",
@@ -60,7 +20,13 @@
     },
     "dashStreams": [
       {
-        "title": "TNT SPORTS - AQ",
+        "title": "TNT SPORTS 1 - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+        "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+      },
+      {
+        "title": "TNT SPORTS 3 - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
         "key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
