@@ -1,7 +1,7 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "03:08:30 23-12-2026",
+    "last update time": "07:10:56 23-12-2026",
     "matches": [
         {
             "event_category": "Cricket",
@@ -12,9 +12,9 @@
             "audioLanguageName": "ENG",
             "event_name": "Bangladesh Women's Tour of New Zealand 2026",
             "match_name": "3rd ODI - 23 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798018710~acl=/*~id=90869053595896002887766804696790~hmac=a197effb0b168f8eed96ca4229376f10bae0f9b78c8b3c5a8f38d8a2b1d8fe09",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798018710~acl=/*~id=90869053595896002887766804696790~hmac=a197effb0b168f8eed96ca4229376f10bae0f9b78c8b3c5a8f38d8a2b1d8fe09",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798018710~acl=/*~id=90869053595896002887766804696790~hmac=a197effb0b168f8eed96ca4229376f10bae0f9b78c8b3c5a8f38d8a2b1d8fe09"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798033256~acl=/*~id=14803909546826308714094519217947~hmac=d6e933b219add19c9cbdbb8f3b400abf62090f43d66c3a271942d3a890b6b45a",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798033256~acl=/*~id=14803909546826308714094519217947~hmac=d6e933b219add19c9cbdbb8f3b400abf62090f43d66c3a271942d3a890b6b45a",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798033256~acl=/*~id=14803909546826308714094519217947~hmac=d6e933b219add19c9cbdbb8f3b400abf62090f43d66c3a271942d3a890b6b45a"
         },
         {
             "event_category": "Cricket",
