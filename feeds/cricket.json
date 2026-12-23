@@ -1,39 +1,5 @@
 [
   {
-    "id": 3120,
-    "title": "New Zealand Women vs Bangladesh Women",
-    "slug": "New-Zealand-Women-vs-Bangladesh-Women",
-    "cat": "Cricket",
-    "status": "live",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "New Zealand Women",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
-      "teamB": "Bangladesh Women",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
-      "startTimeIST": "2026-12-23 03:30:29 IST",
-      "endTimeIST": "2026-12-23 11:30:34 IST",
-      "startTimeUTC": "2026/12/22 22:00:29 +0000",
-      "endTimeUTC": "2026/12/23 06:00:34 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "TNT SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-        "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-      },
-      {
-        "title": "SonyLiv",
-        "type": "hls",
-        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120307/criclive2212/ENG/master.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 3288,
     "title": "Adelaide Strikers vs Sydney Thunder",
     "slug": "Adelaide-Strikers-vs-Sydney-Thunder",
@@ -52,7 +18,50 @@
       "startTimeUTC": "2026/12/23 08:15:00 +0000",
       "endTimeUTC": "2026/12/23 12:15:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+        "key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
+      },
+      {
+        "title": "WILLOW - ALT",
+        "type": "dash",
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+        "key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
+      },
+      {
+        "title": "SKY CRICKET - AQ",
+        "type": "hls",
+        "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+        "key": null
+      },
+      {
+        "title": "TEN SPORTS HD",
+        "type": "hls",
+        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "PTV SPORTS HD",
+        "type": "hls",
+        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+        "key": null
+      },
+      {
+        "title": "SandBrix HD",
+        "type": "hls",
+        "url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3270,
