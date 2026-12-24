@@ -13,9 +13,9 @@
       "teamB": "D3 T20",
       "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-      "startTimeIST": "2026-12-24 12:00:13 IST",
+      "startTimeIST": "2026-12-24 17:30:17 IST",
       "endTimeIST": "2026-12-24 21:30:19 IST",
-      "startTimeUTC": "2026/12/24 06:30:13 +0000",
+      "startTimeUTC": "2026/12/24 12:00:17 +0000",
       "endTimeUTC": "2026/12/24 16:00:19 +0000"
     },
     "dashStreams": [
@@ -28,32 +28,11 @@
     ]
   },
   {
-    "id": 3289,
-    "title": "Melbourne Renegades vs Hobart Hurricanes",
-    "slug": "Melbourne-Renegades-vs-Hobart-Hurricanes",
-    "cat": "Cricket",
-    "status": "upcoming",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "Melbourne Renegades",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187761/image",
-      "teamB": "Hobart Hurricanes",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187759/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-      "startTimeIST": "2026-12-24 13:45:00 IST",
-      "endTimeIST": "2026-12-24 17:45:00 IST",
-      "startTimeUTC": "2026/12/24 08:15:00 +0000",
-      "endTimeUTC": "2026/12/24 12:15:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 3125,
     "title": "India vs Sri Lanka",
     "slug": "India-vs-Sri-Lanka",
     "cat": "Cricket",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Cricket",
       "category": "Cricket",
@@ -71,14 +50,14 @@
       {
         "title": "WILLOW - AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ktdbjdjosq/out/v1/2faadbf50b4643fab9b4ce8ae3252cf1/cenc.mpd",
-        "key": "e65c393edc6df1b4cd6056284c7cc540:85ce971277f03d3216f4c98ffe724cb5"
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f95tu57kj6/out/v1/ac67e0b3c82146d3a51211d40a7ca055/cenc.mpd",
+        "key": "dce366b0b7bffab14be4297bda4e8d07:8fbce3270553e25a95bf281de4b5ece5"
       },
       {
         "title": "WILLOW - ALT",
         "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ktdbjdjosq/out/v1/2faadbf50b4643fab9b4ce8ae3252cf1/cenc.mpd",
-        "key": "e65c393edc6df1b4cd6056284c7cc540:85ce971277f03d3216f4c98ffe724cb5"
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f95tu57kj6/out/v1/ac67e0b3c82146d3a51211d40a7ca055/cenc.mpd",
+        "key": "dce366b0b7bffab14be4297bda4e8d07:8fbce3270553e25a95bf281de4b5ece5"
       },
       {
         "title": "TNT SPORTS - AQ",
@@ -89,7 +68,7 @@
       {
         "title": "TAPMAD - AQ",
         "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
         "key": null
       },
       {
@@ -189,6 +168,27 @@
     ]
   },
   {
+    "id": 3317,
+    "title": "Sydney Sixers vs Brisbane Heat",
+    "slug": "Sydney-Sixers-vs-Brisbane-Heat",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Sydney Sixers",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187764/image",
+      "teamB": "Brisbane Heat",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "startTimeIST": "2026-12-26 12:35:00 IST",
+      "endTimeIST": "2026-12-26 16:35:00 IST",
+      "startTimeUTC": "2026/12/26 07:05:00 +0000",
+      "endTimeUTC": "2026/12/26 11:05:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
     "id": 3224,
     "title": "South Africa vs England",
     "slug": "South-Africa-vs-England",
@@ -247,6 +247,27 @@
     ]
   },
   {
+    "id": 3318,
+    "title": "Perth Scorchers vs Melbourne Stars",
+    "slug": "Perth-Scorchers-vs-Melbourne-Stars",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Perth Scorchers",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187735/image",
+      "teamB": "Melbourne Stars",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187762/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "startTimeIST": "2026-12-26 15:45:00 IST",
+      "endTimeIST": "2026-12-26 19:45:00 IST",
+      "startTimeUTC": "2026/12/26 10:15:00 +0000",
+      "endTimeUTC": "2026/12/26 14:15:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
     "id": 3290,
     "title": "South Africa Women vs India Women",
     "slug": "South-Africa-Women-vs-India-Women",
@@ -264,6 +285,27 @@
       "endTimeIST": "2026-12-27 01:30:05 IST",
       "startTimeUTC": "2026/12/26 16:00:59 +0000",
       "endTimeUTC": "2026/12/26 20:00:05 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 3319,
+    "title": "Sydney Thunder vs Melbourne Renegades",
+    "slug": "Sydney-Thunder-vs-Melbourne-Renegades",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Sydney Thunder",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
+      "teamB": "Melbourne Renegades",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187761/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "startTimeIST": "2026-12-27 13:45:00 IST",
+      "endTimeIST": "2026-12-27 17:45:00 IST",
+      "startTimeUTC": "2026/12/27 08:15:00 +0000",
+      "endTimeUTC": "2026/12/27 12:15:00 +0000"
     },
     "dashStreams": []
   },
