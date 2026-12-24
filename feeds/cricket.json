@@ -4,7 +4,7 @@
     "title": "D3 T20 Trophy",
     "slug": "d3-t20-trophy",
     "cat": "Cricket",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Cricket",
       "category": "Cricket",
@@ -18,7 +18,14 @@
       "startTimeUTC": "2026/12/24 06:30:13 +0000",
       "endTimeUTC": "2026/12/24 16:00:19 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "T SPORTS HD",
+        "type": "hls",
+        "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3289,
