@@ -1,20 +1,8 @@
 {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "04:37:21 AM 26-12-2026",
+    "last update time": "08:21:26 AM 26-12-2026",
     "matches": [
-        {
-            "event_category": "Cricket",
-            "match_id": 4250961,
-            "title": "Australia vs New Zealand (New Zealand tour of Australia, 2026-27)",
-            "match_name": "Australia vs New Zealand",
-            "event_name": "New Zealand tour of Australia, 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
-            "team_1": "Australia",
-            "team_2": "New Zealand",
-            "status": "UPCOMING",
-            "startTime": "05:00:00 AM 26-12-2026"
-        },
         {
             "event_category": "Cricket",
             "match_id": 4251278,
@@ -112,18 +100,6 @@
             "startTime": "08:30:00 PM 26-12-2026"
         },
         {
-            "event_category": "Football",
-            "match_id": 4249880,
-            "title": "Western Sydney Wanderers vs Newcastle Jets (A-League 2026-27)",
-            "match_name": "Western Sydney Wanderers vs Newcastle Jets",
-            "event_name": "A-League 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249880_53101_SYW_NJ_fc-Web_1792223294397.jpg",
-            "team_1": "Western Sydney Wanderers",
-            "team_2": "Newcastle Jets",
-            "status": "UPCOMING",
-            "startTime": "02:10:00 PM 26-12-2026"
-        },
-        {
             "event_category": "Cricket",
             "match_id": 4251280,
             "title": "Sydney Thunder vs Melbourne Renegades (Big Bash League, 2026-27)",
@@ -134,6 +110,18 @@
             "team_2": "Melbourne Renegades",
             "status": "UPCOMING",
             "startTime": "01:45:00 PM 27-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249880,
+            "title": "Western Sydney Wanderers vs Newcastle Jets (A-League 2026-27)",
+            "match_name": "Western Sydney Wanderers vs Newcastle Jets",
+            "event_name": "A-League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249880_53101_SYW_NJ_fc-Web_1792223294397.jpg",
+            "team_1": "Western Sydney Wanderers",
+            "team_2": "Newcastle Jets",
+            "status": "UPCOMING",
+            "startTime": "02:10:00 PM 26-12-2026"
         },
         {
             "event_category": "Football",
