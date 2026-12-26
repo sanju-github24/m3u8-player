@@ -1,20 +1,8 @@
 {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "02:50:45 PM 26-12-2026",
+    "last update time": "08:22:18 PM 26-12-2026",
     "matches": [
-        {
-            "event_category": "Cricket",
-            "match_id": 4251279,
-            "title": "Perth Scorchers vs Melbourne Stars (Big Bash League, 2026-27)",
-            "match_name": "Perth Scorchers vs Melbourne Stars",
-            "event_name": "Big Bash League, 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251279_53175_SCO_STA_fc-web_1797426126316.jpg",
-            "team_1": "Perth Scorchers",
-            "team_2": "Melbourne Stars",
-            "status": "UPCOMING",
-            "startTime": "03:45:00 PM 26-12-2026"
-        },
         {
             "event_category": "Cricket",
             "match_id": 4250961,
@@ -26,42 +14,6 @@
             "team_2": "New Zealand",
             "status": "PAUSED",
             "startTime": "05:00:00 AM 26-12-2026"
-        },
-        {
-            "event_category": "Cricket",
-            "match_id": 4251690,
-            "title": "Fortune vs Blue Star (BCB D3 Trophy T20 2026-27)",
-            "match_name": "Fortune vs Blue Star",
-            "event_name": "BCB D3 Trophy T20 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251690_53196_FRT_BLS_fc-Web.jpg",
-            "team_1": "Fortune",
-            "team_2": "Blue Star",
-            "status": "UPCOMING",
-            "startTime": "05:30:00 PM 26-12-2026"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4250031,
-            "title": "Sheffield United F.C. vs Middlesbrough F.C. (EFL Championship 2026-27)",
-            "match_name": "Sheffield United F.C. vs Middlesbrough F.C.",
-            "event_name": "EFL Championship 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250031_52993_SHF_MIDD_fc-web.jpg",
-            "team_1": "Sheffield United F.C.",
-            "team_2": "Middlesbrough F.C.",
-            "status": "UPCOMING",
-            "startTime": "06:00:00 PM 26-12-2026"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4250032,
-            "title": "Blackburn Rovers F.C. vs Birmingham City F.C. (EFL Championship 2026-27)",
-            "match_name": "Blackburn Rovers F.C. vs Birmingham City F.C.",
-            "event_name": "EFL Championship 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250032_52993_BLK_BIR_fc-web.jpg",
-            "team_1": "Blackburn Rovers F.C.",
-            "team_2": "Birmingham City F.C.",
-            "status": "UPCOMING",
-            "startTime": "08:30:00 PM 26-12-2026"
         },
         {
             "event_category": "Cricket",
@@ -77,15 +29,15 @@
         },
         {
             "event_category": "Football",
-            "match_id": 4249808,
-            "title": "Peterborough United vs Wycombe Wanderers (League One 2026-27)",
-            "match_name": "Peterborough United vs Wycombe Wanderers",
-            "event_name": "League One 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
-            "team_1": "Peterborough United",
-            "team_2": "Wycombe Wanderers",
+            "match_id": 4248716,
+            "title": "Al-Nassr FC vs Al Wasl F.C. (AFC Champions League Elite 2026-27)",
+            "match_name": "Al-Nassr FC vs Al Wasl F.C.",
+            "event_name": "AFC Champions League Elite 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4248716_53053_ANF_AWS_fc-Web.jpg",
+            "team_1": "Al-Nassr FC",
+            "team_2": "Al Wasl F.C.",
             "status": "UPCOMING",
-            "startTime": "08:30:00 PM 26-12-2026"
+            "startTime": "09:30:00 PM 27-12-2026"
         },
         {
             "event_category": "Football",
@@ -98,18 +50,6 @@
             "team_2": "Auckland",
             "status": "UPCOMING",
             "startTime": "12:30:00 PM 27-12-2026"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4248716,
-            "title": "Al-Nassr FC vs Al Wasl F.C. (AFC Champions League Elite 2026-27)",
-            "match_name": "Al-Nassr FC vs Al Wasl F.C.",
-            "event_name": "AFC Champions League Elite 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4248716_53053_ANF_AWS_fc-Web.jpg",
-            "team_1": "Al-Nassr FC",
-            "team_2": "Al Wasl F.C.",
-            "status": "UPCOMING",
-            "startTime": "09:30:00 PM 27-12-2026"
         },
         {
             "event_category": "Football",
@@ -410,6 +350,42 @@
             "team_2": "Adelaide United",
             "status": "UPCOMING",
             "startTime": "09:30:00 AM 01-01-2027"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249888,
+            "title": "Western Sydney Wanderers vs Macarthur (A-League 2026-27)",
+            "match_name": "Western Sydney Wanderers vs Macarthur",
+            "event_name": "A-League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249888_53101_SYW_MAC_fc-Web_1792223292310.jpg",
+            "team_1": "Western Sydney Wanderers",
+            "team_2": "Macarthur",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 PM 01-01-2027"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4250035,
+            "title": "Millwall F.C. vs Wolverhampton Wanderers F.C. (EFL Championship 2026-27)",
+            "match_name": "Millwall F.C. vs Wolverhampton Wanderers F.C.",
+            "event_name": "EFL Championship 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250035_52993_MLW_WOL_fc-web.jpg",
+            "team_1": "Millwall F.C.",
+            "team_2": "Wolverhampton Wanderers F.C.",
+            "status": "UPCOMING",
+            "startTime": "06:00:00 PM 01-01-2027"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251699,
+            "title": "Seven Rings vs Blue Star (BCB D3 Trophy T20 2026-27)",
+            "match_name": "Seven Rings vs Blue Star",
+            "event_name": "BCB D3 Trophy T20 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251699_53196_SER_BLS_fc-Web.jpg",
+            "team_1": "Seven Rings",
+            "team_2": "Blue Star",
+            "status": "UPCOMING",
+            "startTime": "06:15:00 PM 01-01-2027"
         }
     ]
 }
