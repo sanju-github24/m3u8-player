@@ -1,32 +1,8 @@
 {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "08:21:26 AM 26-12-2026",
+    "last update time": "02:50:45 PM 26-12-2026",
     "matches": [
-        {
-            "event_category": "Cricket",
-            "match_id": 4251278,
-            "title": "Sydney Sixers vs Brisbane Heat (Big Bash League, 2026-27)",
-            "match_name": "Sydney Sixers vs Brisbane Heat",
-            "event_name": "Big Bash League, 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251278_53175_SIX_HEA_fc-web_1797426127796.jpg",
-            "team_1": "Sydney Sixers",
-            "team_2": "Brisbane Heat",
-            "status": "UPCOMING",
-            "startTime": "12:35:00 PM 26-12-2026"
-        },
-        {
-            "event_category": "Cricket",
-            "match_id": 4251129,
-            "title": "South Africa vs England (England tour of South Africa, 2026-27)",
-            "match_name": "South Africa vs England",
-            "event_name": "England tour of South Africa, 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png",
-            "team_1": "South Africa",
-            "team_2": "England",
-            "status": "UPCOMING",
-            "startTime": "01:30:00 PM 26-12-2026"
-        },
         {
             "event_category": "Cricket",
             "match_id": 4251279,
@@ -41,15 +17,15 @@
         },
         {
             "event_category": "Cricket",
-            "match_id": 4251689,
-            "title": "Seven Rings vs Citizens Bank (BCB D3 Trophy T20 2026-27)",
-            "match_name": "Seven Rings vs Citizens Bank",
-            "event_name": "BCB D3 Trophy T20 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251689_53196_SER_CIB_fc-Web.jpg",
-            "team_1": "Seven Rings",
-            "team_2": "Citizens Bank",
-            "status": "UPCOMING",
-            "startTime": "12:00:00 PM 26-12-2026"
+            "match_id": 4250961,
+            "title": "Australia vs New Zealand (New Zealand tour of Australia, 2026-27)",
+            "match_name": "Australia vs New Zealand",
+            "event_name": "New Zealand tour of Australia, 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
+            "team_1": "Australia",
+            "team_2": "New Zealand",
+            "status": "PAUSED",
+            "startTime": "05:00:00 AM 26-12-2026"
         },
         {
             "event_category": "Cricket",
@@ -88,18 +64,6 @@
             "startTime": "08:30:00 PM 26-12-2026"
         },
         {
-            "event_category": "Football",
-            "match_id": 4249808,
-            "title": "Peterborough United vs Wycombe Wanderers (League One 2026-27)",
-            "match_name": "Peterborough United vs Wycombe Wanderers",
-            "event_name": "League One 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
-            "team_1": "Peterborough United",
-            "team_2": "Wycombe Wanderers",
-            "status": "UPCOMING",
-            "startTime": "08:30:00 PM 26-12-2026"
-        },
-        {
             "event_category": "Cricket",
             "match_id": 4251280,
             "title": "Sydney Thunder vs Melbourne Renegades (Big Bash League, 2026-27)",
@@ -113,15 +77,15 @@
         },
         {
             "event_category": "Football",
-            "match_id": 4249880,
-            "title": "Western Sydney Wanderers vs Newcastle Jets (A-League 2026-27)",
-            "match_name": "Western Sydney Wanderers vs Newcastle Jets",
-            "event_name": "A-League 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249880_53101_SYW_NJ_fc-Web_1792223294397.jpg",
-            "team_1": "Western Sydney Wanderers",
-            "team_2": "Newcastle Jets",
+            "match_id": 4249808,
+            "title": "Peterborough United vs Wycombe Wanderers (League One 2026-27)",
+            "match_name": "Peterborough United vs Wycombe Wanderers",
+            "event_name": "League One 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
+            "team_1": "Peterborough United",
+            "team_2": "Wycombe Wanderers",
             "status": "UPCOMING",
-            "startTime": "02:10:00 PM 26-12-2026"
+            "startTime": "08:30:00 PM 26-12-2026"
         },
         {
             "event_category": "Football",
@@ -137,18 +101,6 @@
         },
         {
             "event_category": "Football",
-            "match_id": 4249882,
-            "title": "Adelaide United vs Central Coast Mariners (A-League 2026-27)",
-            "match_name": "Adelaide United vs Central Coast Mariners",
-            "event_name": "A-League 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249882_53101_ADL_CCM_fc-Web_1792223294390.jpg",
-            "team_1": "Adelaide United",
-            "team_2": "Central Coast Mariners",
-            "status": "UPCOMING",
-            "startTime": "02:30:00 PM 27-12-2026"
-        },
-        {
-            "event_category": "Football",
             "match_id": 4248716,
             "title": "Al-Nassr FC vs Al Wasl F.C. (AFC Champions League Elite 2026-27)",
             "match_name": "Al-Nassr FC vs Al Wasl F.C.",
@@ -158,6 +110,18 @@
             "team_2": "Al Wasl F.C.",
             "status": "UPCOMING",
             "startTime": "09:30:00 PM 27-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249882,
+            "title": "Adelaide United vs Central Coast Mariners (A-League 2026-27)",
+            "match_name": "Adelaide United vs Central Coast Mariners",
+            "event_name": "A-League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249882_53101_ADL_CCM_fc-Web_1792223294390.jpg",
+            "team_1": "Adelaide United",
+            "team_2": "Central Coast Mariners",
+            "status": "UPCOMING",
+            "startTime": "02:30:00 PM 27-12-2026"
         },
         {
             "event_category": "Golf",
