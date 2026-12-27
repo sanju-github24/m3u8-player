@@ -109,7 +109,7 @@ export default {
     if (feed === 'tmdb') return handleTmdbFeed(reqUrl);
 
     if (reqUrl.searchParams.has('url')) {
-      return handleProxy(reqUrl);
+      return handleProxy(request, reqUrl, ctx);
     }
 
     return handleFeed(env, ctx);
@@ -805,7 +805,7 @@ async function handleJtvResolve(reqUrl) {
 
 // HLS PROXY
 
-async function handleProxy(reqUrl) {
+async function handleProxy(request, reqUrl, ctx) {
   const target = reqUrl.searchParams.get('url');
 
   let targetUrl;
@@ -823,6 +823,24 @@ async function handleProxy(reqUrl) {
   const ref = reqUrl.searchParams.get('ref') || '';
   const ua = reqUrl.searchParams.get('ua') || '';
   const noref = reqUrl.searchParams.get('noref') === '1';
+  const method = (request?.method || 'GET').toUpperCase();
+  const rangeHdr = request?.headers?.get('range') || '';
+  const looksPlaylist = /\.(?:m3u8|mpd)(?:$|\?)/i.test(targetUrl.pathname);
+  const edgeCacheable = method === 'GET' && !rangeHdr && !cookie && !looksPlaylist;
+  const edgeCache = (edgeCacheable && typeof caches !== 'undefined') ? caches.default : null;
+  const cacheKey = edgeCache ? new Request(reqUrl.toString(), { method: 'GET' }) : null;
+
+  if (edgeCache && cacheKey) {
+    try {
+      const cached = await edgeCache.match(cacheKey);
+      if (cached) {
+        const hitHdrs = new Headers(cached.headers);
+        for (const [key, value] of Object.entries(cors())) hitHdrs.set(key, value);
+        hitHdrs.set('X-Worker-Cache', 'HIT');
+        return new Response(cached.body, { status: cached.status, headers: hitHdrs });
+      }
+    } catch { /* fall through to upstream fetch */ }
+  }
 
   let refOrigin = targetUrl.origin;
 
@@ -838,11 +856,13 @@ async function handleProxy(reqUrl) {
     headers: {
       'User-Agent':
         ua ||
-        'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36',
+        'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36',
       ...(noref ? {} : { Referer: ref || targetUrl.origin + '/', Origin: refOrigin }),
       Accept: '*/*',
+      ...(rangeHdr ? { Range: rangeHdr } : {}),
       ...(cookie ? { Cookie: cookie } : {}),
     },
+    ...(edgeCacheable ? { cf: { cacheTtl: 3600, cacheEverything: true } } : {}),
   });
 
   const finalUrl = (() => {
@@ -930,6 +950,18 @@ async function handleProxy(reqUrl) {
   }
 
   headers.delete('content-security-policy');
+
+  const contentLen = Number(upstream.headers.get('content-length') || 0);
+  const canStore = Boolean(edgeCache && cacheKey && upstream.status === 200 && upstream.body && (!contentLen || contentLen <= 25 * 1024 * 1024));
+  if (canStore) {
+    headers.set('Cache-Control', 'public, max-age=3600');
+    headers.set('X-Worker-Cache', 'MISS');
+    const [clientBody, cacheBody] = upstream.body.tee();
+    ctx?.waitUntil?.(
+      edgeCache.put(cacheKey, new Response(cacheBody, { status: upstream.status, headers: new Headers(headers) })).catch(() => {})
+    );
+    return new Response(clientBody, { status: upstream.status, headers });
+  }
 
   return new Response(upstream.body, {
     status: upstream.status,
