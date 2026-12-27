@@ -1,68 +1,10 @@
 [
   {
-    "id": 3116,
-    "title": "Australia vs New Zealand",
-    "slug": "Australia-vs-New-Zealand",
-    "cat": "Cricket",
-    "status": "live",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "Australia",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
-      "teamB": "New Zealand",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
-      "startTimeIST": "2026-12-27 04:30:19 IST",
-      "endTimeIST": "2026-12-27 13:30:23 IST",
-      "startTimeUTC": "2026/12/26 23:00:19 +0000",
-      "endTimeUTC": "2026/12/27 08:00:23 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "WILLOW - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dzshihzprz/out/v1/c399b301da674d598194732b8d381442/cenc.mpd",
-        "key": "ec3b4c1c5d271f5b34b6aa1eb5b9b806:97c8025f004c6d79d6c7c8599be34e0f"
-      },
-      {
-        "title": "TNT SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-        "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-      },
-      {
-        "title": "FANCODE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-      },
-      {
-        "title": "WILLOW - ALT",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dzshihzprz/out/v1/c399b301da674d598194732b8d381442/cenc.mpd",
-        "key": "ec3b4c1c5d271f5b34b6aa1eb5b9b806:97c8025f004c6d79d6c7c8599be34e0f"
-      },
-      {
-        "title": "TEN SPORTS HD",
-        "type": "hls",
-        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-        "key": null
-      },
-      {
-        "title": "PTV SPORTS HD",
-        "type": "hls",
-        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 3224,
     "title": "South Africa vs England",
     "slug": "South-Africa-vs-England",
     "cat": "Cricket",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Cricket",
       "category": "Cricket",
@@ -80,14 +22,14 @@
       {
         "title": "WILLOW - AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4661twuxkd/out/v1/de5ff57ba6704b69a4da5335b3d8c8ad/cenc.mpd",
-        "key": "8570f90006244c0f8f617324c1b4a70d:d9e8b280e34dc13ed574a7d64c4dc531"
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd",
+        "key": "8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7"
       },
       {
         "title": "WILLOW - ALT",
         "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/4661twuxkd/out/v1/de5ff57ba6704b69a4da5335b3d8c8ad/cenc.mpd",
-        "key": "8570f90006244c0f8f617324c1b4a70d:d9e8b280e34dc13ed574a7d64c4dc531"
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd",
+        "key": "8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7"
       },
       {
         "title": "FANCODE - AQ",
@@ -96,15 +38,15 @@
         "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
       },
       {
-        "title": "SKY CRICKET - AQ",
+        "title": "A SPORTS HD",
         "type": "hls",
-        "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+        "url": "https://live.msnetworks.net/a-sports/master.m3u8",
         "key": null
       },
       {
         "title": "TAPMAD - AQ",
         "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
         "key": null
       }
     ]
@@ -114,7 +56,7 @@
     "title": "Sydney Thunder vs Melbourne Renegades",
     "slug": "Sydney-Thunder-vs-Melbourne-Renegades",
     "cat": "Cricket",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Cricket",
       "category": "Cricket",
@@ -128,7 +70,44 @@
       "startTimeUTC": "2026/12/27 08:15:00 +0000",
       "endTimeUTC": "2026/12/27 12:15:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd",
+        "key": "00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0"
+      },
+      {
+        "title": "WILLOW - ALT",
+        "type": "dash",
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd",
+        "key": "00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0"
+      },
+      {
+        "title": "TEN SPORTS HD",
+        "type": "hls",
+        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "PTV SPORTS HD",
+        "type": "hls",
+        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "EUROSPORT HD",
+        "type": "hls",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+        "key": null
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3125,
@@ -228,6 +207,64 @@
     "dashStreams": []
   },
   {
+    "id": 3116,
+    "title": "Australia vs New Zealand",
+    "slug": "Australia-vs-New-Zealand",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Australia",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
+      "teamB": "New Zealand",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
+      "startTimeIST": "2026-12-28 04:30:50 IST",
+      "endTimeIST": "2026-12-28 13:30:54 IST",
+      "startTimeUTC": "2026/12/27 23:00:50 +0000",
+      "endTimeUTC": "2026/12/28 08:00:54 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dzshihzprz/out/v1/c399b301da674d598194732b8d381442/cenc.mpd",
+        "key": "ec3b4c1c5d271f5b34b6aa1eb5b9b806:97c8025f004c6d79d6c7c8599be34e0f"
+      },
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+        "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+      },
+      {
+        "title": "FANCODE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+      },
+      {
+        "title": "WILLOW - ALT",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dzshihzprz/out/v1/c399b301da674d598194732b8d381442/cenc.mpd",
+        "key": "ec3b4c1c5d271f5b34b6aa1eb5b9b806:97c8025f004c6d79d6c7c8599be34e0f"
+      },
+      {
+        "title": "TEN SPORTS HD",
+        "type": "hls",
+        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "PTV SPORTS HD",
+        "type": "hls",
+        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+        "key": null
+      }
+    ]
+  },
+  {
     "id": 3320,
     "title": "D3 T20 Trophy",
     "slug": "d3-t20-trophy",
@@ -260,5 +297,26 @@
         "key": null
       }
     ]
+  },
+  {
+    "id": 3324,
+    "title": "South Africa Women vs India Women",
+    "slug": "South-Africa-Women-vs-India-Women",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "South Africa Women",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
+      "teamB": "India Women",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
+      "startTimeIST": "2026-12-29 21:30:43 IST",
+      "endTimeIST": "2026-12-30 01:30:48 IST",
+      "startTimeUTC": "2026/12/29 16:00:43 +0000",
+      "endTimeUTC": "2026/12/29 20:00:48 +0000"
+    },
+    "dashStreams": []
   }
 ]
