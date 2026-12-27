@@ -52,69 +52,11 @@
     ]
   },
   {
-    "id": 3319,
-    "title": "Sydney Thunder vs Melbourne Renegades",
-    "slug": "Sydney-Thunder-vs-Melbourne-Renegades",
-    "cat": "Cricket",
-    "status": "live",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "Sydney Thunder",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-      "teamB": "Melbourne Renegades",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187761/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-      "startTimeIST": "2026-12-27 13:45:00 IST",
-      "endTimeIST": "2026-12-27 17:45:00 IST",
-      "startTimeUTC": "2026/12/27 08:15:00 +0000",
-      "endTimeUTC": "2026/12/27 12:15:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "WILLOW - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd",
-        "key": "00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0"
-      },
-      {
-        "title": "WILLOW - ALT",
-        "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd",
-        "key": "00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0"
-      },
-      {
-        "title": "TEN SPORTS HD",
-        "type": "hls",
-        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-        "key": null
-      },
-      {
-        "title": "PTV SPORTS HD",
-        "type": "hls",
-        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-        "key": null
-      },
-      {
-        "title": "EUROSPORT HD",
-        "type": "hls",
-        "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-        "key": null
-      },
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 3125,
     "title": "India vs Sri Lanka",
     "slug": "India-vs-Sri-Lanka",
     "cat": "Cricket",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Cricket",
       "category": "Cricket",
@@ -132,20 +74,20 @@
       {
         "title": "WILLOW - AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f95tu57kj6/out/v1/ac67e0b3c82146d3a51211d40a7ca055/cenc.mpd",
-        "key": "dce366b0b7bffab14be4297bda4e8d07:8fbce3270553e25a95bf281de4b5ece5"
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8ozoil2bix/out/v1/0ec10a6ef136493980b8d93d295625e8/cenc.mpd",
+        "key": "df735ecd45f1a56dc8a4e770f31e9f97:b3e5dc1885baae7d2c8da37b060f688d"
       },
       {
         "title": "WILLOW - ALT",
         "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f95tu57kj6/out/v1/ac67e0b3c82146d3a51211d40a7ca055/cenc.mpd",
-        "key": "dce366b0b7bffab14be4297bda4e8d07:8fbce3270553e25a95bf281de4b5ece5"
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8ozoil2bix/out/v1/0ec10a6ef136493980b8d93d295625e8/cenc.mpd",
+        "key": "df735ecd45f1a56dc8a4e770f31e9f97:b3e5dc1885baae7d2c8da37b060f688d"
       },
       {
         "title": "TNT SPORTS - AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-        "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+        "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
       },
       {
         "title": "TAPMAD - AQ",
@@ -156,7 +98,7 @@
       {
         "title": "HOTSTAR HIN - IN",
         "type": "dash",
-        "url": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?",
+        "url": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd",
         "key": "b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774"
       },
       {
@@ -184,27 +126,6 @@
         "key": "eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065"
       }
     ]
-  },
-  {
-    "id": 3314,
-    "title": "Afghanistan Premier League",
-    "slug": "apl-afghanistan-premier-league",
-    "cat": "Cricket",
-    "status": "upcoming",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "APL",
-      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
-      "teamB": "APL",
-      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
-      "startTimeIST": "2026-12-27 21:00:33 IST",
-      "endTimeIST": "2026-12-28 01:30:57 IST",
-      "startTimeUTC": "2026/12/27 15:30:33 +0000",
-      "endTimeUTC": "2026/12/27 20:00:57 +0000"
-    },
-    "dashStreams": []
   },
   {
     "id": 3116,
@@ -299,6 +220,48 @@
     ]
   },
   {
+    "id": 3335,
+    "title": "Brisbane Heat vs Adelaide Strikers",
+    "slug": "Brisbane-Heat-vs-Adelaide-Strikers",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Brisbane Heat",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187736/image",
+      "teamB": "Adelaide Strikers",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "startTimeIST": "2026-12-28 13:45:00 IST",
+      "endTimeIST": "2026-12-28 17:45:00 IST",
+      "startTimeUTC": "2026/12/28 08:15:00 +0000",
+      "endTimeUTC": "2026/12/28 12:15:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 3336,
+    "title": "Hobart Hurricanes vs Melbourne Stars",
+    "slug": "Hobart-Hurricanes-vs-Melbourne-Stars",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Hobart Hurricanes",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187759/image",
+      "teamB": "Melbourne Stars",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187762/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "startTimeIST": "2026-12-29 13:45:00 IST",
+      "endTimeIST": "2026-12-29 17:45:00 IST",
+      "startTimeUTC": "2026/12/29 08:15:00 +0000",
+      "endTimeUTC": "2026/12/29 12:15:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
     "id": 3324,
     "title": "South Africa Women vs India Women",
     "slug": "South-Africa-Women-vs-India-Women",
@@ -316,6 +279,27 @@
       "endTimeIST": "2026-12-30 01:30:48 IST",
       "startTimeUTC": "2026/12/29 16:00:43 +0000",
       "endTimeUTC": "2026/12/29 20:00:48 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 3314,
+    "title": "Afghanistan Premier League",
+    "slug": "apl-afghanistan-premier-league",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "APL",
+      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
+      "teamB": "APL",
+      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
+      "startTimeIST": "2027-01-07 21:00:58 IST",
+      "endTimeIST": "2027-01-08 01:30:04 IST",
+      "startTimeUTC": "2027/01/07 15:30:58 +0000",
+      "endTimeUTC": "2027/01/07 20:00:04 +0000"
     },
     "dashStreams": []
   }
