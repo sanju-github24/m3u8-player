@@ -1,7 +1,7 @@
 {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "05:16:58 PM 29-12-2026",
+    "last update time": "01:15:53 AM 30-12-2026",
     "matches": [
         {
             "event_category": "Cricket",
@@ -26,18 +26,6 @@
             "team_2": "Sydney Thunder",
             "status": "UPCOMING",
             "startTime": "01:45:00 PM 30-12-2026"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4250033,
-            "title": "Wrexham A.F.C. vs Blackburn Rovers F.C. (EFL Championship 2026-27)",
-            "match_name": "Wrexham A.F.C. vs Blackburn Rovers F.C.",
-            "event_name": "EFL Championship 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250033_52993_WRX_BLK_fc-web.jpg",
-            "team_1": "Wrexham A.F.C.",
-            "team_2": "Blackburn Rovers F.C.",
-            "status": "UPCOMING",
-            "startTime": "11:30:00 PM 29-12-2026"
         },
         {
             "event_category": "Football",
@@ -422,6 +410,18 @@
             "team_2": "TBC",
             "status": "UPCOMING",
             "startTime": "12:00:00 PM 03-01-2027"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251130,
+            "title": "South Africa vs England (England tour of South Africa, 2026-27)",
+            "match_name": "South Africa vs England",
+            "event_name": "England tour of South Africa, 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png",
+            "team_1": "South Africa",
+            "team_2": "England",
+            "status": "UPCOMING",
+            "startTime": "02:00:00 PM 03-01-2027"
         }
     ]
 }
