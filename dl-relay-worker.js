@@ -32,6 +32,7 @@
 
 const ALLOWED_HOSTS = [
   'api.1anchormovies.buzz', 'api3.1anchormovies.buzz', 'movies1-backend.onrender.com',   // our /api/fresh/play, which redirects to the file
+  'dl.1anchormovies.buzz', 'dl.1anchormovies.live', 'stream.1anchormovies.buzz', 'stream.1anchormovies.live',
   'juicybits.site', 'hakunaymatata.com',                 // 1TamilMV / 1TamilBlasters
   'pixeldrain.dev', 'cloudflarestorage.com', 'googleusercontent.com',   // HDHub4u (pixeldrain, R2 FSL, 10Gbps)
   'multidownload.lol',                                   // India4Movies (MultiCloudLinks' Turbo R2)
