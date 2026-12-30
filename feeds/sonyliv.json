@@ -1,20 +1,20 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "06:33:20 30-12-2026",
+    "last update time": "13:07:12 30-12-2026",
     "matches": [
         {
             "event_category": "Cricket",
             "isLive": true,
-            "contentId": "1090560780_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031486/1798284293776871_SuperSmash_Womens_Northern_Brave_vs_Central_Hinds_landscape_thumb.jpg",
+            "contentId": "1090560781_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031487/1798284854700155_SuperSmash_mens_Northern_Brave_vs_Central_Stags_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "ENG",
-            "event_name": "Women's Super Smash 2026/27",
-            "match_name": "Northern Brave vs Central Hinds - 30 Dec 2026  [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive2912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798635800~acl=/*~id=16704116630039570938116047193124~hmac=e2d0391ec92494304840e72e710b12de506a0852d06bb03dfb3a961a63d3364d",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive2912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798635800~acl=/*~id=16704116630039570938116047193124~hmac=e2d0391ec92494304840e72e710b12de506a0852d06bb03dfb3a961a63d3364d",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive2912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798635800~acl=/*~id=16704116630039570938116047193124~hmac=e2d0391ec92494304840e72e710b12de506a0852d06bb03dfb3a961a63d3364d"
+            "event_name": "Men's Super Smash 2026/27",
+            "match_name": "Northern Brave vs Central Stags - 30 Dec 2026  [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798659432~acl=/*~id=68382740943176925996007870817017~hmac=e75f5ce239ef531ada534557529088aa24ed1ef4ee47dce1cdab6c8274ab4813",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798659432~acl=/*~id=68382740943176925996007870817017~hmac=e75f5ce239ef531ada534557529088aa24ed1ef4ee47dce1cdab6c8274ab4813",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798659432~acl=/*~id=68382740943176925996007870817017~hmac=e75f5ce239ef531ada534557529088aa24ed1ef4ee47dce1cdab6c8274ab4813"
         },
         {
             "event_category": "Cricket",
