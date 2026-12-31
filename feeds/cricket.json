@@ -21,6 +21,27 @@
     "dashStreams": []
   },
   {
+    "id": 3417,
+    "title": "D3 T20 Trophy",
+    "slug": "d3-t20-trophy",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "D3 T20",
+      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+      "teamB": "D3 T20",
+      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+      "startTimeIST": "2027-01-01 13:15:38 IST",
+      "endTimeIST": "2027-01-01 22:30:46 IST",
+      "startTimeUTC": "2027/01/01 07:45:38 +0000",
+      "endTimeUTC": "2027/01/01 17:00:46 +0000"
+    },
+    "dashStreams": []
+  },
+  {
     "id": 3370,
     "title": "Brisbane Heat vs Hobart Hurricanes",
     "slug": "Brisbane-Heat-vs-Hobart-Hurricanes",
@@ -192,33 +213,5 @@
       "endTimeUTC": "2027/01/07 20:00:04 +0000"
     },
     "dashStreams": []
-  },
-  {
-    "id": 3320,
-    "title": "D3 T20 Trophy",
-    "slug": "d3-t20-trophy",
-    "cat": "Cricket",
-    "status": "ended",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "D3 T20",
-      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-      "teamB": "D3 T20",
-      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-      "startTimeIST": "2026-12-31 17:30:51 IST",
-      "endTimeIST": "2026-12-31 22:00:33 IST",
-      "startTimeUTC": "2026/12/31 12:00:51 +0000",
-      "endTimeUTC": "2026/12/31 16:30:33 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "T SPORTS - LQ",
-        "type": "hls",
-        "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
-        "key": null
-      }
-    ]
   }
 ]
