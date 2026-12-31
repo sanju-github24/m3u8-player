@@ -4,7 +4,7 @@
     "title": "D3 T20 Trophy",
     "slug": "d3-t20-trophy",
     "cat": "Cricket",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Cricket",
       "category": "Cricket",
@@ -38,7 +38,7 @@
     "title": "Adelaide Strikers vs Melbourne Stars",
     "slug": "Adelaide-Strikers-vs-Melbourne-Stars",
     "cat": "Cricket",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Cricket",
       "category": "Cricket",
@@ -52,7 +52,44 @@
       "startTimeUTC": "2026/12/31 08:15:00 +0000",
       "endTimeUTC": "2026/12/31 12:15:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd",
+        "key": "c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d"
+      },
+      {
+        "title": "WILLOW - ALT",
+        "type": "dash",
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd",
+        "key": "c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d"
+      },
+      {
+        "title": "TEN SPORTS HD",
+        "type": "hls",
+        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "PTV SPORTS HD",
+        "type": "hls",
+        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "EUROSPORT HD",
+        "type": "hls",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+        "key": null
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3369,
