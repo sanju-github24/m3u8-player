@@ -1,20 +1,8 @@
 {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "09:02:50 AM 02-01-2027",
+    "last update time": "04:00:46 PM 02-01-2027",
     "matches": [
-        {
-            "event_category": "Cricket",
-            "match_id": 4251287,
-            "title": "Sydney Thunder vs Perth Scorchers (Big Bash League, 2026-27)",
-            "match_name": "Sydney Thunder vs Perth Scorchers",
-            "event_name": "Big Bash League, 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251287_53175_THU_SCO_fc-web_1797426127829.jpg",
-            "team_1": "Sydney Thunder",
-            "team_2": "Perth Scorchers",
-            "status": "UPCOMING",
-            "startTime": "01:45:00 PM 02-01-2027"
-        },
         {
             "event_category": "Football",
             "match_id": 4247743,
@@ -26,6 +14,18 @@
             "team_2": "Atletico de Madrid",
             "status": "UPCOMING",
             "startTime": "06:30:00 PM 02-01-2027"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251288,
+            "title": "Sydney Sixers vs Adelaide Strikers (Big Bash League, 2026-27)",
+            "match_name": "Sydney Sixers vs Adelaide Strikers",
+            "event_name": "Big Bash League, 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251288_53175_SIX_STR_fc-web_1797426126401.jpg",
+            "team_1": "Sydney Sixers",
+            "team_2": "Adelaide Strikers",
+            "status": "UPCOMING",
+            "startTime": "01:45:00 PM 03-01-2027"
         },
         {
             "event_category": "Football",
@@ -76,42 +76,6 @@
             "startTime": "11:00:00 PM 02-01-2027"
         },
         {
-            "event_category": "Football",
-            "match_id": 4247740,
-            "title": "RCD Espanyol vs FC Barcelona (LALIGA 2026-27)",
-            "match_name": "RCD Espanyol vs FC Barcelona",
-            "event_name": "LALIGA 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4247740_53004_ESL_BAR_FC-Web.png",
-            "team_1": "RCD Espanyol",
-            "team_2": "FC Barcelona",
-            "status": "UPCOMING",
-            "startTime": "01:30:00 AM 03-01-2027"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4249889,
-            "title": "Wellington Phoenix vs Newcastle Jets (A-League 2026-27)",
-            "match_name": "Wellington Phoenix vs Newcastle Jets",
-            "event_name": "A-League 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249889_53101_WEL_NJ_fc-Web_1792223292705.jpg",
-            "team_1": "Wellington Phoenix",
-            "team_2": "Newcastle Jets",
-            "status": "UPCOMING",
-            "startTime": "09:30:00 AM 02-01-2027"
-        },
-        {
-            "event_category": "Cricket",
-            "match_id": 4251288,
-            "title": "Sydney Sixers vs Adelaide Strikers (Big Bash League, 2026-27)",
-            "match_name": "Sydney Sixers vs Adelaide Strikers",
-            "event_name": "Big Bash League, 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251288_53175_SIX_STR_fc-web_1797426126401.jpg",
-            "team_1": "Sydney Sixers",
-            "team_2": "Adelaide Strikers",
-            "status": "UPCOMING",
-            "startTime": "01:45:00 PM 03-01-2027"
-        },
-        {
             "event_category": "Cricket",
             "match_id": 4251130,
             "title": "South Africa vs England (England tour of South Africa, 2026-27)",
@@ -122,6 +86,18 @@
             "team_2": "England",
             "status": "UPCOMING",
             "startTime": "02:00:00 PM 03-01-2027"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4247740,
+            "title": "RCD Espanyol vs FC Barcelona (LALIGA 2026-27)",
+            "match_name": "RCD Espanyol vs FC Barcelona",
+            "event_name": "LALIGA 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4247740_53004_ESL_BAR_FC-Web.png",
+            "team_1": "RCD Espanyol",
+            "team_2": "FC Barcelona",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 AM 03-01-2027"
         },
         {
             "event_category": "Football",
@@ -136,52 +112,28 @@
             "startTime": "01:30:00 AM 03-01-2027"
         },
         {
-            "event_category": "Football",
-            "match_id": 4249890,
-            "title": "Sydney FC vs Brisbane Roar (A-League 2026-27)",
-            "match_name": "Sydney FC vs Brisbane Roar",
-            "event_name": "A-League 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249890_53101_SYD_BRB_fc-Web_1792223292716.jpg",
-            "team_1": "Sydney FC",
-            "team_2": "Brisbane Roar",
-            "status": "UPCOMING",
-            "startTime": "02:15:00 PM 02-01-2027"
-        },
-        {
             "event_category": "Cricket",
             "match_id": 4251700,
-            "title": "TBC vs TBC (BCB D3 Trophy T20 2026-27)",
-            "match_name": "TBC vs TBC",
+            "title": "Citizens Bank vs Fortune (BCB D3 Trophy T20 2026-27)",
+            "match_name": "Citizens Bank vs Fortune",
             "event_name": "BCB D3 Trophy T20 2026-27",
             "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
-            "team_1": "TBC",
-            "team_2": "TBC",
+            "team_1": "Citizens Bank",
+            "team_2": "Fortune",
             "status": "UPCOMING",
             "startTime": "12:00:00 PM 03-01-2027"
         },
         {
             "event_category": "Cricket",
             "match_id": 4251701,
-            "title": "TBC vs TBC (BCB D3 Trophy T20 2026-27)",
-            "match_name": "TBC vs TBC",
+            "title": "Seven Rings vs Walton (BCB D3 Trophy T20 2026-27)",
+            "match_name": "Seven Rings vs Walton",
             "event_name": "BCB D3 Trophy T20 2026-27",
             "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
-            "team_1": "TBC",
-            "team_2": "TBC",
+            "team_1": "Seven Rings",
+            "team_2": "Walton",
             "status": "UPCOMING",
             "startTime": "05:30:00 PM 03-01-2027"
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4249891,
-            "title": "Melbourne Victory vs Perth Glory (A-League 2026-27)",
-            "match_name": "Melbourne Victory vs Perth Glory",
-            "event_name": "A-League 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249891_53101_MLV_PG_fc-Web_1792223292266.jpg",
-            "team_1": "Melbourne Victory",
-            "team_2": "Perth Glory",
-            "status": "UPCOMING",
-            "startTime": "11:30:00 AM 03-01-2027"
         },
         {
             "event_category": "Football",
@@ -194,6 +146,18 @@
             "team_2": "Sevilla FC",
             "status": "UPCOMING",
             "startTime": "06:30:00 PM 03-01-2027"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249891,
+            "title": "Melbourne Victory vs Perth Glory (A-League 2026-27)",
+            "match_name": "Melbourne Victory vs Perth Glory",
+            "event_name": "A-League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249891_53101_MLV_PG_fc-Web_1792223292266.jpg",
+            "team_1": "Melbourne Victory",
+            "team_2": "Perth Glory",
+            "status": "UPCOMING",
+            "startTime": "11:30:00 AM 03-01-2027"
         },
         {
             "event_category": "Football",
@@ -233,18 +197,6 @@
         },
         {
             "event_category": "Football",
-            "match_id": 4247744,
-            "title": "RC Celta vs Deportivo de La Coruna (LALIGA 2026-27)",
-            "match_name": "RC Celta vs Deportivo de La Coruna",
-            "event_name": "LALIGA 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4247744_53004_CEV_COR_FC-Web.png",
-            "team_1": "RC Celta",
-            "team_2": "Deportivo de La Coruna",
-            "status": "UPCOMING",
-            "startTime": "01:30:00 AM 04-01-2027"
-        },
-        {
-            "event_category": "Football",
             "match_id": 4251641,
             "title": "Las Palmas vs Tenerife (LALIGA Hypermotion 2026-27)",
             "match_name": "Las Palmas vs Tenerife",
@@ -266,6 +218,18 @@
             "team_2": "Castell\u00f3n",
             "status": "UPCOMING",
             "startTime": "11:00:00 PM 03-01-2027"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4247744,
+            "title": "RC Celta vs Deportivo de La Coruna (LALIGA 2026-27)",
+            "match_name": "RC Celta vs Deportivo de La Coruna",
+            "event_name": "LALIGA 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4247744_53004_CEV_COR_FC-Web.png",
+            "team_1": "RC Celta",
+            "team_2": "Deportivo de La Coruna",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 AM 04-01-2027"
         },
         {
             "event_category": "Cricket",
@@ -341,18 +305,6 @@
         },
         {
             "event_category": "Football",
-            "match_id": 4247738,
-            "title": "Real Betis vs Deportivo Alaves (LALIGA 2026-27)",
-            "match_name": "Real Betis vs Deportivo Alaves",
-            "event_name": "LALIGA 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4247738_53004_RB_ALA_FC-Web.png",
-            "team_1": "Real Betis",
-            "team_2": "Deportivo Alaves",
-            "status": "UPCOMING",
-            "startTime": "01:30:00 AM 05-01-2027"
-        },
-        {
-            "event_category": "Football",
             "match_id": 4251643,
             "title": "Leganes vs RC Celta Fortuna (LALIGA Hypermotion 2026-27)",
             "match_name": "Leganes vs RC Celta Fortuna",
@@ -374,6 +326,18 @@
             "team_2": "Hong Kong",
             "status": "UPCOMING",
             "startTime": "08:30:00 PM 04-01-2027"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4247738,
+            "title": "Real Betis vs Deportivo Alaves (LALIGA 2026-27)",
+            "match_name": "Real Betis vs Deportivo Alaves",
+            "event_name": "LALIGA 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4247738_53004_RB_ALA_FC-Web.png",
+            "team_1": "Real Betis",
+            "team_2": "Deportivo Alaves",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 AM 05-01-2027"
         },
         {
             "event_category": "Cricket",
@@ -400,6 +364,18 @@
             "startTime": "05:30:00 PM 05-01-2027"
         },
         {
+            "event_category": "Tennis",
+            "match_id": 4251721,
+            "title": "ATP 250 - Brisbane International Presented by ANZ 2027 vs Brisbane (ATP 250 - Brisbane 2027)",
+            "match_name": "ATP 250 - Brisbane International Presented by ANZ 2027",
+            "event_name": "ATP 250 - Brisbane 2027",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/ATP-250---Brisbane-2027-old-.png",
+            "team_1": "ATP 250 - Brisbane International Presented by ANZ 2027",
+            "team_2": "Brisbane",
+            "status": "UPCOMING",
+            "startTime": "03:00:00 PM 05-01-2027"
+        },
+        {
             "event_category": "Cricket",
             "match_id": 4251917,
             "title": "Mumbai Warriors vs Raigad ke Tigers (Maharashtra Tennis Cricket CL 2027)",
@@ -413,15 +389,15 @@
         },
         {
             "event_category": "Tennis",
-            "match_id": 4251721,
-            "title": "ATP 250 - Brisbane International Presented by ANZ 2027 vs Brisbane (ATP 250 - Brisbane 2027)",
-            "match_name": "ATP 250 - Brisbane International Presented by ANZ 2027",
-            "event_name": "ATP 250 - Brisbane 2027",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/ATP-250---Brisbane-2027-old-.png",
-            "team_1": "ATP 250 - Brisbane International Presented by ANZ 2027",
-            "team_2": "Brisbane",
+            "match_id": 4251729,
+            "title": "ATP 250 - Hong Kong vs Hong Kong (ATP 250 - Hong Kong 2027)",
+            "match_name": "ATP 250 - Hong Kong",
+            "event_name": "ATP 250 - Hong Kong 2027",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/ATP-250---Hong-Kong-Open_2026_FC-WEB.jpg",
+            "team_1": "ATP 250 - Hong Kong",
+            "team_2": "Hong Kong",
             "status": "UPCOMING",
-            "startTime": "03:00:00 PM 05-01-2027"
+            "startTime": "08:30:00 PM 05-01-2027"
         },
         {
             "event_category": "Football",
@@ -448,16 +424,40 @@
             "startTime": "05:00:00 AM 06-01-2027"
         },
         {
-            "event_category": "Tennis",
-            "match_id": 4251729,
-            "title": "ATP 250 - Hong Kong vs Hong Kong (ATP 250 - Hong Kong 2027)",
-            "match_name": "ATP 250 - Hong Kong",
-            "event_name": "ATP 250 - Hong Kong 2027",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/ATP-250---Hong-Kong-Open_2026_FC-WEB.jpg",
-            "team_1": "ATP 250 - Hong Kong",
-            "team_2": "Hong Kong",
+            "event_category": "Cricket",
+            "match_id": 4251292,
+            "title": "Adelaide Strikers vs Melbourne Renegades (Big Bash League, 2026-27)",
+            "match_name": "Adelaide Strikers vs Melbourne Renegades",
+            "event_name": "Big Bash League, 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251292_53175_STR_REN_fc-web_1797426126382.jpg",
+            "team_1": "Adelaide Strikers",
+            "team_2": "Melbourne Renegades",
             "status": "UPCOMING",
-            "startTime": "08:30:00 PM 05-01-2027"
+            "startTime": "01:45:00 PM 06-01-2027"
+        },
+        {
+            "event_category": "Golf",
+            "match_id": 4251249,
+            "title": "ATL vs BAY vs SoFi Center, Florida (TGL Season 3)",
+            "match_name": "ATL vs BAY",
+            "event_name": "TGL Season 3",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4251249_53173_TGL_LOC_FC-Web.png",
+            "team_1": "ATL vs BAY",
+            "team_2": "SoFi Center, Florida",
+            "status": "UPCOMING",
+            "startTime": "07:30:00 AM 06-01-2027"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": 4251918,
+            "title": "Vidharbha Challengers vs Sambhaji Nagar ke Defenders (Maharashtra Tennis Cricket CL 2027)",
+            "match_name": "Vidharbha Challengers vs Sambhaji Nagar ke Defenders",
+            "event_name": "Maharashtra Tennis Cricket CL 2027",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
+            "team_1": "Vidharbha Challengers",
+            "team_2": "Sambhaji Nagar ke Defenders",
+            "status": "UPCOMING",
+            "startTime": "03:00:00 PM 06-01-2027"
         }
     ]
 }

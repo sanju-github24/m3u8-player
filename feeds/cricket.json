@@ -4,7 +4,7 @@
     "title": "Sydney Thunder vs Perth Scorchers",
     "slug": "Sydney-Thunder-vs-Perth-Scorchers",
     "cat": "Cricket",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Cricket",
       "category": "Cricket",
@@ -18,7 +18,44 @@
       "startTimeUTC": "2027/01/02 08:15:00 +0000",
       "endTimeUTC": "2027/01/02 12:15:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xifqedbeup/out/v1/abf10e66f4834e73bc641b767d57eb29/cenc.mpd",
+        "key": "c1cdab187b167188717c4e5fa145cb50:141eec8fe0aa94d0c613f29d02f451bd"
+      },
+      {
+        "title": "WILLOW - ALT",
+        "type": "dash",
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xifqedbeup/out/v1/abf10e66f4834e73bc641b767d57eb29/cenc.mpd",
+        "key": "c1cdab187b167188717c4e5fa145cb50:141eec8fe0aa94d0c613f29d02f451bd"
+      },
+      {
+        "title": "TEN SPORTS HD",
+        "type": "hls",
+        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "PTV SPORTS HD",
+        "type": "hls",
+        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "EUROSPORT HD",
+        "type": "hls",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+        "key": null
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3417,
